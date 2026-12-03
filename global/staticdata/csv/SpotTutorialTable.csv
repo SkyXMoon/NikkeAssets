@@ -8,7 +8,7 @@
 7,6000001,0,0,0,0,0,0,0,1,0,5,0,si_c013_00_s,Locale_Tutorial:tuto01_03_title,Locale_Tutorial:tuto01_03_description,1,0,popup_tuto_drag_area,[],[],0,,,0,0,0
 8,6000001,1,1,2,10,1,0,0,0,0,0,0,si_c013_00_s,Locale_Tutorial:tuto03_01_title,Locale_Tutorial:tuto03_01_description,1,1,,[],"[""tuto03_01""]",0,,,1,0,0
 9,6000001,0,1,2,10,3,3320010111,0,1,0,6,0,si_c013_00_s,Locale_Tutorial:tuto04_01_title,Locale_Tutorial:tuto01_00_description,3,0,popup_tuto_dim,[],[],0,,,0,0,10
-10,6000001,1,1,0,0,0,0,0,0,0,0,0,si_c013_00_s,Locale_Tutorial:tuto04_01_title,Locale_Tutorial:tuto04_01_description,3,1,,[],"[""tuto04_01_a"",""tuto04_01_b""]",332001,SpotTutorialUnmask_Circle_02,,1,0,0
+10,6000001,1,1,0,0,0,0,0,0,0,0,0,si_c013_00_s,Locale_Tutorial:tuto04_01_title,Locale_Tutorial:tuto04_01_description,3,1,,[],"[""tuto04_01_a"", ""tuto04_01_b""]",332001,SpotTutorialUnmask_Circle_02,,1,0,0
 11,6000002,0,0,2,10,1,0,0,2,310,0,0,si_c013_00_s,Locale_Tutorial:tuto02_01_title,Locale_Tutorial:tuto02_01_description,1,0,,[],[],0,,fx_cover_tuto,0,0,12
 12,6000002,0,0,0,0,0,0,0,2,310,0,0,si_c013_00_s,Locale_Tutorial:tuto02_02_title,Locale_Tutorial:tuto02_02_description,1,0,,[],[],0,,fx_cover_tuto,0,0,0
 13,6000002,1,1,2,0,4,0,0,0,0,0,0,si_c013_00_s,Locale_Tutorial:tuto05_00_title,Locale_Tutorial:tuto05_00_description,3,1,,[],"[""tuto_burst_gauge""]",0,,,1,0,14
@@ -46,10 +46,10 @@
 45,6001003,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto10_02_title,Locale_Tutorial:tuto10_02_description,3,1,,[],"[""tuto_aim_full""]",0,,,1,0,46
 46,6001003,0,0,0,0,0,0,0,1,0,5,0,,,,0,0,popup_tuto_char_slot_unmask,[],[],0,,,0,0,0
 47,6001003,1,1,2,40,13,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto12_01_title,Locale_Tutorial:tuto12_01_description,3,1,,[],[],232002,SpotTutorialUnmask_barrier,,1,0,48
-48,6001003,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto12_02_title,Locale_Tutorial:tuto12_02_description,3,1,,[],"[""tuto04_01_a"",""tuto04_01_b""]",0,,,1,0,0
+48,6001003,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto12_02_title,Locale_Tutorial:tuto12_02_description,3,1,,[],"[""tuto04_01_a"", ""tuto04_01_b""]",0,,,1,0,0
 49,6001004,1,1,2,80,10,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto11_01_title,Locale_Tutorial:tuto11_01_description,3,1,,[],"[""tuto11_01""]",0,,,1,0,0
 50,6001004,0,0,2,10,12,0,0,2,70,0,0,,,,0,0,popup_tuto_dim,[],[],0,,,0,0,51
-51,6001004,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto11_04_title,Locale_Tutorial:tuto11_04_description,3,1,,[],"[""tuto11_03"",""tuto11_04""]",0,,,1,0,52
+51,6001004,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto11_04_title,Locale_Tutorial:tuto11_04_description,3,1,,[],"[""tuto11_03"", ""tuto11_04""]",0,,,1,0,52
 52,6001004,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto11_10_title,Locale_Tutorial:tuto11_10_description,3,1,,[],"[""tuto11_04""]",0,,,1,0,53
 53,6001004,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto11_09_title,Locale_Tutorial:tuto11_09_description,3,1,,[],"[""tuto11_03""]",0,,,1,0,0
 54,6002001,0,1,1,0,0,0,0,2,100,0,0,,,,0,0,popup_tuto_dim,[],[],0,,,0,0,55
@@ -63,8 +63,8 @@
 62,6027052,0,1,2,0,17,0,0,2,90,0,0,,,,0,0,popup_tuto_dim,[],"[""field_tuto05_01""]",0,,,0,0,63
 63,6027052,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto_Multiple_Choice_Skill_title,Locale_Tutorial:tuto_spot_choice_skill_01_description,3,0,,[],[],0,,,1,0,64
 64,6027052,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto_Multiple_Choice_Skill_title,Locale_Tutorial:tuto_spot_choice_skill_02_description,3,0,,[],[],0,,,1,0,65
-65,6027052,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto_Multiple_Choice_Skill_title,Locale_Tutorial:tuto_spot_choice_skill_03_description,3,1,,[],"[""tuto_13_01"",""tuto_13_02""]",0,,,1,0,66
-66,6027052,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto_Multiple_Choice_Skill_title,Locale_Tutorial:tuto_spot_choice_skill_04_description,3,1,,[],"[""tuto_13_01"",""tuto_13_02""]",0,,,1,0,0
+65,6027052,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto_Multiple_Choice_Skill_title,Locale_Tutorial:tuto_spot_choice_skill_03_description,3,1,,[],"[""tuto_13_01"", ""tuto_13_02""]",0,,,1,0,66
+66,6027052,1,1,0,0,0,0,0,0,0,0,0,si_c907_00_s,Locale_Tutorial:tuto_Multiple_Choice_Skill_title,Locale_Tutorial:tuto_spot_choice_skill_04_description,3,1,,[],"[""tuto_13_01"", ""tuto_13_02""]",0,,,1,0,0
 67,6046003,0,1,1,0,0,0,0,2,100,0,0,,,,0,0,,[],[],0,,,0,0,68
 68,6046003,1,1,0,0,0,0,10001,1,0,12,0,,,,0,1,,[],[],0,,,0,0,0
 69,6703803,0,1,1,0,0,0,0,2,100,0,0,,,,0,0,,[],[],0,,,0,0,70

@@ -15,6 +15,7 @@ c023,23,5154,德尔塔：怪盗忍者,Delta: Ninja Thief,00|01,2,icn_skill_damag
 c030,30,5016,波莉,Poli,00|01|02,3,icn_skill_atkdown_01|icn_skill_defup_01|icn_skill_c030_ult,global/characters/c030,global/characters/c030/meta.json,2030101,1030201,1030301
 c032,32,5017,米兰达,Miranda,00|01,2,icn_skill_stataccuracycircle_01|icn_skill_criticaldamage_01|icn_skill_c032_ult,global/characters/c032,global/characters/c032/meta.json,2032101,2032201,1032301
 c033,33,5082,基里,Quiry,00,1,icn_skill_atkup_01|icn_skill_stathp_01|icn_skill_c033_ult,global/characters/c033,global/characters/c033/meta.json,2033101,2033201,1033301
+c034,34,5190,基里：眼花驯鹿,Quiry: Blind Rudolph,00,1,icn_skill_damage_01|icn_skill_atkup_01|icn_skill_c034_ult,global/characters/c034,global/characters/c034/meta.json,2034101,2034201,1034301
 c040,40,1007,D,D,00,1,icn_skill_atkup_01|icn_skill_burstgaugespeedup_01|icn_skill_c040_ult,global/characters/c040,global/characters/c040/meta.json,2040101,2040201,1040301
 c041,41,5141,K,K,00|01,2,icn_skill_damage_01|icn_skill_atkup_01|icn_skill_c041_ult,global/characters/c041,global/characters/c041/meta.json,2041101,2041201,1041301
 c043,43,5110,D：杀手妻子,D: Killer Wife,00|01|02,3,icn_skill_statpenetration_01|icn_skill_statreloadtime_01|icn_skill_c043_ult,global/characters/c043,global/characters/c043/meta.json,2043101,2043201,1043301
@@ -166,7 +167,8 @@ c514,514,5125,格拉维,Grave,00|01,2,icn_skill_heal_01|icn_skill_atkup_01|icn_s
 c515,515,5175,灰姑娘：琉璃波光,Cinderella: Crystal Wave,00,1,icn_skill_atkup_01|icn_skill_coredamage_01|icn_skill_c515_ult,global/characters/c515,global/characters/c515/meta.json,2515101,2515201,1515301
 c520,520,5135,布蕾德,Bready,00|01,2,icn_skill_atkup_01|icn_skill_damage_01|icn_skill_c520_ult,global/characters/c520,global/characters/c520/meta.json,2520101,2520201,1520301
 c521,521,5136,克劳斯特,Crust,00|01,2,icn_skill_atkup_01|icn_skill_debuffremove_01|icn_skill_c521_ult,global/characters/c521,global/characters/c521/meta.json,2521101,2521201,1521301
-c530,530,5188,思凯,Sky,00,1,icn_skill_defup_01|icn_skill_statcritical_01|icn_skill_c302_ult,global/characters/c530,global/characters/c530/meta.json,2302101,1302201,1302301
+c522,522,5189,布蕾德：圣诞蛋糕,Bready: Santa Stollen,00,1,icn_skill_heal_01|icn_skill_atkup_01|icn_skill_c522_ult,global/characters/c522,global/characters/c522/meta.json,2522101,2522201,1522301
+c530,530,5188,思凯,Sky,00,1,icn_skill_debuffimmune_01|icn_skill_atkup_01|icn_skill_c530_ult,global/characters/c530,global/characters/c530/meta.json,2530101,2530201,1530301
 c532,532,5144,索拉,Sora,00|01,2,icn_skill_heal_01|icn_skill_overhealsave_01|icn_skill_c532_ult,global/characters/c532,global/characters/c532/meta.json,2532101,2532201,1532301
 c550,550,5111,贝伊,Bay,00|01,2,icn_skill_damageshare_01|icn_skill_healcover_01|icn_skill_c550_ult,global/characters/c550,global/characters/c550/meta.json,2550101,2550201,1550301
 c551,551,5115,克雷伊,Clay,00|01,2,icn_skill_atkup_01|icn_skill_debuffimmune_01|icn_skill_c551_ult,global/characters/c551,global/characters/c551/meta.json,2551101,2551201,1551301

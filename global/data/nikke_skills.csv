@@ -169,14 +169,14 @@ Skill 2's requirement for triggering attachable projectiles ▼ {description_val
 <color=#00AEFF>【<word_group=10014>爆裂进度补充速度</word_group>{description_value_05}%▲】【持续】</color>
 ■战斗开始时及全爆裂时间结束时
 <color=#00AEFF>【各编队的效果】【只发动对应效果】
-除自身以外，<word_group=10067>若队伍中有未进入基本爆裂阶段{description_value_01}的队友</word_group>
+除自身以外，若队伍中没有<word_group=10067>基本爆裂阶段为{description_value_01}的队友</word_group>
 效果1：自身【大家的星星<word_group=10101>解除</word_group>】
 效果2：对自身施加【只属于我的星星：攻击力{description_value_02}%▲】【持续】【无法解除】
 效果3：全体队友
 【爆裂技能<word_group=10031>冷却时间</word_group>{description_value_03}秒▼】
-除自身以外，<word_group=10067>若队伍中有进入基本爆裂阶段{description_value_01}的队友</word_group>
+除自身以外，若队伍中有<word_group=10067>基本爆裂阶段为{description_value_01}的队友</word_group>
 效果1：自身【只属于我的星星<word_group=10101>解除</word_group>】
-效果2：对自身施加【大家的星星：变更为<word_group=10062>重新进入爆裂阶段{description_value_01}</word_group>】【持续】【无法解除】</color>
+效果2：对自身施加【大家的星星：<word_group=10062>变更为重新进入爆裂阶段{description_value_01}</word_group>】【持续】【无法解除】</color>
 ■全蓄力攻击命中时，对目标造成相当于
 <color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_04}%的额外伤害】</color> (■ Activates at the start of battle as long as the skill user is alive. Affects all allies.
 <color=#00AEFF><word_group=10014>Burst Gauge filling speed</word_group> ▲ {description_value_05}% continuously.</color>
@@ -198,9 +198,9 @@ Effect 2: Affects self. Everyone's Star: <word_group=10062>Re-enters Burst and c
 ■全爆裂时间开始时，自身与<word_group=10025>最终</word_group>防御力低于自身的全体队友
 <color=#00AEFF>【<word_group=10066>发射体爆炸伤害</word_group>{description_value_04}%▲】【持续{description_value_05}秒】</color>
 ■全爆裂时间开始时，全体队友
-<color=#00AEFF>【攻击伤害{description_value_06}%▲】【持续{description_value_07}秒】</color> (■ Activates when entering Full Burst while in My Own Star status. Affects all allies.
+<color=#00AEFF>【攻击伤害{description_value_06}%▲】【持续{description_value_07}秒】</color> (■ Activates when entering Full Burst while in the My Own Star state. Affects all allies.
 <color=#00AEFF>ATK ▲ {description_value_01}% of the skill user's ATK for {description_value_02} sec.</color>
-■ Activates when performing a Full Charge attack while in Everyone's Star status. Affects all allies.
+■ Activates when performing a Full Charge attack while in the Everyone's Star state. Affects all allies.
 <color=#00AEFF>Restores {description_value_03}% of the skill user's <word_group=10025>final</word_group> max HP.</color>
 ■ Activates when entering Full Burst. Affects self and all allies with lower <word_group=10025>final</word_group> DEF than self.
 <color=#00AEFF><word_group=10066>Projectile Explosion Damage</word_group> ▲ {description_value_04}% for {description_value_05} sec.</color>
@@ -229,9 +229,9 @@ Additional Effects:
 Charge time is fixed at {description_value_10} sec for {description_value_02} sec.
 Explosion Radius ▲ {description_value_03}% for {description_value_02} sec.
 DEF ▲ {description_value_05}% for {description_value_02} sec.</color>
-■ Activates while in My Own Star status. Affects self.
+■ Activates while in the My Own Star state. Affects self.
 <color=#00AEFF>Attack Damage ▲ {description_value_06}% for {description_value_07} sec.</color>
-■ Activates while in Everyone's Star status. Affects all allies.
+■ Activates while in the Everyone's Star state. Affects all allies.
 <color=#00AEFF>Max HP ▲ {description_value_08}% of the skill user's max HP for {description_value_09} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c017_ult
 18,101811,尼恩：透视之眼 (Neon: Vision Eye),技能1,2018101,20181,健康的身体 (Healthy Body),"■受到攻击时，若自身不处于健康的身体状态，则自身
 <color=#00AEFF>【无敌】【持续{description_value_03}秒】【战斗中触发{description_value_04}次】
@@ -240,14 +240,14 @@ DEF ▲ {description_value_05}% for {description_value_02} sec.</color>
 ■全蓄力攻击命中时，若命中对象为指定目标，则对目标造成
 <color=#00AEFF>【火力爆发】：
 效果：【相当于<word_group=10025>最终</word_group>攻击力{description_value_07}%的额外伤害】
-火力全开状态额外效果：【相当于<word_group=10025>最终</word_group>攻击力{description_value_08}%的额外伤害】</color> (■ Activates when attacked while not in Healthy Body status. Affects self.
+火力全开状态额外效果：【相当于<word_group=10025>最终</word_group>攻击力{description_value_08}%的额外伤害】</color> (■ Activates when attacked while not in the Healthy Body state. Affects self.
 <color=#00AEFF>Invulnerable for {description_value_03} sec. Activates {description_value_04} time(s) per battle.
 Gains <word_group=10039>debuff immunity</word_group> to ∞ debuffs for {description_value_05} sec. Activates {description_value_06} time(s) per battle.
 Healthy Body: Incoming Healing ▲ {description_value_01}% for {description_value_02} sec.</color>
 ■ Activates when landing a Full Charge attack. Affects the enemy if the enemy is the <word_group=10105>stage target</word_group>.
 <color=#00AEFF>Firepower Explosion:
 Effect: Deals {description_value_07}% of <word_group=10025>final</word_group> ATK as additional damage.
-Additional effect of Super Firepower status: Deals {description_value_08}% of <word_group=10025>final</word_group> ATK as additional damage.</color>)",技能1 (Skill 1),icn_skill_debuffimmune_01
+Additional effect for Super Firepower: Deals {description_value_08}% of <word_group=10025>final</word_group> ATK as additional damage.</color>)",技能1 (Skill 1),icn_skill_debuffimmune_01
 18,101811,尼恩：透视之眼 (Neon: Vision Eye),技能2,2018201,20182,火力充能 (Firepower Charge),"■战斗开始时，自身
 <color=#00AEFF>【火力量条补充{description_value_08}】</color>
 ■普通攻击时，若自身处于火力充能状态，则自身
@@ -261,7 +261,7 @@ Additional effect of Super Firepower status: Deals {description_value_08}% of <w
 效果：【攻击力{description_value_04}%▲】【持续{description_value_05}秒】
 火力全开额外效果：【攻击力{description_value_06}%▲】【持续{description_value_07}秒】</color> (■ Activates at the start of battle. Affects self.
 <color=#00AEFF>Increases the Firepower Gauge's charge by {description_value_08}.</color>
-■ Activates when performing a normal attack while in Firepower Charge status. Affects self.
+■ Activates when performing a normal attack while in the Firepower Charge state. Affects self.
 <color=#00AEFF>Increases the Firepower Gauge's charge by 2.</color>
 ■ Activates when Firepower Charge ends. Affects self.
 <color=#00AEFF>Increases the Firepower Gauge's charge by {description_value_09}.</color>
@@ -292,7 +292,8 @@ Attack Damage ▲ {description_value_10}% for {description_value_11} sec.</color
 <color=#00AEFF>【<word_group=10111>临战</word_group>：淬炼意志的枪尖】
 功能：对随机敌人发射暗物质之枪。
 效果1：对随机敌人造成【暗物质之枪：<word_group=10025>最终</word_group>攻击力{description_value_01}%的伤害】【<word_group=10050>依次攻击</word_group>{description_value_02}次】
-效果2：暗物质之枪命中时，目标【露出破绽：所受伤害{description_value_03}%▲】【持续】【无法解除】
+效果2：暗物质之枪命中时，目标【露出破绽：所受伤害{description_value_03}%▲】【持续】
+【无法解除】
 <word_group=10085>重复周期</word_group>：{description_value_04}秒</color>
 ■使用爆裂技能时，全体敌人
 <color=#00AEFF>【露出破绽：所受伤害{description_value_03}%▲】【持续】【无法解除】</color> (■ Activates at the start of battle. Affects self.
@@ -417,9 +418,9 @@ Effect 2: Once the duration ends, all allies are healed for the <word_group=1008
 ATK ▲ {description_value_03}% of the skill user's ATK for {description_value_04} sec.</color>
 ■ Affects all enemies.
 <color=#00AEFF>Deals {description_value_05}% of <word_group=10025>final</word_group> ATK as <word_group=10019>distributed damage</word_group>.</color>
-■ Affects self while in Attract status.
+■ Activates when in the Attract state. Affects self.
 <color=#00AEFF><word_group=10047>Next shield's HP</word_group> ▲ {description_value_06}% for {description_value_07} sec.</color>
-■ Affects self while in Ninjutsu Injection status.
+■ Activates when in the Ninjutsu Injection state. Affects self.
 <color=#00AEFF>Maximum Accumulation of Ninjutsu IFAK ▲ {description_value_08}% for {description_value_09} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c023_ult
 30,203011,波莉 (Poli),技能1,2030101,20301,无畏感召 (Brave Call),"■普通攻击{description_value_01}次时，全体队友
 <color=#00AEFF>【攻击力{description_value_02}%▲】【持续{description_value_03}秒】</color> (■ Activates after performing {description_value_01} normal attacks. Affects all allies. <color=#00AEFF> ATK ▲ {description_value_02}% for {description_value_03} sec.</color>)",技能1 (Skill 1),icn_skill_atkdown_01
@@ -471,6 +472,59 @@ Critical Damage ▲ {description_value_04}% for {description_value_05} sec.</col
  <color=#00AEFF>Restores HP equal to {description_value_01}% of the skill user's <word_group=10025>final</word_group> max HP every second for {description_value_02} sec.</color>
 ■ Affects all Defender allies.
 <color=#00AEFF>Critical Rate ▲ {description_value_03}% for {description_value_04} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c033_ult
+34,203411,基里：眼花驯鹿 (Quiry: Blind Rudolph),技能1,2034101,20341,已确认目标。 (I've Confirmed the Target),"■战斗开始时，自身
+<color=#00AEFF>【视野模糊：暴击率固定为{description_value_01}%】【持续】
+【无法解除】</color>
+■<word_group=10105>目标</word_group>出现时，自身
+<color=#00AEFF>【<word_group=10101>解除</word_group>视野模糊】
+【视野明亮：暴击率固定为{description_value_02}%】【持续】【无法解除】</color>
+■全爆裂时间结束时及复活时，
+若战场上有<word_group=10105>目标</word_group>，自身
+<color=#00AEFF>【<word_group=10101>解除</word_group>视野模糊】
+【<word_group=10101>解除</word_group>视野更加明亮】
+【视野明亮：暴击率固定为{description_value_02}%】【持续】【无法解除】</color>
+■普通攻击命中{description_value_03}次时，若自身处于视野模糊状态，则随机对1名敌人造成
+<color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_04}%的伤害】</color>
+■普通攻击命中{description_value_05}次时，若自身未处于视野模糊状态，则对距离瞄准线最近的1名敌人造成
+<color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_06}%的伤害】</color> (■ Activates at the start of battle. Affects self.
+<color=#00AEFF>Blurry Vision: Fixes critical rate at {description_value_01}%. This effect is continuous and cannot be removed.</color>
+■ Activates when the <word_group=10105>stage target</word_group> appears. Affects self.
+<color=#00AEFF><word_group=10101>Cancels</word_group> Blurry Vision.
+Clear Vision: Fixes critical rate at {description_value_02}%. This effect is continuous and cannot be removed.</color>
+■ Activates when Full Burst ends and when the skill user is revived if the <word_group=10105>stage target</word_group> is on the battlefield. Affects self.
+<color=#00AEFF><word_group=10101>Cancels</word_group> Blurry Vision.
+<word_group=10101>Cancels</word_group> Clearer Vision.
+Clear Vision: Fixes critical rate at {description_value_02}%. This effect is continuous and cannot be removed.</color>
+■ Activates after landing {description_value_03} normal attacks while in the Blurry Vision state. Affects 1 random enemy unit.
+<color=#00AEFF>Deals {description_value_04}% of <word_group=10025>final</word_group> ATK as damage.</color>
+■ Activates after landing {description_value_05} normal attacks while not in the Blurry Vision state. Affects the enemy unit nearest to the crosshair.
+<color=#00AEFF>Deals {description_value_06}% of <word_group=10025>final</word_group> ATK as damage.</color>)",技能1 (Skill 1),icn_skill_damage_01
+34,203411,基里：眼花驯鹿 (Quiry: Blind Rudolph),技能2,2034201,20342,这样绑起来就好了吗？ (Can I Tie It Like This?),"■战斗开始时，自身
+<color=#00AEFF>【攻击力{description_value_01}%▲】【持续】</color>
+■视野明亮生效时，自身
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group>{description_value_02}%▲】【持续】</color> (■ Activates at the start of battle. Affects self.
+<color=#00AEFF>ATK ▲ {description_value_01}% continuously.</color>
+■ Activates when Clear Vision takes effect. Affects self.
+<color=#00AEFF><word_group=10009>Elemental Advantage Attack Damage</word_group> ▲ {description_value_02}% continuously.</color>)",技能2 (Skill 2),icn_skill_atkup_01
+34,203411,基里：眼花驯鹿 (Quiry: Blind Rudolph),爆裂,1034301,10343,我来照亮前面的路！ (I Will Light the Way!),"■自身
+<color=#00AEFF>【攻击伤害{description_value_01}%▲】【持续{description_value_02}秒】</color>
+■若自身处于视野明亮状态，自身
+<color=#00AEFF>【<word_group=10101>解除</word_group>视野明亮】
+【视野更加明亮：暴击率固定为{description_value_03}%】【持续】
+【无法解除】</color>
+■对全体敌人造成
+<color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_05}%的爆裂技能伤害】</color>
+■若自身处于视野更加明亮状态，
+则对距离瞄准线最近的1名敌人造成
+<color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_06}%的伤害】【{description_value_07}次<word_group=10060>连续攻击</word_group>】</color> (■ Affects self.
+<color=#00AEFF>Attack Damage ▲ {description_value_01}% for {description_value_02} sec.</color>
+■ Activates when this unit is in the Clear Vision state. Affects self.
+<color=#00AEFF><word_group=10101>Cancels</word_group> Clear Vision.
+Clearer Vision: Fixes critical rate at {description_value_03}%. This effect is continuous and cannot be removed.</color>
+■ Affects all enemies.
+<color=#00AEFF>Deals {description_value_05}% of <word_group=10025>final</word_group> ATK as Burst Skill damage.</color>
+■ Activates when this unit is in the Clearer Vision state. Affects the enemy unit nearest to the crosshair.
+<color=#00AEFF>Deals {description_value_06}% of <word_group=10025>final</word_group> ATK as damage. <word_group=10060>Attacks repeatedly</word_group> {description_value_07} times.</color>)",爆裂技能 (Burst Skill),icn_skill_c034_ult
 40,204011,D,技能1,2040101,20401,怒涛 (Vigorous Waves),"■全爆裂时间开始时，自身
 <color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group>{description_value_01}%▲】
 【持续{description_value_02}秒】
@@ -749,13 +803,13 @@ Function: The effect of I'll Help You Board the Train! will not use any tickets.
 <color=#00AEFF>【持续伤害{description_value_03}%▲】【持续{description_value_04}秒】</color>
 ■全爆裂时间开始时，若处于歌声最高潮状态，则自身
 <color=#00AEFF>【持续伤害{description_value_05}%▲】【持续{description_value_06}秒】</color> (■ Activates when entering Full Burst for the first time after using Burst Skill. Affects self.
-<color=#00AEFF>Intro: Critical damage ▲ {description_value_01}% continuously. This effect cannot be removed. Effect persists after revival.</color>
-■ Activates when entering Full Burst for the first time without using own Burst Skill. Affects self.
-<color=#00AEFF>Highlight: Critical damage ▲ {description_value_02}% continuously. This effect cannot be removed. Effect persists after revival.</color>
-■ Activates when entering Full Burst. Affects self if in Intro status.
-<color=#00AEFF>Sustained damage ▲ {description_value_03}% for {description_value_04} sec.</color>
-■ Activates when entering Full Burst. Affects self if in Highlight status.
-<color=#00AEFF>Sustained damage ▲ {description_value_05}% for {description_value_06} sec.</color>)",技能1 (Skill 1),icn_skill_criticaldamage_01
+<color=#00AEFF>Intro: Critical Damage ▲ {description_value_01}% continuously. This effect cannot be removed. Effect persists after revival.</color>
+■ Activates when entering Full Burst for the first time without using Burst Skill. Affects self.
+<color=#00AEFF>Highlight: Critical Damage ▲ {description_value_02}% continuously. This effect cannot be removed. Effect persists after revival.</color>
+■ Activates when entering Full Burst while in the Intro state. Affects self.
+<color=#00AEFF>Sustained Damage ▲ {description_value_03}% for {description_value_04} sec.</color>
+■ Activates when entering Full Burst while in the Highlight state. Affects self.
+<color=#00AEFF>Sustained Damage ▲ {description_value_05}% for {description_value_06} sec.</color>)",技能1 (Skill 1),icn_skill_criticaldamage_01
 75,207511,迪塞尔：冬日甜心 (Diesel: Winter Sweets),技能2,2075201,20752,我要唱歌啰！ (I'm Gonna Sing Now!),"■当包含自身在内的某位队友<word_group=10052>破坏零件时</word_group>，除自身之外的全体队友
 <color=#00AEFF>【静音：噪音污染免疫】【叠加{description_value_01}个】【持续】</color>
 ■当包含自身在内的某位队友<word_group=10052>破坏零件时</word_group>，自身
@@ -969,11 +1023,11 @@ Effect 2 Targets: All allies</color>)",爆裂技能 (Burst Skill),icn_skill_c093
 <color=#00AEFF>【飞弹导引：蓄力速度{description_value_01}%▲】【持续{description_value_02}发】</color>
 <color=#00AEFF>【蓄力伤害{description_value_03}%▲】【持续{description_value_04}发】</color>
 ■换弹填满弹匣后，自身
-<color=#00AEFF>【解除飞弹导引】</color> (■ Activates when performing a Full Charge attack while not in Missile Guide status. Affects self.
+<color=#00AEFF>【解除飞弹导引】</color> (■ Activates when performing a Full Charge attack while not in the Missile Guide state. Affects self.
 <color=#00AEFF>Missile Guide: Charge Speed ▲ {description_value_01}% for {description_value_02} round(s).</color>
 <color=#00AEFF>Charge Damage ▲ {description_value_03}% for {description_value_04} round(s).</color>
 ■ Activates upon reloading to max ammunition. Affects self.
-<color=#00AEFF>Removes Missile Guide.</color>)",技能1 (Skill 1),icn_skill_chargedamage_01
+<color=#00AEFF>Cancels Missile Guide.</color>)",技能1 (Skill 1),icn_skill_chargedamage_01
 94,209411,贝斯蒂：战术升级 (Vesti: Tactical Upgrade),技能2,2094201,20942,怪物舞台 (Monster Stage),"■全蓄力攻击命中时，对目标造成
 <color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_01}%的无视防御力伤害】</color>
 ■全蓄力攻击命中时，
@@ -1009,7 +1063,7 @@ Effect 2 Targets: All allies</color>)",爆裂技能 (Burst Skill),icn_skill_c093
 <color=#00AEFF>Camouflage: <word_group=10004>Prevents being targeted by single-target attacks</word_group> for {description_value_01} sec. This effect is removed upon taking a direct hit.</color>
 ■ Activates when performing a Full Charge attack during Full Burst. Affects self.
 <color=#00AEFF>Camouflage: <word_group=10004>Prevents being targeted by single-target attacks</word_group> for {description_value_01} sec. This effect is removed upon taking a direct hit.</color>
-■ Activates only when in Camouflage status. Affects self.
+■ Activates only when in the Camouflage state. Affects self.
 <color=#00AEFF>Normal attacks deal true damage continuously.
 True Damage ▲ {description_value_02}% continuously.</color>)",技能1 (Skill 1),icn_skill_atkup_01
 95,209511,银华：战术升级 (Eunhwa: Tactical Upgrade),技能2,2095201,20952,阵型AS (AS Formation),"■自身处于生存状态时，
@@ -1061,7 +1115,7 @@ Explosive Round: Damage Taken ▲ {description_value_03}% for {description_value
 <color=#00AEFF>【相当于<word_group=10025>最终</word_group>攻击力
 {description_value_02}% 的额外伤害】</color> (■ Activates when the last bullet hits the target. Affects the target.
 <color=#00AEFF>Deals {description_value_01}% of <word_group=10025>final</word_group> ATK as additional damage.</color> 
-■ Activates when hitting the target's Parts. Affects the target.
+■ Activates when hitting one of the target's parts. Affects the target.
 <color=#00AEFF>Deals {description_value_02}% of <word_group=10025>final</word_group> ATK as additional damage.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 100,110011,拉普拉斯 (Laplace),爆裂,1100301,11003,拉普拉斯炸弹 (Laplace Buster),"■自身
 <color=#00AEFF>【变更使用武器】：
@@ -1328,7 +1382,7 @@ Effect 3: Activates when an ally or self <word_group=10052>destroys an enemy's p
 Effect 4: Activates <word_group=10077>when an enemy is neutralized</word_group>. Scraps ▲ {description_value_04} continuously, up to a maximum of {description_value_02}.
 Effect 5: Activates when obtaining Scraps. <word_group=10009>Elemental Advantage Attack Damage</word_group> ▲ {description_value_05}% for {description_value_06} sec.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 113,211311,E.H.,爆裂,1113301,11133,步入天堂 (Heavenbound),"■自身
-<color=#00AEFF>【变更使用武器】：
+<color=#00AEFF>【变更使用武器】
 蓄力时间：0.4秒
 伤害：<word_group=10025>最终</word_group>攻击力的{description_value_01}%
 全蓄力伤害：250%伤害
@@ -1515,9 +1569,9 @@ Effect 5: Affects self. ATK ▲ {description_value_05}% for {description_value_0
 143,314311,米尔克：花漾兔女郎 (Milk: Blooming Bunny),技能2,2143201,21432,怒气爆发 (Outburst),"■若处于害羞状态时，自身
 <color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】【持续】</color>
 ■若自身处于看什么热闹，你们这些家伙！！状态时，每2秒对全体敌人造成
-<color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_02}%的<word_group=10019>分摊伤害</word_group>】</color> (■ Activates only when in Embarrassment status. Affects self.
+<color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_02}%的<word_group=10019>分摊伤害</word_group>】</color> (■ Activates only when in the Embarrassment state. Affects self.
 <color=#00AEFF><word_group=10042>Pierce Damage</word_group> ▲ {description_value_01}% continuously.</color>
-■ Activates only when in Overconfident, Huh?! status. Affects all enemies every 2 sec. 
+■ Activates only when in the Overconfident, Huh?! state. Affects all enemies every 2 sec. 
 <color=#00AEFF>Deals {description_value_02}% of <word_group=10025>final</word_group> ATK as <word_group=10019>distributed damage</word_group>.</color>)",技能2 (Skill 2),icn_skill_penetrationdamage_01
 143,314311,米尔克：花漾兔女郎 (Milk: Blooming Bunny),爆裂,1143301,11433,羞耻心爆发 (Embarrassment Explosion),"■赋予自身
 <color=#00AEFF>【看什么热闹，你们这些家伙！！】：
@@ -2053,7 +2107,7 @@ Incoming Healing ▲ {description_value_04}% for {description_value_05} sec.</co
 ■ Affects the {description_value_02} incapacitated ally unit(s) with the highest <word_group=10025>final</word_group> ATK.
 <color=#00AEFF>Revives with {description_value_03}% HP.</color>
 ■ Activates when this unit's HP is at {description_value_04}% or below. Affects all enemies.
-<color=#00AEFF>Stun for {description_value_05} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c221_ult
+<color=#00AEFF>Stuns for {description_value_05} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c221_ult
 222,422211,红莲 (Scarlet),技能1,2222101,22221,割肉断骨 (Blood for Blood),"■普通攻击命中{description_value_01}次时，自身 
 <color=#00AEFF>【攻击力{description_value_02}% ▲】
 【叠加{description_value_04}次】【持续{description_value_03}秒】 
@@ -2094,7 +2148,7 @@ ATK ▲ {description_value_05}% of the skill user's ATK for {description_value_0
 <word_group=10046>Equally shares HP recovery</word_group> for {description_value_04} sec.</color>
 ■ Activates when Memory Absorption takes effect. Affects self.
 <color=#00AEFF>Restores HP equal to {description_value_08}% of the skill user's <word_group=10025>final</word_group> max HP.</color>
-■ Activates when performing a Full Charge attack while in Memory Incineration status. Affects all enemies.
+■ Activates when performing a Full Charge attack while in the Memory Incineration state. Affects all enemies.
 <color=#00AEFF>Deals {description_value_07}% of <word_group=10025>final</word_group> ATK as damage.</color>
 ■ Affects the enemy if the enemy is the stage target.
 <color=#00AEFF>Deals {description_value_10}% of <word_group=10025>final</word_group> ATK as additional damage.</color>)",技能1 (Skill 1),icn_skill_coredamage_01
@@ -2356,7 +2410,7 @@ Number of <word_group=10038>pellets</word_group> ▲ {description_value_05} for 
 ■ Activates when landing a Full Charge attack during Full Burst. Affects the target.
 <color=#00AEFF>Taunts for {description_value_04} sec.</color>)",技能1 (Skill 1),icn_skill_stathp_01
 240,324011,鲁玛妮 (Rumani),技能2,2240201,22402,增肌时间 (Muscle Time),"■命中目标零件{description_value_01}次时，全体队友
-<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_02}%▲】【持续{description_value_03}秒】</color> (■ Activates when hitting a target's Parts for {description_value_01} time(s). Affects all allies.
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_02}%▲】【持续{description_value_03}秒】</color> (■ Activates after landing {description_value_01} attacks on a target's parts. Affects all allies.
 <color=#00AEFF><word_group=10011>Damage to Parts</word_group> ▲ {description_value_02}% for {description_value_03} sec.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 240,324011,鲁玛妮 (Rumani),爆裂,1240301,12403,万能肌肉 (Almighty Muscle),"■自身
 <color=#00AEFF>【最大体力{description_value_01}%▲】【持续{description_value_02}秒】</color>
@@ -3057,11 +3111,10 @@ ATK ▲ {description_value_03}% continuously.</color>)",技能2 (Skill 2),icn_sk
 <word_group=10042>Pierce Damage</word_group> ▲ {description_value_05}% for {description_value_06} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c315_ult
 316,331611,薇尔维特 (Velvet),技能1,2316101,23161,恶作剧之手 (Sticky Fingers),"■战斗开始时与进入爆裂阶段2时
 <color=#00AEFF>【取得子弹】：
-功能：窃取敌人的子弹，
-来填满自身的<word_group=10098>弹药袋</word_group>。
+功能：窃取敌人的子弹，来填满自身的<word_group=10098>弹药袋</word_group>。
 效果1：对全体敌人造成【减少{description_value_01}%子弹】
 效果2：自身【<word_group=10098>弹药袋</word_group>补充{description_value_02}发】【最多储存{description_value_03}发】【持续】【无法解除】</color>
-■全蓄力攻击时，若未处于全爆裂状态，自身
+■全蓄力攻击时，若未处于全爆裂时间，自身
 <color=#00AEFF>功能：消耗<word_group=10098>弹药袋</word_group>的子弹强化自身。
 效果1：【消耗<word_group=10098>弹药袋</word_group>内的{description_value_04}发<word_group=10099>子弹</word_group>】
 效果2：【攻击力{description_value_05}%▲】【持续{description_value_06}秒】
@@ -3429,7 +3482,7 @@ Restores HP equal to {description_value_03}% of the skill user's <word_group=100
 <color=#00AEFF>【无敌】【持续{description_value_04}秒】【战斗中触发{description_value_05}次】
 【恢复等同于施展者<word_group=10025>最终</word_group>最大体力的{description_value_02}%】
 【战斗中触发{description_value_03}次】</color> (■ Activates when a Defender ally's HP falls below {description_value_01}%. Affects the target Defender ally.
-<color=#00AEFF>Invincible for {description_value_04} sec. Activates {description_value_05} time(s) per battle.
+<color=#00AEFF>Invulnerable for {description_value_04} sec. Activates {description_value_05} time(s) per battle.
 Restores HP equal to {description_value_02}% of the skill user's <word_group=10025>final</word_group> max HP. Activates {description_value_03} time(s) per battle.</color>)",技能2 (Skill 2),icn_skill_heal_01
 381,338111,饼干 (Biscuit),爆裂,1381301,13813,散步训练 (Walk Training),"■对随机{description_value_01}名掩体遭到破坏的队友
 <color=#00AEFF>【以掩体体力{description_value_02}%的状态<word_group=10016>复活掩体</word_group>】</color>
@@ -3496,7 +3549,7 @@ Additional Effect: Pierce</color>
 ■进入爆裂阶段3时，自身
 <color=#00AEFF>【攻击力{description_value_01}%▲】【持续{description_value_02}秒】</color> (■ Activates at the start of battle. Affects self.
 <color=#00AEFF>Summons 4 <word_group=10053>Near Feathers</word_group>.</color>
-■ Activates when entering Burst Skill Stage 3. Affects self.
+■ Activates when entering Burst Stage 3. Affects self.
 <color=#00AEFF>ATK ▲ {description_value_01}% for {description_value_02} sec.</color>)",技能1 (Skill 1),icn_skill_atkup_01
 391,139111,爱因 (Ein),技能2,2391201,23912,羽翼射击 (Feather Shot),"■若已召唤<word_group=10053>新生羽翼</word_group>，随机对{description_value_01}名敌人造成
 <color=#00AEFF>【<word_group=10053>新生羽翼</word_group>攻击：相当于<word_group=10025>最终</word_group>攻击力{description_value_02}%的无视防御力伤害】</color>
@@ -3910,9 +3963,9 @@ Removes Stargazer.</color>)",技能1 (Skill 1),icn_skill_heal_01
 <color=#00AEFF>【目前体力{description_value_02}%▼】</color>
 ■全爆裂时间开始时，仅在自身处于观星者状态下，赋予<word_group=10103>我的偶像</word_group>
 <color=#00AEFF>【<word_group=10066>发射体爆炸伤害</word_group>{description_value_03}%▲】【持续】
-【攻击伤害{description_value_04}%▲】【持续】</color> (■ Activates when entering Full Burst while in Stargazer status with over {description_value_01}% HP. Affects self.
+【攻击伤害{description_value_04}%▲】【持续】</color> (■ Activates when entering Full Burst while in the Stargazer state with over {description_value_01}% HP. Affects self.
 <color=#00AEFF>Current HP ▼ {description_value_02}%</color>
-■ Activates when entering Full Burst while in Stargazer status. Affects <word_group=10103>her favorite pop star</word_group>.
+■ Activates when entering Full Burst while in the Stargazer state. Affects <word_group=10103>her favorite pop star</word_group>.
 <color=#00AEFF><word_group=10066>Projectile Explosion Damage</word_group> ▲ {description_value_03}% continuously.
 Attack Damage ▲ {description_value_04}% continuously.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 441,244111,阿维斯塔 (Avistar),爆裂,1441301,14413,观星者 (Stargazer),"■全体队友
@@ -4066,10 +4119,10 @@ Charge Speed ▲ {description_value_10}% for {description_value_11} sec.</color>
 <color=#00AEFF>【自动射击】
 功能：以七个小矮人攻击已锁定的目标。
 效果1：对全体敌人造成【<word_group=10025>最终</word_group>攻击力{description_value_06}%的伤害】
-效果2：对锁定目标造成【<word_group=10025>最终</word_group>攻击力{description_value_07}%的伤害】【按照自动射击就绪装弹数<word_group=10050>依次攻击</word_group>】</color>
+效果2：对锁定目标造成【<word_group=10025>最终</word_group>攻击力{description_value_07}%的伤害】【依自动射击就绪装弹数<word_group=10050>依次攻击</word_group>】</color>
 ■全蓄力攻击时，若处于七个小矮人全面出击状态，则自身
 <color=#00AEFF>【七个小矮人全面出击使用次数1次▼】</color>
-■普通攻击时，若未处于全爆裂状态，则自身
+■普通攻击时，若未处于全爆裂时间，则自身
 <color=#00AEFF>【解除七个小矮人全面出击】</color> (■ Activates every {description_value_01} sec while charging. Affects the enemy unit nearest to the crosshair that is not the in Lock-On state.
 <color=#00AEFF>Lock-On
 Function: Designates the enemy as a target of Seven Dwarves.
@@ -4110,9 +4163,9 @@ ATK ▲ {description_value_03}% for {description_value_04} sec.
 <word_group=10011>Damage to Parts</word_group> ▲ {description_value_11}% for {description_value_04} sec.</color>
 ■ Activates when entering Burst Stage 3. Affects self.
 <color=#00AEFF>ATK ▲ {description_value_05}% for {description_value_06} sec.</color>
-■ Activates when at Full Charge only while in Seven Dwarves Fully Active status. Affects self.
+■ Activates when at Full Charge only while in the Seven Dwarves Fully Active state. Affects self.
 <color=#00AEFF>Charge Damage ▲ {description_value_07}% for {description_value_08} round(s).
-<word_group=10050>Sequential attack</word_group> damage ▲ {description_value_09}% for {description_value_10} round(s).</color>)",技能2 (Skill 2),icn_skill_statpenetration_01
+<word_group=10050>Sequential Attack</word_group> Damage ▲ {description_value_09}% for {description_value_10} round(s).</color>)",技能2 (Skill 2),icn_skill_statpenetration_01
 471,447111,白雪公主：重型武装 (Snow White: Heavy Arms),爆裂,1471301,14713,七个小矮人全面出击 (Seven Dwarves Fully Active),"■自身
 <color=#00AEFF>【攻击伤害{description_value_03}%▲】【持续{description_value_04}秒】
 【七个小矮人全面出击】
@@ -4137,7 +4190,8 @@ Effect 3: Max ammo loaded by Auto Fire Ready ▲ {description_value_02} continuo
 472,447211,红莲：弑神 (Scarlet: Goddeath),技能1,2472101,24721,花无十一日红·开花 (Beyond the Fade: Bloom),"■战斗开始时，自身
 <color=#00AEFF>【<word_group=10111>临战</word_group>：明镜止水】
 功能：普通攻击将发射大范围的穿透攻击，并对敌人造成额外伤害。
-效果1：自身【穿透特化】【持续】【无法解除】
+效果1：自身【穿透特化】【持续】
+【无法解除】
 效果2：自身【普通攻击暴击率{description_value_01}%▲】【持续】【无法解除】
 效果3：普通攻击时，对距离瞄准线最近的1名敌人造成【居合：<word_group=10025>最终</word_group>攻击力{description_value_02}%的额外伤害】</color>
 ■全爆裂时间开始时，自身
@@ -4166,7 +4220,8 @@ Effect 2: Attack Damage ▲ {description_value_05}% for {description_value_06} s
 Effect 3: Iai's additional damage is <word_group=10084>scaled</word_group> by 100% for {description_value_07} sec. This effect cannot be removed.</color>)",技能2 (Skill 2),icn_skill_statcritical_01
 472,447211,红莲：弑神 (Scarlet: Goddeath),爆裂,1472301,14723,花无十一日红·弑神 (Beyond the Fade: Goddeath),"■自身
 <color=#00AEFF>【花无十一日红·满开：变更使用武器】
-功能：强化自身，并进行更大范围的普通攻击。
+功能：强化自身，
+并进行更大范围的普通攻击。
 伤害：<word_group=10025>最终</word_group>攻击力{description_value_01}%的伤害
 持续时间：{description_value_02}秒
 额外效果
@@ -4209,7 +4264,8 @@ Gains <word_group=10093>immunity to effects that decrease charge speed</word_gro
 ■全爆裂时间开始时，自身与所有处于<word_group=10111>临战</word_group>状态的队友
 <color=#00AEFF>【以施展者为基准的攻击力{description_value_05}%▲】【持续{description_value_06}秒】</color>
 ■全蓄力攻击时，对距离瞄准线最近的1名敌人
-<color=#00AEFF>【造成相当于<word_group=10025>最终</word_group>攻击力{description_value_07}%的额外伤害】</color> (■ Activates when Full Charge is maintained for {description_value_01} or more seconds while this unit is not in the Goddess Blessing state. Affects self.
+<color=#00AEFF>【造成相当于<word_group=10025>最终</word_group>攻击力{description_value_07}%的
+额外伤害】</color> (■ Activates when Full Charge is maintained for {description_value_01} or more seconds while this unit is not in the Goddess Blessing state. Affects self.
 <color=#00AEFF>Creates a shared <word_group=10023>shield</word_group> with HP equal to {description_value_02}% of the skill user's <word_group=10025>final</word_group> max HP that protects all allies from damage. This shield is removed when charging ends.</color>
 ■ Activates when Full Charge is maintained for {description_value_01} or more seconds while this unit is not in the Goddess Blessing state. Affects all allies.
 <color=#00AEFF>Goddess Blessing: DEF ▲ {description_value_03}% of the skill user's DEF for {description_value_04} sec.</color>
@@ -4344,7 +4400,7 @@ Number of ghosts ▼ {description_value_06}.</color>)",爆裂技能 (Burst Skill
 {description_value_04}%的额外伤害】</color> (■ Activates when entering Burst Stage 3. Affects self.
 <color=#00AEFF>ATK ▲ {description_value_01}% of the skill user's <word_group=10025>final</word_group> max HP for {description_value_02} sec.</color>
 ■ Activates when performing a Full Charge attack. Affects self.
-<color=#00AEFF>Charge Speed ▲ {description_value_03}%. Removed upon reloading to max ammunition.</color>
+<color=#00AEFF>Charge Speed ▲ {description_value_03}%. This effect is canceled upon reloading to max ammunition.</color>
 ■ Activates when landing a Full Charge attack. Affects the target.
 <color=#00AEFF>Deals {description_value_04}% of <word_group=10025>final</word_group> ATK as additional damage.</color>)",技能1 (Skill 1),icn_skill_atkup_01
 511,451111,灰姑娘 (Cinderella),技能2,2511201,25112,无痕之镜 (Dirt-Resistant Mirror),"■战斗开始时，自身
@@ -4423,9 +4479,9 @@ Reloads {description_value_03}% of ammo.</color>
 【<word_group=10042>穿透伤害</word_group>{description_value_05}%▲】【持续】</color> (■ Activates when Prediction ends. Affects self.
 <color=#00AEFF>Removes {description_value_01}% of ammo.
 Heat Emission: Reload Ratio ▼ {description_value_02}%. <word_group=10059>Removes Heat Emission under certain conditions</word_group>.</color>
-■ Activates only when in Heat Emission status. Affects self.
+■ Activates only when in the Heat Emission state. Affects self.
 <color=#00AEFF>Restores HP equal to {description_value_03}% of the skill user's <word_group=10025>final</word_group> max HP every second. This effect is continuous.</color>
-■ Activates only when in Heat Emission status. Affects all allies.
+■ Activates only when in the Heat Emission state. Affects all allies.
 <color=#00AEFF><word_group=10014>Burst Gauge filling speed</word_group> ▲ {description_value_04}% continuously.
 <word_group=10042>Pierce Damage</word_group> ▲ {description_value_05}% continuously.</color>)",技能1 (Skill 1),icn_skill_heal_01
 514,451411,格拉维 (Grave),技能2,2514201,25142,过热 (Overheat),"■普通攻击命中{description_value_01}次时，自身
@@ -4438,7 +4494,7 @@ Heat Emission: Reload Ratio ▼ {description_value_02}%. <word_group=10059>Remov
 <color=#00AEFF>【过热II：攻击力{description_value_04}%▲】【持续】</color>
 {description_value_05}次：处于预知未来和过热II状态时，
 <color=#00AEFF>【过热III：攻击伤害{description_value_06}%▲】【持续】</color> (■ Activates after landing {description_value_01} normal attacks. Affects self.
-<color=#00AEFF>Overheat I: ATK ▲ {description_value_02}%. Removed upon reloading to max ammunition.</color>
+<color=#00AEFF>Overheat I: ATK ▲ {description_value_02}%. This effect is canceled upon reloading to max ammunition.</color>
 ■ Activates when landing a normal attack after Prediction takes effect. Affects self.
 <color=#00AEFF>Effects vary according to the number of attacks landed. <word_group=10028>Each subsequent effect triggers all effects before it</word_group>:</color>
 {description_value_03} attacks landed: While in the Prediction and Overheat I states,
@@ -4606,13 +4662,13 @@ Removes Maillard.</color>)",技能1 (Skill 1),icn_skill_atkup_01
 <color=#00AEFF>【实在的料理：以施展者为基准的防御力{description_value_07}%▲】【持续{description_value_08}秒】
 【<word_group=10005>解除减益效果</word_group>1个】</color>
 ■进入全爆裂时间时，处于美拉德或焯水状态的目标
-<color=#00AEFF>【以施展者为基准的攻击力{description_value_09}%▲】【持续{description_value_10}秒】</color> (■ Activates after performing {description_value_02} normal, non-Full-Charge attacks. Affects all allies not in Reliable Cooking status.
+<color=#00AEFF>【以施展者为基准的攻击力{description_value_09}%▲】【持续{description_value_10}秒】</color> (■ Activates after performing {description_value_02} normal, non-Full-Charge attacks. Affects all allies not in the Reliable Cooking state.
 <color=#00AEFF>Reliable Cooking: DEF ▲ {description_value_03}% of the skill user's DEF for {description_value_04} sec.
 <word_group=10005>Removes 1 debuff</word_group>.</color>
-■ Activates after Full Charge is maintained for {description_value_05} or more seconds {description_value_06} time(s). Affects all allies not in Reliable Cooking status.
+■ Activates after Full Charge is maintained for {description_value_05} or more seconds {description_value_06} times. Affects all allies not in the Reliable Cooking state.
 <color=#00AEFF>Reliable Cooking: DEF ▲ {description_value_07}% of the skill user's DEF for {description_value_08} sec.
 <word_group=10005>Removes 1 debuff</word_group>.</color>
-■ Activates when entering Full Burst. Affects all targets in Maillard or Blanching status.
+■ Activates when entering Full Burst. Affects all targets in the Maillard or Blanching states.
 <color=#00AEFF>ATK ▲ {description_value_09}% of the skill user's ATK for {description_value_10} sec.</color>)",技能2 (Skill 2),icn_skill_debuffremove_01
 521,352111,克劳斯特 (Crust),爆裂,1521301,15213,真正的味道 (True Flavor),"■全体队友
 <color=#00AEFF>【攻击伤害{description_value_01}%▲】【持续{description_value_02}秒】</color>
@@ -4625,15 +4681,81 @@ Removes Maillard.</color>)",技能1 (Skill 1),icn_skill_atkup_01
 <color=#00AEFF><word_group=10019>Distributed Damage</word_group> ▲ {description_value_03}% for {description_value_04} sec.</color>
 ■ Affects all allies when in the Blanching state.
 <color=#00AEFF>Sustained Damage ▲ {description_value_05}% for {description_value_06} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c521_ult
-530,253011,思凯 (Sky),技能1,2302101,23021,战术：装甲强化 (Tactic: Enhance Armor),"■普通攻击命中时，有{description_value_04}%的几率使剩余的体力数值最低的{description_value_01}名队友
-<color=#00AEFF>【防御力{description_value_02}% ▲】【持续{description_value_03}秒】</color> (■ There is a {description_value_04}% chance of activating after landing a normal attack. Affects the {description_value_01} ally unit(s) with the lowest remaining HP.
-<color=#00AEFF>DEF ▲ {description_value_02}% for {description_value_03} sec.</color>)",技能1 (Skill 1),icn_skill_defup_01
-530,253011,思凯 (Sky),技能2,1302201,13022,战术：精准射击 (Tactic: Crack Shot),"■<word_group=10025>最终</word_group>攻击力最高的{description_value_01}名队友
-<color=#00AEFF>【暴击率{description_value_02}%▲】【持续{description_value_03}秒】</color> (■ Affects {description_value_01} ally unit(s) with the highest <word_group=10025>final</word_group> ATK. 
-<color=#00AEFF>Critical Rate ▲ {description_value_02}% for {description_value_03} sec.</color>)",技能2 (Skill 2),icn_skill_statcritical_01
-530,253011,思凯 (Sky),爆裂,1302301,13023,战术：功率提升 (Tactic: Power Boost),"■全体队友
-<color=#00AEFF>【攻击力{description_value_01}% ▲】【持续{description_value_02}秒】</color> (■ Affects all allies.
-<color=#00AEFF>ATK ▲ {description_value_01}% for {description_value_02} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c302_ult
+522,352211,布蕾德：圣诞蛋糕 (Bready: Santa Stollen),技能1,2522101,25221,欢乐快递 (Merry Delivery),"■战斗开始时及全爆裂时间结束时，
+<color=#00AEFF>【品尝时间】：
+功能：品尝队友后，根据体力状态制作<word_group=10112>礼物</word_group>。
+效果1：依体力达{description_value_01}%以上的队友妮姬数量，自身
+【<word_group=10112>礼物</word_group>（可爱心意）：<word_group=10009>优越代码攻击伤害</word_group>{description_value_02}%▲】【最多{description_value_03}份】【持续】【无法解除】
+效果2：依体力低于{description_value_01}%的队友妮姬数量，自身
+【<word_group=10112>礼物</word_group>（疗愈心意）：依攻击伤害比例恢复{description_value_04}%】【最多{description_value_05}份】【持续】【无法解除】</color>
+■全爆裂时间开始时，若自身处于<word_group=10112>礼物</word_group>状态，全体队友
+<color=#00AEFF>【红色口味：以施展者为基准的攻击力{description_value_06}%X<word_group=10112>礼物</word_group>（可爱心意）数量▲】【持续{description_value_07}秒】
+【绿色口味：恢复相当于施展者<word_group=10025>最终</word_group>最大体力的{description_value_08}%X<word_group=10112>礼物</word_group>（疗愈心意）数量】
+【<word_group=10101>解除</word_group><word_group=10112>礼物</word_group>（可爱心意）】
+【<word_group=10101>解除</word_group><word_group=10112>礼物</word_group>（疗愈心意）】</color> (■ Activates at the start of battle and when Full Burst ends.
+<color=#00AEFF>Tasting Time
+Function: Bready tastes her allies and then creates <word_group=10112>gifts</word_group> according to their current HP.
+Effect 1: Creates as many gifts as there are allies with {description_value_01}% or more HP. Affects self.
+<word_group=10112>Gift</word_group> (Lovely Present): <word_group=10009>Elemental Advantage Attack Damage</word_group> ▲ {description_value_02}%. This effect is continuous and cannot be removed. Up to {description_value_03} of these gifts can be created.
+Effect 2: Creates as many gifts as there are allies with less than {description_value_01}% HP. Affects self.
+<word_group=10112>Gift</word_group> (Healing Present): Restores HP equal to {description_value_04}% of attack damage. This effect is continuous and cannot be removed. Up to {description_value_05} of these gifts can be created.</color>
+■ Activates when entering Full Burst while this unit is in a <word_group=10112>Gift</word_group> state. Affects all allies.
+<color=#00AEFF>Red Flavor: ATK ▲ {description_value_06}% of the skill user's ATK x <word_group=10112>Gift</word_group> (Lovely Present) count. Lasts for {description_value_07} sec.
+Green Flavor: Restores HP equal to {description_value_08}% of the skill user's <word_group=10025>final</word_group> max HP x <word_group=10112>Gift</word_group> (Healing Present) count.
+<word_group=10101>Cancels</word_group> <word_group=10112>Gift</word_group> (Lovely Present).
+<word_group=10101>Cancels</word_group> <word_group=10112>Gift</word_group> (Healing Present).</color>)",技能1 (Skill 1),icn_skill_heal_01
+522,352211,布蕾德：圣诞蛋糕 (Bready: Santa Stollen),技能2,2522201,25222,奇迹快递 (Miracle Delivery),"■维持全蓄力状态{description_value_01}秒以上时，
+若自身处于<word_group=10112>礼物</word_group>（疗愈心意）状态，全体队友
+<color=#00AEFF>【<word_group=10006>不屈</word_group>】【持续{description_value_02}秒】【战斗中触发1次】</color>
+■进入爆裂2阶时，自身
+<color=#00AEFF>【姜饼：攻击伤害{description_value_03}%▲】【最多{description_value_04}块】【持续{description_value_07}秒】【无法解除】</color>
+■使用爆裂技能时，若自身的姜饼数量已达上限，全体队友
+<color=#00AEFF>【<word_group=10002>重新进入爆裂</word_group> 2阶】</color>
+■进入爆裂2阶时，全体风压代码队友
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group>{description_value_05}%▲】【叠加{description_value_06}次】【持续{description_value_08}秒】</color> (■ Activates when Full Charge is maintained for {description_value_01} or more sec while this unit is in the <word_group=10112>Gift</word_group> (Healing Present) state. Affects all allies.
+<color=#00AEFF><word_group=10006>Indomitability</word_group> for {description_value_02} sec. Activates once per battle.</color>
+■ Activates when entering Burst Stage 2. Affects self.
+<color=#00AEFF>Gingerbread Cookies: Attack Damage ▲ {description_value_03}% for {description_value_07} sec. Max number of Gingerbread Cookies: {description_value_04}. This effect cannot be removed.</color>
+■ Activates when using Burst Skill while having the max number of Gingerbread Cookies. Affects all allies.
+<color=#00AEFF><word_group=10002>Re-enters Burst</word_group> Stage 2.</color>
+■ Activates when entering Burst Stage 2. Affects all Wind Code allies.
+<color=#00AEFF><word_group=10009>Elemental Advantage Attack Damage</word_group> ▲ {description_value_05}% for {description_value_08} sec. Stacks up to {description_value_06} times.</color>)",技能2 (Skill 2),icn_skill_atkup_01
+522,352211,布蕾德：圣诞蛋糕 (Bready: Santa Stollen),爆裂,1522301,15223,甜蜜礼物 (Sweet Present),"■自身
+<color=#00AEFF>【攻击力{description_value_01}%▲】【持续{description_value_02}秒】</color>
+■对全体敌人造成
+<color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_03}%X姜饼数量的额外伤害】
+【<word_group=10101>解除</word_group>姜饼状态】</color> (■ Affects self.
+<color=#00AEFF>ATK ▲ {description_value_01}% for {description_value_02} sec.</color>
+■ Affects all enemies.
+<color=#00AEFF>Deals {description_value_03}% of <word_group=10025>final</word_group> ATK x number of Gingerbread Cookies as additional damage.
+<word_group=10101>Cancels</word_group> Gingerbread Cookies.</color>)",爆裂技能 (Burst Skill),icn_skill_c522_ult
+530,253011,思凯 (Sky),技能1,2530101,25301,Taxiway to heaven (Taxiway to Heaven),"■维持全蓄力状态{description_value_01}秒以上时，若自身不处于宁死不屈状态，则全体队友
+<color=#00AEFF>【宁死不屈：<word_group=10039>减益效果免疫</word_group>{description_value_02}个】【持续{description_value_03}秒】【战斗中触发{description_value_04}次】</color>
+■维持全蓄力状态{description_value_05}秒以上时，自身
+<color=#00AEFF>【穿透特化】【持续{description_value_06}秒】
+【<word_group=10042>穿透伤害</word_group>{description_value_07}%▲】【持续{description_value_08}秒】</color> (■ Activates when Full Charge is maintained for {description_value_01} or more seconds while this unit is not in the Defiant Spirit state. Affects all allies.
+<color=#00AEFF>Defiant Spirit: Grants <word_group=10039>debuff immunity</word_group> to {description_value_02} debuff(s) for {description_value_03} sec. Activates {description_value_04} time(s) per battle.</color>
+■ Activates when Full Charge is maintained for {description_value_05} or more seconds. Affects self.
+<color=#00AEFF>Gains Pierce for {description_value_06} sec.
+<word_group=10042>Pierce Damage</word_group> ▲ {description_value_07}% for {description_value_08} sec.</color>)",技能1 (Skill 1),icn_skill_debuffimmune_01
+530,253011,思凯 (Sky),技能2,2530201,25302,Runway to hell (Runway to Hell),"■全爆裂时间开始时，全体队友
+<color=#00AEFF>【以施展者为基准的攻击力{description_value_01}%▲】【持续{description_value_02}秒】</color>
+■士气高昂状态解除时，全体队友
+<color=#00AEFF>【士气低落：以施展者为基准的攻击力{description_value_03}%▼】【持续{description_value_04}秒】</color>
+■仅限处于士气低落状态时，自身
+<color=#00AEFF>【精神不振：昏迷】【持续{description_value_05}秒】</color> (■ Activates when entering Full Burst. Affects all allies.
+<color=#00AEFF>ATK ▲ {description_value_01}% of the skill user's ATK for {description_value_02} sec.</color>
+■ Activates when High Tension is removed. Affects all allies.
+<color=#00AEFF>Low Tension: ATK ▼ {description_value_03}% of the skill user's ATK for {description_value_04} sec.</color>
+■ Activates only when in the Low Tension state. Affects self.
+<color=#00AEFF>Low Energy: Stuns for {description_value_05} sec.</color>)",技能2 (Skill 2),icn_skill_atkup_01
+530,253011,思凯 (Sky),爆裂,1530301,15303,FLY! ROCK! (Fly! Rock!),"■全体队友
+<color=#00AEFF>【士气高昂：<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】【叠加{description_value_02}次】【持续{description_value_03}秒】</color>
+■自身
+<color=#00AEFF>【攻击力{description_value_04}%▲】【持续{description_value_05}秒】</color> (■ Affects all allies.
+<color=#00AEFF>High Tension: <word_group=10042>Pierce Damage</word_group> ▲ {description_value_01}% for {description_value_03} sec. Stacks up to {description_value_02} times.</color>
+■ Affects self.
+<color=#00AEFF>ATK ▲ {description_value_04}% for {description_value_05} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c530_ult
 532,253211,索拉 (Sora),技能1,2532101,25321,搭乘手续 (Boarding Procedure),"■战斗开始时，自身
 <color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】【持续】</color> (■ Activates at the start of battle. Affects self.
 <color=#00AEFF>Outgoing Healing ▲ {description_value_01}% continuously.</color>)",技能1 (Skill 1),icn_skill_heal_01
@@ -4814,7 +4936,7 @@ Judgment: Damage taken ▲ {description_value_04}% for {description_value_05} se
 <color=#00AEFF>Delusion: Creates a <word_group=10023>shield</word_group> with HP equal to {description_value_01}% of the skill user's <word_group=10025>final</word_group> max HP. This effect is continuous.</color>
 ■ Activates when Delusion ends. Affects self.
 <color=#00AEFF>Delusion Shattered: Activates up to {description_value_02} time(s). This effect is continuous.
-Effect 1: Imagined Heartbreak: <word_group=10004>Prevents being targeted by single-target attacks</word_group> for {description_value_03} sec x Delusion Shattered count. This effect is removed upon taking a direct hit.
+Effect 1: Imagined Heartbreak: <word_group=10004>Prevents being targeted by single-target attacks</word_group> for {description_value_03} sec x Delusion Shattered stack. This effect is removed upon taking a direct hit.
 Effect 2: Stuns for {description_value_03} sec per Delusion Shattered stack.</color>
 ■ Activates when performing a normal attack while not in the Delusion state. Affects self.
 <color=#00AEFF>Delusion: Creates a <word_group=10023>shield</word_group> with HP equal to {description_value_01}% of the skill user's <word_group=10025>final</word_group> max HP. This effect is continuous.</color>
@@ -4830,11 +4952,11 @@ Effect 2: Stuns for {description_value_03} sec per Delusion Shattered stack.</co
 <color=#00AEFF>【以施展者为基准的攻击力{description_value_04}%▲】
 【持续】</color> (■ Activates at the start of battle. Affects all allies (except self).
 <color=#00AEFF><word_group=10094>Damage taken from Electric Code enemies</word_group> ▼ {description_value_05}% for {description_value_07} sec. Activates {description_value_06} time(s) per battle.</color>
-■ Activates only while in Delusion status. Affects self.
+■ Activates only while in the Delusion state. Affects self.
 <color=#00AEFF><word_group=10014>Burst Gauge filling speed</word_group> ▲ {description_value_01}% continuously.
 ATK ▲ {description_value_02}% continuously.
 <word_group=10094>Damage taken from Electric Code enemies</word_group> ▼ {description_value_03}% continuously.</color>
-■ Activates only while in Shared Delusion status. Affects all allies (except self).
+■ Activates only while in the Shared Delusion state. Affects all allies (except self).
 <color=#00AEFF>ATK ▲ {description_value_04}% of the skill user's ATK continuously.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 582,258211,蕾贝儿 (Label),爆裂,1582301,15823,爆炸之心 (Bursting Heart),"■自身
 <color=#00AEFF>【最大体力{description_value_01}%▲】【持续{description_value_02}秒】
@@ -4931,10 +5053,10 @@ Effect 3: Attack Damage ▲ {description_value_03}% continuously.</color>
 ■进入爆裂3阶时，若自身处于<word_group=10102>舞台定位</word_group>：歌唱的状态，全体队友
 <color=#00AEFF>【暴击率{description_value_01}%▲】【持续{description_value_02}秒】
 【<word_group=10066>发射体爆炸伤害</word_group>{description_value_03}%▲】【持续{description_value_04}秒】
-【<word_group=10042>穿透伤害</word_group>{description_value_05}%▲】【持续{description_value_06}秒】</color> (■ Activates when entering Burst Stage 3 while not in Sing Along status. Affects self.
+【<word_group=10042>穿透伤害</word_group>{description_value_05}%▲】【持续{description_value_06}秒】</color> (■ Activates when entering Burst Stage 3 while not in the Sing Along state. Affects self.
 <color=#00AEFF><word_group=10101>Cancels</word_group> <word_group=10102>Assigned Part</word_group>: Singing.</color>
 <color=#00AEFF><word_group=10101>Cancels</word_group> <word_group=10102>Assigned Part</word_group>: Dancing.</color>
-■ Activates when entering Burst Stage 3 while in <word_group=10102>Assigned Part</word_group>: Singing status. Affects all allies.
+■ Activates when entering Burst Stage 3 while in the <word_group=10102>Assigned Part</word_group>: Singing state. Affects all allies.
 <color=#00AEFF>Critical Rate ▲ {description_value_01}% for {description_value_02} sec.
 <word_group=10066>Projectile Explosion Damage</word_group> ▲ {description_value_03}% for {description_value_04} sec.
 <word_group=10042>Pierce Damage</word_group> ▲ {description_value_05}% for {description_value_06} sec.</color>)",技能2 (Skill 2),icn_skill_statcritical_01
@@ -4947,9 +5069,9 @@ Effect 3: Attack Damage ▲ {description_value_03}% continuously.</color>
 <color=#00AEFF>【合唱：攻击伤害{description_value_01}%▲】【持续{description_value_02}秒】
 【最大装弹数{description_value_03}%▲】【持续{description_value_04}秒】
 【暴击伤害{description_value_05}%▲】【持续{description_value_06}秒】</color> (■ Affects self.
-<color=#00AEFF>Only one <word_group=10102>Assigned Part</word_group> is applied according to Mint's current status.</color>
-Status 1: If in the <word_group=10102>Assigned Part</word_group>: Dancing status, Mint gains <word_group=10102>Assigned Part</word_group>: Singing. This effect is continuous and cannot be removed.
-Status 2: If not in the <word_group=10102>Assigned Part</word_group>: Dancing status, Mint gains <word_group=10102>Assigned Part</word_group>: Dancing. This effect is continuous and cannot be removed.
+<color=#00AEFF>Only one <word_group=10102>Assigned Part</word_group> is applied according to Mint's current state.</color>
+State 1: If in the <word_group=10102>Assigned Part</word_group>: Dancing state, Mint gains <word_group=10102>Assigned Part</word_group>: Singing. This effect is continuous and cannot be removed.
+State 2: If not in the <word_group=10102>Assigned Part</word_group>: Dancing state, Mint gains <word_group=10102>Assigned Part</word_group>: Dancing. This effect is continuous and cannot be removed.
 ■ Affects all allies.
 <color=#00AEFF>Sing Along: Attack Damage ▲ {description_value_01}% for {description_value_02} sec.
 Max Ammunition Capacity ▲ {description_value_03}% for {description_value_04} sec.
@@ -4964,7 +5086,7 @@ Critical Damage ▲ {description_value_05}% for {description_value_06} sec.</col
 <color=#00AEFF><word_group=10066>Projectile Explosion Damage</word_group> ▲ {description_value_01}% for {description_value_02} sec.
 <word_group=10042>Pierce Damage</word_group> ▲ {description_value_03}% for {description_value_04} sec.
 ATK ▲ {description_value_05}% of the skill user's ATK for {description_value_06} sec.</color>
-■ Activates only while in Performance status. Affects self.
+■ Activates only while in the Performance state. Affects self.
 <color=#00AEFF>Outgoing Healing ▲ {description_value_07}% continuously.
 Gains Pierce. This effect is continuous.</color>)",技能1 (Skill 1),icn_skill_heal_01
 601,360111,普莉卡 (Prika),技能2,2601201,26012,再来一首！ (One More Song!),"■全爆裂时间开始时，自身
@@ -5023,7 +5145,7 @@ Just kidding. When you ask AI questions in the future, remember to thank it afte
 620,162011,白鹤 (Snow Crane),技能1,2620101,26201,专属誓约 (Exclusive Agreement),"■仅限自身不在解除誓约状态时，赋予全体队友
 <color=#00AEFF>【恢复专属誓约：以施展者为基准的最大体力{description_value_01}%▲】【持续】</color>
 ■<word_group=10027>恢复效果生效时</word_group>，若不是自身施放的恢复效果，则赋予自身
-<color=#00AEFF>【违反誓约证明：给予的体力恢复量{description_value_02}%▼】【最多{description_value_03}次】【持续】</color> (■ Activates only while not in Terminated Contract status. Affects all allies.
+<color=#00AEFF>【违反誓约证明：给予的体力恢复量{description_value_02}%▼】【最多{description_value_03}次】【持续】</color> (■ Activates only while not in the Terminated Contract state. Affects all allies.
 <color=#00AEFF>Exclusive Recovery Agreement: Max HP ▲ {description_value_01}% of the skill user's max HP continuously.</color>
 ■ Activates when <word_group=10027>recovery takes effect</word_group> if the recovery is not coming from this unit. Affects self.
 <color=#00AEFF>Proof of Violation: Outgoing Healing ▼ {description_value_02}% continuously, up to {description_value_03} time(s).</color>)",技能1 (Skill 1),icn_skill_stathp_01
@@ -5555,9 +5677,9 @@ Effect: The damage multiplier of Eagle Eye-Type Exospine is <word_group=10084>sc
 <color=#00AEFF>Vital Attack: <word_group=10011>Damage to Parts</word_group> ▲ {description_value_01}% for {description_value_02} sec.</color>
 ■ Activates when entering Full Burst. Affects self.
 <color=#00AEFF>Vital Attack: <word_group=10011>Damage to Parts</word_group> ▲ {description_value_01}% for {description_value_02} sec.</color>
-■ Activates when an ally or self <word_group=10052>destroys an enemy's part</word_group>. Affects self if self is not in A.N. Mode status.
-<color=#00AEFF>Single Point Attack: Sustained damage ▲ {description_value_03}% for {description_value_04} sec.
-Removes Vital Attack.</color>)",技能2 (Skill 2),icn_skill_atkup_01
+■ Activates when an ally or this unit <word_group=10052>destroys an enemy's part</word_group> while this unit is not in the A.N. Mode state. Affects self.
+<color=#00AEFF>Single Point Attack: Sustained Damage ▲ {description_value_03}% for {description_value_04} sec.
+Cancels Vital Attack.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 851,585111,渡鸦 (Raven),爆裂,1851301,18513,飙风 (Tempest),"■对全体敌人（包括零件）造成
 <color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_01}%的爆裂技能伤害】</color>
 ■对自身施加
@@ -5567,7 +5689,7 @@ Removes Vital Attack.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 <color=#00AEFF>Deals {description_value_01}% of <word_group=10025>final</word_group> ATK as Burst Skill damage.</color>
 ■ Affects self.
 <color=#00AEFF>A.N. Mode
-Effect 1: Removes Single Point Attack.
+Effect 1: Cancels Single Point Attack.
 Effect 2: Sustained damage ▲ {description_value_02}% for {description_value_03} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c851_ult
 852,585203,百合 (Lily),技能1,1852101,18521,精密调整 (Precise Adjustment),"■随机1名队友
 <color=#00AEFF>【以施展者为基准的攻击力 {description_value_01}%▲】【持续{description_value_02}秒】</color> (■ Affects 1 random ally unit.
@@ -5598,7 +5720,7 @@ ATK ▲ {description_value_02}% of the skill user's ATK for {description_value_0
 ■每{description_value_10}秒自身
 <color=#00AEFF>【超感知{description_value_11}%▼】</color> (■ Activates at the start of battle. Affects self.
 <color=#00AEFF>Charges Extrasensory to {description_value_01}%, up to {description_value_02}%. This effect is continuous and cannot be removed.</color>
-■ Activates while in Extrasensory status. Affects self.
+■ Activates while in the Extrasensory state. Affects self.
 <color=#00AEFF>Effects vary according to the charge level of Extrasensory. <word_group=10028>Each subsequent effect triggers all effects before it</word_group>:
 Only when at {description_value_02}%: Dodging Bullets: Invulnerable for {description_value_03} sec.
 Only when above {description_value_04}%: ATK ▲ {description_value_05}%. This effect is continuous and cannot be removed.

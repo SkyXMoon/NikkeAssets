@@ -1,0 +1,30 @@
+{
+  "code": "c522",
+  "ResourceId": 522,
+  "nameCode": "5189",
+  "中文名": "布蕾德：圣诞蛋糕",
+  "英文名": "Bready: Santa Stollen",
+  "稀有度": "SSR",
+  "企业": "泰特拉",
+  "职业": "火力",
+  "属性": "风压",
+  "爆裂": "爆裂II",
+  "部队": "食用油部队",
+  "立绘": "是",
+  "skins": [
+    "00"
+  ],
+  "si_files": [
+    "si_c522_00_s.png"
+  ],
+  "skill_icons": [
+    "icn_skill_heal_01",
+    "icn_skill_atkup_01",
+    "icn_skill_c522_ult"
+  ],
+  "Skill1Id": "2522101",
+  "Skill2Id": "2522201",
+  "UltiSkillId": "1522301",
+  "combat": "{\"combatPowerLv200\": \"\", \"hp\": \"13500\", \"attack\": \"600\", \"defense\": \"76\"}",
+  "images_dir": "global/characters/c522/images"
+}
