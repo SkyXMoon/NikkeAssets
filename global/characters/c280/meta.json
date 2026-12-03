@@ -13,11 +13,13 @@
   "立绘": "是",
   "skins": [
     "00",
-    "01"
+    "01",
+    "02"
   ],
   "si_files": [
     "si_c280_00_s.png",
-    "si_c280_01_s.png"
+    "si_c280_01_s.png",
+    "si_c280_02_s.png"
   ],
   "skill_icons": [
     "icn_skill_criticaldamage_01",

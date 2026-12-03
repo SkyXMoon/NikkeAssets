@@ -12,7 +12,7 @@ c019,19,5185,玛丽安：女王,Marian: Queen,00|01,2,icn_skill_damage_01|icn_sk
 c020,20,3003,德尔塔,Delta,00,1,icn_skill_stathp_01|icn_skill_defup_01|icn_skill_c020_ult,global/characters/c020,global/characters/c020/meta.json,2020101,2020201,1020301
 c022,22,5015,西格娜,Signal,00|01,2,icn_skill_atkdown_01|icn_skill_heal_01|icn_skill_c022_ult,global/characters/c022,global/characters/c022/meta.json,2022101,2022201,1022301
 c023,23,5154,德尔塔：怪盗忍者,Delta: Ninja Thief,00|01,2,icn_skill_damagereductionup_01|icn_skill_barrier_01|icn_skill_c023_ult,global/characters/c023,global/characters/c023/meta.json,2023101,2023201,1023301
-c030,30,5016,波莉,Poli,00|01|02,3,icn_skill_atkdown_01|icn_skill_defup_01|icn_skill_c030_ult,global/characters/c030,global/characters/c030/meta.json,2030101,1030201,1030301
+c030,30,5016,波莉,Poli,00|01|02|03,4,icn_skill_atkdown_01|icn_skill_defup_01|icn_skill_c030_ult,global/characters/c030,global/characters/c030/meta.json,2030101,1030201,1030301
 c032,32,5017,米兰达,Miranda,00|01,2,icn_skill_stataccuracycircle_01|icn_skill_criticaldamage_01|icn_skill_c032_ult,global/characters/c032,global/characters/c032/meta.json,2032101,2032201,1032301
 c033,33,5082,基里,Quiry,00,1,icn_skill_atkup_01|icn_skill_stathp_01|icn_skill_c033_ult,global/characters/c033,global/characters/c033/meta.json,2033101,2033201,1033301
 c034,34,5190,基里：眼花驯鹿,Quiry: Blind Rudolph,00,1,icn_skill_damage_01|icn_skill_atkup_01|icn_skill_c034_ult,global/characters/c034,global/characters/c034/meta.json,2034101,2034201,1034301
@@ -100,7 +100,7 @@ c262,262,5156,莉贝雷利奥,Liberalio,00|01,2,icn_skill_atkup_01|icn_skill_atk
 c270,270,5008,布兰儿,Blanc,00|01|02|03,4,icn_skill_barrier_01|icn_skill_heal_01|icn_skill_c270_ult,global/characters/c270,global/characters/c270/meta.json,2270101,2270201,1270301
 c271,271,5009,诺亚尔,Noir,00|01|02,3,icn_skill_atkup_01|icn_skill_statammo_01|icn_skill_c271_ult,global/characters/c271,global/characters/c271/meta.json,2271101,2271201,1271301
 c272,272,5049,露姬,Rouge,00|01,2,icn_skill_stathp_01|icn_skill_stathp_01|icn_skill_c272_ult,global/characters/c272,global/characters/c272/meta.json,2272101,2272201,1272301
-c280,280,5045,罗珊娜,Rosanna,00|01,2,icn_skill_criticaldamage_01|icn_skill_atkup_01|icn_skill_c280_ult,global/characters/c280,global/characters/c280/meta.json,2280101,2280201,1280301
+c280,280,5045,罗珊娜,Rosanna,00|01|02,3,icn_skill_criticaldamage_01|icn_skill_atkup_01|icn_skill_c280_ult,global/characters/c280,global/characters/c280/meta.json,2280101,2280201,1280301
 c281,281,1021,牡丹,Moran,00|01|02,3,icn_skill_defup_01|icn_skill_stathp_01|icn_skill_c281_ult,global/characters/c281,global/characters/c281/meta.json,2281101,2281201,1281301
 c282,282,1012,樱花,Sakura,00|01,2,icn_skill_defup_01|icn_skill_atkup_01|icn_skill_c282_ult,global/characters/c282,global/characters/c282/meta.json,2282101,2282201,1282301
 c283,283,5116,罗珊娜：高雅海洋,Rosanna: Chic Ocean,00,1,icn_skill_atkup_01|icn_skill_damage_01|icn_skill_c283_ult,global/characters/c283,global/characters/c283/meta.json,2283101,1283101,1283301
@@ -132,7 +132,7 @@ c351,351,5063,安克,Anchor,00|01,2,icn_skill_attention_01|icn_skill_atkup_01|ic
 c352,352,5066,海伦,Helm,00|01|02,3,icn_skill_statcritical_01|icn_skill_atkup_01|icn_skill_c352_ult,global/characters/c352,global/characters/c352/meta.json,2352101,2352201,1352301
 c353,353,5098,海伦：海蓝宝石,Helm: Aquamarine,00,1,icn_skill_atkup_01|icn_skill_atkup_01|icn_skill_c353_ult,global/characters/c353,global/characters/c353/meta.json,2353101,1353201,1353301
 c354,354,5130,马斯特：浪漫的女仆,Mast: Romantic Maid,00|01,2,icn_skill_atkup_01|icn_skill_sharedamageincrease|icn_skill_c354_ult,global/characters/c354,global/characters/c354/meta.json,2354101,2354201,1354301
-c355,355,5131,安克：天真的女仆,Anchor: Innocent Maid,00,1,icn_skill_heal_01|icn_skill_atkup_01|icn_skill_c355_ult,global/characters/c355,global/characters/c355/meta.json,2355101,2355201,1355301
+c355,355,5131,安克：天真的女仆,Anchor: Innocent Maid,00|01,2,icn_skill_heal_01|icn_skill_atkup_01|icn_skill_c355_ult,global/characters/c355,global/characters/c355/meta.json,2355101,2355201,1355301
 c361,361,5053,吉洛,Kilo,00,1,icn_skill_barrier_01|icn_skill_healbarrier_01|icn_skill_c361_ult,global/characters/c361,global/characters/c361/meta.json,2361101,2361201,1361301
 c380,380,5068,尼罗,Nero,00,1,icn_skill_heal_01|icn_skill_atkup_01|icn_skill_c380_ult,global/characters/c380,global/characters/c380/meta.json,2380101,2380201,1380301
 c381,381,5054,饼干,Biscuit,00|01,2,icn_skill_statcritical_01|icn_skill_heal_01|icn_skill_c381_ult,global/characters/c381,global/characters/c381/meta.json,2381101,2381201,1381301
