@@ -30,5 +30,11 @@
   "Skill2Id": "2280201",
   "UltiSkillId": "1280301",
   "combat": "{\"combatPowerLv200\": \"\", \"hp\": \"13500\", \"attack\": \"600\", \"defense\": \"75\"}",
-  "images_dir": "global/characters/c280/images"
+  "images_dir": "global/characters/c280/images",
+  "favorite": {
+    "dir": "global/characters/c280/favorite",
+    "wallpaper": "global/characters/c280/favorite/wallpaper.png",
+    "item": "global/characters/c280/favorite/item.png",
+    "icon": "global/characters/c280/favorite/icon.png"
+  }
 }
