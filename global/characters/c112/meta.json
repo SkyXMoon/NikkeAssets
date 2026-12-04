@@ -35,8 +35,7 @@
   "images_dir": "global/characters/c112/images",
   "favorite": {
     "dir": "global/characters/c112/favorite",
-    "wallpaper": "global/characters/c112/favorite/wallpaper.png",
-    "item": "global/characters/c112/favorite/item.png",
-    "icon": "global/characters/c112/favorite/icon.png"
+    "icon": "global/characters/c112/favorite/icon.png",
+    "item": "global/characters/c112/favorite/item.png"
   }
 }

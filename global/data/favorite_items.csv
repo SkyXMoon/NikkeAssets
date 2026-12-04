@@ -1,22 +1,22 @@
-﻿角色码,FavoriteItemId,NameCode,中文名,英文名,稀有度,武器类型,图标文件,本体图文件,立绘文件,珍藏品目录
-c072,200101,5020,玩具火车套组,Toy Train Set,SSR,MG,characters/c072/favorite/icon.png,characters/c072/favorite/item.png,characters/c072/favorite/wallpaper.png,characters/c072/favorite
-c210,200201,5003,Gamekid EVO,Gamekid Evolution,SSR,SR,characters/c210/favorite/icon.png,characters/c210/favorite/item.png,characters/c210/favorite/wallpaper.png,characters/c210/favorite
-c142,200301,5010,心爱的枕头,Beloved Pillow,SSR,SR,characters/c142/favorite/icon.png,characters/c142/favorite/item.png,characters/c142/favorite/wallpaper.png,characters/c142/favorite
-c100,200401,1010,《英雄三部曲》蓝光光碟,Hero Trilogy BD,SSR,RL,characters/c100/favorite/icon.png,characters/c100/favorite/item.png,characters/c100/favorite/wallpaper.png,characters/c100/favorite
-c112,200501,1022,第一部手机和电话簿,First Phone and Phone Book,SSR,SG,characters/c112/favorite/icon.png,characters/c112/favorite/item.png,characters/c112/favorite/wallpaper.png,characters/c112/favorite
-c032,200601,5017,手写信,Sheet of Paper,SSR,SMG,characters/c032/favorite/icon.png,characters/c032/favorite/item.png,characters/c032/favorite/wallpaper.png,characters/c032/favorite
-c352,200701,5066,老旧的罗盘,Antique Compass,SSR,SR,characters/c352/favorite/icon.png,characters/c352/favorite/item.png,characters/c352/favorite/wallpaper.png,characters/c352/favorite
-c101,200801,5024,反派模型,Villain Figurine,SSR,SG,characters/c101/favorite/icon.png,characters/c101/favorite/item.png,characters/c101/favorite/wallpaper.png,characters/c101/favorite
-c141,200901,5028,情侣马克杯,Lover Mug,SSR,SR,characters/c141/favorite/icon.png,characters/c141/favorite/item.png,characters/c141/favorite/wallpaper.png,characters/c141/favorite
-c030,201001,5016,刑警手册,Police Notebook,SSR,SG,characters/c030/favorite/icon.png,characters/c030/favorite/item.png,characters/c030/favorite/wallpaper.png,characters/c030/favorite
-c192,201101,5081,打火器,Fire Starter,SSR,AR,characters/c192/favorite/icon.png,characters/c192/favorite/item.png,characters/c192/favorite/wallpaper.png,characters/c192/favorite
-c150,201201,5014,乐谱笔记,Music Notebook,SSR,AR,characters/c150/favorite/icon.png,characters/c150/favorite/item.png,characters/c150/favorite/wallpaper.png,characters/c150/favorite
-c550,201301,5111,啦啦队鞋,Practice Shoes,SSR,RL,characters/c550/favorite/icon.png,characters/c550/favorite/item.png,characters/c550/favorite/wallpaper.png,characters/c550/favorite
-c170,201401,5007,中央政府特别勋章,Central Government Special Medal,SSR,AR,characters/c170/favorite/icon.png,characters/c170/favorite/item.png,characters/c170/favorite/wallpaper.png,characters/c170/favorite
-c390,201501,5088,四叶草书签,Four-Leaf Clover Bookmark,SSR,SG,characters/c390/favorite/icon.png,characters/c390/favorite/item.png,characters/c390/favorite/wallpaper.png,characters/c390/favorite
-c080,201601,5021,金属项链,Metal Pendant,SSR,RL,characters/c080/favorite/icon.png,characters/c080/favorite/item.png,characters/c080/favorite/wallpaper.png,characters/c080/favorite
-c281,201701,1021,牡丹花发簪,Peony Hairpin,SSR,AR,characters/c281/favorite/icon.png,characters/c281/favorite/item.png,characters/c281/favorite/wallpaper.png,characters/c281/favorite
-c580,201801,5122,珍贵的面具们,Precious Masks,SSR,AR,characters/c580/favorite/icon.png,characters/c580/favorite/item.png,characters/c580/favorite/wallpaper.png,characters/c580/favorite
-c411,201901,5126,共同制作的花盆,Planter We Made Together,SSR,MG,characters/c411/favorite/icon.png,characters/c411/favorite/item.png,characters/c411/favorite/wallpaper.png,characters/c411/favorite
-c280,202001,5045,印章戒指,Signet Ring,SSR,MG,characters/c280/favorite/icon.png,characters/c280/favorite/item.png,characters/c280/favorite/wallpaper.png,characters/c280/favorite
-c140,202101,5002,纪念钥匙圈,Commemorative Keychain,SSR,SG,characters/c140/favorite/icon.png,characters/c140/favorite/item.png,characters/c140/favorite/wallpaper.png,characters/c140/favorite
+﻿角色码,FavoriteItemId,NameCode,中文名,英文名,稀有度,武器类型,头像文件,详情图文件,珍藏品目录
+c072,200101,5020,玩具火车套组,Toy Train Set,SSR,MG,characters/c072/favorite/icon.png,characters/c072/favorite/item.png,characters/c072/favorite
+c210,200201,5003,Gamekid EVO,Gamekid Evolution,SSR,SR,characters/c210/favorite/icon.png,characters/c210/favorite/item.png,characters/c210/favorite
+c142,200301,5010,心爱的枕头,Beloved Pillow,SSR,SR,characters/c142/favorite/icon.png,characters/c142/favorite/item.png,characters/c142/favorite
+c100,200401,1010,《英雄三部曲》蓝光光碟,Hero Trilogy BD,SSR,RL,characters/c100/favorite/icon.png,characters/c100/favorite/item.png,characters/c100/favorite
+c112,200501,1022,第一部手机和电话簿,First Phone and Phone Book,SSR,SG,characters/c112/favorite/icon.png,characters/c112/favorite/item.png,characters/c112/favorite
+c032,200601,5017,手写信,Sheet of Paper,SSR,SMG,characters/c032/favorite/icon.png,characters/c032/favorite/item.png,characters/c032/favorite
+c352,200701,5066,老旧的罗盘,Antique Compass,SSR,SR,characters/c352/favorite/icon.png,characters/c352/favorite/item.png,characters/c352/favorite
+c101,200801,5024,反派模型,Villain Figurine,SSR,SG,characters/c101/favorite/icon.png,characters/c101/favorite/item.png,characters/c101/favorite
+c141,200901,5028,情侣马克杯,Lover Mug,SSR,SR,characters/c141/favorite/icon.png,characters/c141/favorite/item.png,characters/c141/favorite
+c030,201001,5016,刑警手册,Police Notebook,SSR,SG,characters/c030/favorite/icon.png,characters/c030/favorite/item.png,characters/c030/favorite
+c192,201101,5081,打火器,Fire Starter,SSR,AR,characters/c192/favorite/icon.png,characters/c192/favorite/item.png,characters/c192/favorite
+c150,201201,5014,乐谱笔记,Music Notebook,SSR,AR,characters/c150/favorite/icon.png,characters/c150/favorite/item.png,characters/c150/favorite
+c550,201301,5111,啦啦队鞋,Practice Shoes,SSR,RL,characters/c550/favorite/icon.png,characters/c550/favorite/item.png,characters/c550/favorite
+c170,201401,5007,中央政府特别勋章,Central Government Special Medal,SSR,AR,characters/c170/favorite/icon.png,characters/c170/favorite/item.png,characters/c170/favorite
+c390,201501,5088,四叶草书签,Four-Leaf Clover Bookmark,SSR,SG,characters/c390/favorite/icon.png,characters/c390/favorite/item.png,characters/c390/favorite
+c080,201601,5021,金属项链,Metal Pendant,SSR,RL,characters/c080/favorite/icon.png,characters/c080/favorite/item.png,characters/c080/favorite
+c281,201701,1021,牡丹花发簪,Peony Hairpin,SSR,AR,characters/c281/favorite/icon.png,characters/c281/favorite/item.png,characters/c281/favorite
+c580,201801,5122,珍贵的面具们,Precious Masks,SSR,AR,characters/c580/favorite/icon.png,characters/c580/favorite/item.png,characters/c580/favorite
+c411,201901,5126,共同制作的花盆,Planter We Made Together,SSR,MG,characters/c411/favorite/icon.png,characters/c411/favorite/item.png,characters/c411/favorite
+c280,202001,5045,印章戒指,Signet Ring,SSR,MG,characters/c280/favorite/icon.png,characters/c280/favorite/item.png,characters/c280/favorite
+c140,202101,5002,纪念钥匙圈,Commemorative Keychain,SSR,SG,characters/c140/favorite/icon.png,characters/c140/favorite/item.png,characters/c140/favorite

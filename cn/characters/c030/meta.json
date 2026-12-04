@@ -29,5 +29,10 @@
   "Skill2Id": "1030201",
   "UltiSkillId": "1030301",
   "combat": "{\"combatPowerLv200\": \"\", \"hp\": \"16500\", \"attack\": \"400\", \"defense\": \"106\"}",
-  "images_dir": "cn/characters/c030/images"
+  "images_dir": "cn/characters/c030/images",
+  "favorite": {
+    "dir": "cn/characters/c030/favorite",
+    "icon": "cn/characters/c030/favorite/icon.png",
+    "item": "cn/characters/c030/favorite/item.png"
+  }
 }

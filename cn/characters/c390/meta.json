@@ -26,5 +26,10 @@
   "Skill2Id": "2390201",
   "UltiSkillId": "1390301",
   "combat": "{\"combatPowerLv200\": \"\", \"hp\": \"15000\", \"attack\": \"500\", \"defense\": \"96\"}",
-  "images_dir": "cn/characters/c390/images"
+  "images_dir": "cn/characters/c390/images",
+  "favorite": {
+    "dir": "cn/characters/c390/favorite",
+    "icon": "cn/characters/c390/favorite/icon.png",
+    "item": "cn/characters/c390/favorite/item.png"
+  }
 }

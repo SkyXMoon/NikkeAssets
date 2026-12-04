@@ -33,8 +33,7 @@
   "images_dir": "global/characters/c390/images",
   "favorite": {
     "dir": "global/characters/c390/favorite",
-    "wallpaper": "global/characters/c390/favorite/wallpaper.png",
-    "item": "global/characters/c390/favorite/item.png",
-    "icon": "global/characters/c390/favorite/icon.png"
+    "icon": "global/characters/c390/favorite/icon.png",
+    "item": "global/characters/c390/favorite/item.png"
   }
 }

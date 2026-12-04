@@ -31,8 +31,7 @@
   "images_dir": "cn/characters/c142/images",
   "favorite": {
     "dir": "cn/characters/c142/favorite",
-    "wallpaper": "cn/characters/c142/favorite/wallpaper.png",
-    "item": "cn/characters/c142/favorite/item.png",
-    "icon": "cn/characters/c142/favorite/icon.png"
+    "icon": "cn/characters/c142/favorite/icon.png",
+    "item": "cn/characters/c142/favorite/item.png"
   }
 }

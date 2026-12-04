@@ -31,8 +31,7 @@
   "images_dir": "cn/characters/c550/images",
   "favorite": {
     "dir": "cn/characters/c550/favorite",
-    "wallpaper": "cn/characters/c550/favorite/wallpaper.png",
-    "item": "cn/characters/c550/favorite/item.png",
-    "icon": "cn/characters/c550/favorite/icon.png"
+    "icon": "cn/characters/c550/favorite/icon.png",
+    "item": "cn/characters/c550/favorite/item.png"
   }
 }

@@ -33,8 +33,7 @@
   "images_dir": "cn/characters/c150/images",
   "favorite": {
     "dir": "cn/characters/c150/favorite",
-    "wallpaper": "cn/characters/c150/favorite/wallpaper.png",
-    "item": "cn/characters/c150/favorite/item.png",
-    "icon": "cn/characters/c150/favorite/icon.png"
+    "icon": "cn/characters/c150/favorite/icon.png",
+    "item": "cn/characters/c150/favorite/item.png"
   }
 }

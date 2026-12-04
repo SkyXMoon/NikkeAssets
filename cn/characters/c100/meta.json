@@ -29,8 +29,7 @@
   "images_dir": "cn/characters/c100/images",
   "favorite": {
     "dir": "cn/characters/c100/favorite",
-    "wallpaper": "cn/characters/c100/favorite/wallpaper.png",
-    "item": "cn/characters/c100/favorite/item.png",
-    "icon": "cn/characters/c100/favorite/icon.png"
+    "icon": "cn/characters/c100/favorite/icon.png",
+    "item": "cn/characters/c100/favorite/item.png"
   }
 }
