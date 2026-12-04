@@ -14,7 +14,7 @@
 - 部队数：58（nikke_characters.csv 部队字段唯一值）
 - 部队图标数：50（data/squad_icons/，来自国服本地 icons-squad bundle 解包）
 - 珍藏品角色数：21（拥有珍藏品的角色；客户端珍藏品资源覆盖 21 个角色，表内 Favorite 13 条为较早版本）
-- 珍藏品图片数：42（每角色 icon 珍藏品道具图标 128×128 + item 详情半身 256×512 两张，item 为角色本人立绘）
+- 珍藏品图片数：42（每角色 icon 收藏品场景头像 128×128 + item 收藏品场景半身 256×512 两张，均取自客户端预渲染收藏品场景贴图）
 
 国服角色数量少于国际服属正常现象（两服数据自然不同），本分区仅保证国服自身数据自洽：角色清单（index/characters_index.csv）与实际图片目录（characters/）完全一致，0 缺失 0 多出。
 
@@ -29,7 +29,7 @@ cn/
 │       │   ├── mi/       # 中型立绘
 │       │   ├── si/       # 小型立绘
 │       │   ├── skills/   # 技能图标
-│       ├── favorite/     # 珍藏品（如有）：icon.png(珍藏品道具图标128×128)/item.png(角色半身256×512)
+│       ├── favorite/     # 珍藏品（如有）：icon.png(收藏品场景头像128×128)/item.png(收藏品场景半身256×512)
 │       └── meta.json     # 角色元数据（images_dir 为相对路径 cn/characters/{角色码}/images）
 ├── data/             # 全量数据表 + skill_icons 技能图标库
 │   ├── nikke_characters.csv    # 角色表（169 行）
@@ -37,7 +37,7 @@ cn/
 │   ├── nikke_skills.csv        # 技能表（507 行）
 │   ├── nikke_skill_levels.csv  # 技能等级表（8190 行 / 918 组）
 │   ├── squad_list.csv          # 部队清单（57 行，含图标引用）
-│   ├── favorite_items.csv      # 珍藏品清单（21 行，角色/道具名/道具图标·详情图引用）
+│   ├── favorite_items.csv      # 珍藏品清单（21 行，角色/收藏品名/场景头像·详情图引用）
 │   └── squad_icons/            # 部队图标（50 个）
 └── index/            # 索引
     ├── characters_index.csv    # 角色索引（169 行）
