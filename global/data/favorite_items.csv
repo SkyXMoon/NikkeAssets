@@ -1,4 +1,4 @@
-﻿角色码,FavoriteItemId,NameCode,中文名,英文名,稀有度,武器类型,头像文件,详情图文件,珍藏品目录
+﻿角色码,FavoriteItemId,NameCode,中文名,英文名,稀有度,武器类型,图标文件,详情图文件,珍藏品目录
 c072,200101,5020,玩具火车套组,Toy Train Set,SSR,MG,characters/c072/favorite/icon.png,characters/c072/favorite/item.png,characters/c072/favorite
 c210,200201,5003,Gamekid EVO,Gamekid Evolution,SSR,SR,characters/c210/favorite/icon.png,characters/c210/favorite/item.png,characters/c210/favorite
 c142,200301,5010,心爱的枕头,Beloved Pillow,SSR,SR,characters/c142/favorite/icon.png,characters/c142/favorite/item.png,characters/c142/favorite
