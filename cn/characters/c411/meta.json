@@ -30,6 +30,7 @@
   "favorite": {
     "dir": "cn/characters/c411/favorite",
     "icon": "cn/characters/c411/favorite/icon.png",
-    "item": "cn/characters/c411/favorite/item.png"
+    "item": "cn/characters/c411/favorite/item.png",
+    "item_icon": "cn/characters/c411/favorite/item_icon.png"
   }
 }

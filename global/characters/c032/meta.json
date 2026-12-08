@@ -32,6 +32,7 @@
   "favorite": {
     "dir": "global/characters/c032/favorite",
     "icon": "global/characters/c032/favorite/icon.png",
-    "item": "global/characters/c032/favorite/item.png"
+    "item": "global/characters/c032/favorite/item.png",
+    "item_icon": "global/characters/c032/favorite/item_icon.png"
   }
 }

@@ -30,6 +30,7 @@
   "favorite": {
     "dir": "global/characters/c100/favorite",
     "icon": "global/characters/c100/favorite/icon.png",
-    "item": "global/characters/c100/favorite/item.png"
+    "item": "global/characters/c100/favorite/item.png",
+    "item_icon": "global/characters/c100/favorite/item_icon.png"
   }
 }

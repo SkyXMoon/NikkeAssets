@@ -12,7 +12,7 @@
 │       │   ├── mi/             # 半身（256×512）
 │       │   ├── si/             # 头像（128×128 基准，含资源原始裁剪尺寸）
 │       │   └── skills/         # 该角色技能图标（技能1/技能2/爆裂）
-│       ├── favorite/           # 珍藏品（如有）：icon.png(收藏品场景头像128×128)/item.png(收藏品场景半身256×512)
+│       ├── favorite/           # 珍藏品（如有）：icon.png(收藏品场景头像128×128)/item.png(收藏品场景半身256×512)/item_icon.png(收藏品道具图标128×128)
 │       └── meta.json           # 角色元数据 + 文件引用
 ├── data/                       # 全量数据表 + 技能图标库
 │   ├── nikke_characters.csv    # 角色清单（含技能 Id 与图标引用）
@@ -20,7 +20,7 @@
 │   ├── nikke_skills.csv        # 技能数据（槽位/Id/中英名/描述/图标）
 │   ├── nikke_skill_levels.csv  # 技能每级数值（全量）
 │   ├── squad_list.csv          # 部队清单（SquadInfoTable，含图标引用）
-│   ├── favorite_items.csv      # 珍藏品清单（角色/Id/中英名/稀有度/武器/场景头像·详情图引用）
+│   ├── favorite_items.csv      # 珍藏品清单（角色/Id/中英名/稀有度/武器/场景头像·详情图·道具图标引用）
 │   └── squad_icons/            # 全量部队图标 PNG
 └── index/                      # 索引与统计
     ├── characters_index.csv    # 角色索引（角色码/ResourceId/中英名/皮肤/技能图标/目录）
@@ -33,5 +33,5 @@
 - **皮肤序号**：00/01/02/…/99 等为各皮肤变体序号；同一角色多皮肤时 images/full、mi、si 内同名序号互相对应。
 - **头像 si**：资源合图（Sprite Atlas）导出，尺寸以资源原始裁剪为准（基准 128×128）。
 - **立绘 full**：极少数角色皮肤为 2048×2048 原生高清立绘，按资源原样保留。
-- **珍藏品**（characters/{code}/favorite/）：每个拥有珍藏品(FavoriteItemTable,FavoriteType=2)的角色含 2 张图——**icon 收藏品场景头像**（FavoriteItemScene_cXXX_00_si, 128×128,~36KB）、**item 收藏品场景半身**（FavoriteItemScene_cXXX_00_mi, 256×512 竖版）；均取自客户端预渲染的收藏品场景贴图（NAPS 大 bundle），是该角色收藏品专属的场景插画（非道具图、非角色默认立绘）；清单见 data/favorite_items.csv（含收藏品中英名）。
+- **珍藏品**（characters/{code}/favorite/）：每个拥有珍藏品(FavoriteItemTable,FavoriteType=2)的角色含 3 张图——**icon 收藏品场景头像**（FavoriteItemScene_cXXX_00_si, 128×128,~36KB）、**item 收藏品场景半身**（FavoriteItemScene_cXXX_00_mi, 256×512 竖版）、**item_icon 收藏品道具图标**（si_favoriteitem_cXXX_00, 128×128, c112 为 256×256）；场景图取自客户端预渲染的收藏品场景贴图（NAPS 大 bundle），道具图标取自 icons-favoriteitem 整包图集；清单见 data/favorite_items.csv（含收藏品中英名与道具图标引用）。
 - **部队图标**（squad_icons/）：来自 icons-squad(hd) 资源组解包，命名 icn_material_present_squad_<slug>.png，共 49 个；部队清单 69 个（SquadInfoTable），20 个无图标资源（联动/空降小队等），详见 squad_list.csv。
