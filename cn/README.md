@@ -40,7 +40,7 @@ cn/
 │   ├── squad_list.csv          # 部队清单（57 行，含图标引用）
 │   ├── favorite_items.csv      # 珍藏品清单（21 行，角色/收藏品名/场景头像·详情图·道具图标引用）
 │   ├── harmony_cubes.csv       # 谐调魔方清单（14 行，Id/ResourceId/中英名/稀有度/职业/等级组/技能组/图标）
-│   ├── harmony_cube_levels.csv # 谐调魔方等级数值（14 组 210 行，等级/槽位/技能等级/材料/金币/属性）
+│   ├── harmony_cube_levels.csv # 谐调魔方等级数值（14 组 210 行，等级/槽位/技能等级/材料ID·名称/数量/金币/属性）
 │   ├── harmony_cube_skills.csv # 谐调魔方技能（14 魔方 × 2 技能组 × 10 级 = 280 行，名称/描述/描述代入/数值/图标）
 │   ├── cube_icons/            # 谐调魔方图标（14 个，ie_{ResourceId}.png，256×256）
 │   └── squad_icons/            # 部队图标（50 个）
