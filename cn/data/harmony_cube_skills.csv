@@ -1,0 +1,841 @@
+﻿魔方ID,魔方名,槽位,技能组ID,技能等级,技能Id,技能名称,技能英文名,技能描述,技能描述_代入,数值,图标
+1000301,遗迹突击魔方,1,40071,1,4007011,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率2.54% ▲】",2.54,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,2,4007021,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率3.81% ▲】",3.81,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,3,4007031,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率5.09% ▲】",5.09,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,4,4007041,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率17.5% ▲】",17.5,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,5,4007051,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率20% ▲】",20,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,6,4007061,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率22.5% ▲】",22.5,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,7,4007071,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率25% ▲】",25,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,8,4007081,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率27.5% ▲】",27.5,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,9,4007091,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率30% ▲】",30,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,1,40071,10,4007101,升温 HC,Heat Up HC,"■战斗开始时，
+<color=#00AEFF>【命中率{description_value_01}% ▲】</color>","■战斗开始时，
+【命中率32.5% ▲】",32.5,data/skill_icons/icn_skill_stataccuracycircle_01.png
+1000301,遗迹突击魔方,2,40072,1,4007012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,2,4007022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,3,4007032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,4,4007042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,5,4007052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,6,4007062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,7,4007072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,8,4007082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,9,4007092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000301,遗迹突击魔方,2,40072,10,4007102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,1,4008011,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害2.54% ▲】",2.54,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,2,4008021,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害3.81% ▲】",3.81,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,3,4008031,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害5.09% ▲】",5.09,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,4,4008041,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害17.5% ▲】",17.5,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,5,4008051,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害20% ▲】",20,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,6,4008061,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害22.5% ▲】",22.5,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,7,4008071,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害25% ▲】",25,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,8,4008081,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害27.5% ▲】",27.5,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,9,4008091,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害30% ▲】",30,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,1,40081,10,4008101,蓄力伤害提升 HC,Charge Damage Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力伤害{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力伤害32.5% ▲】",32.5,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,1,4008012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,2,4008022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,3,4008032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,4,4008042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,5,4008052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,6,4008062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,7,4008072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,8,4008082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,9,4008092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000302,战术突击魔方,2,40082,10,4008102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,1,40091,1,4009011,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度14.84% ▲】",14.84,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,2,4009021,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度22.27% ▲】",22.27,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,3,4009031,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度29.69% ▲】",29.69,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,4,4009041,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度17.5% ▲】",17.5,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,5,4009051,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度20% ▲】",20,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,6,4009061,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度22.5% ▲】",22.5,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,7,4009071,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度25% ▲】",25,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,8,4009081,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度27.5% ▲】",27.5,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,9,4009091,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度30% ▲】",30,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,1,40091,10,4009101,快速换弹 HC,Quick Reload HC,"■战斗开始时，
+<color=#00AEFF>【换弹速度{description_value_01}% ▲】</color>","■战斗开始时，
+【换弹速度32.5% ▲】",32.5,data/skill_icons/icn_skill_statreloadtime_01.png
+1000303,遗迹巨熊魔方,2,40092,1,4009012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,2,4009022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,3,4009032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,4,4009042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,5,4009052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,6,4009062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,7,4009072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,8,4009082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,9,4009092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000303,遗迹巨熊魔方,2,40092,10,4009102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,1,40101,1,4010011,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充1发 ▲】",10 | 1,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,2,4010021,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充2发 ▲】",10 | 2,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,3,4010031,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充3发 ▲】",10 | 3,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,4,4010041,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充2.5发 ▲】",10 | 2.5,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,5,4010051,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充3发 ▲】",10 | 3,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,6,4010061,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充3.5发 ▲】",10 | 3.5,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,7,4010071,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充4发 ▲】",10 | 4,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,8,4010081,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充4.5发 ▲】",10 | 4.5,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,9,4010091,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充5发 ▲】",10 | 5,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,1,40101,10,4010101,额外补弹 HC,Reload Up HC,"■射击{description_value_01}发时，
+<color=#00AEFF>【子弹补充{description_value_02}发 ▲】</color>","■射击10发时，
+【子弹补充5.5发 ▲】",10 | 5.5,data/skill_icons/icn_skill_statammo_01.png
+1000304,战术巨熊魔方,2,40102,1,4010012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,2,4010022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,3,4010032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,4,4010042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,5,4010052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,6,4010062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,7,4010072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,8,4010082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,9,4010092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000304,战术巨熊魔方,2,40102,10,4010102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,1,40111,1,4011011,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度1.06% ▲】",1.06,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,2,4011021,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度1.59% ▲】",1.59,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,3,4011031,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度2.12% ▲】",2.12,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,4,4011041,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度17.5% ▲】",17.5,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,5,4011051,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度20% ▲】",20,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,6,4011061,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度22.5% ▲】",22.5,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,7,4011071,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度25% ▲】",25,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,8,4011081,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度27.5% ▲】",27.5,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,9,4011091,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度30% ▲】",30,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,1,40111,10,4011101,蓄力提速 HC,Charge Speed Up HC,"■战斗开始时，
+<color=#00AEFF>【蓄力速度{description_value_01}% ▲】</color>","■战斗开始时，
+【蓄力速度32.5% ▲】",32.5,data/skill_icons/icn_skill_statreloadtime_01.png
+1000305,遗迹促进魔方,2,40112,1,4011012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,2,4011022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,3,4011032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,4,4011042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,5,4011052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,6,4011062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,7,4011072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,8,4011082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,9,4011092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000305,遗迹促进魔方,2,40112,10,4011102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,1,40121,1,4012011,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数14.84% ▲】",14.84,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,2,4012021,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数22.27% ▲】",22.27,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,3,4012031,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数29.69% ▲】",29.69,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,4,4012041,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数17.5% ▲】",17.5,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,5,4012051,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数20% ▲】",20,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,6,4012061,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数22.5% ▲】",22.5,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,7,4012071,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数25% ▲】",25,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,8,4012081,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数27.5% ▲】",27.5,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,9,4012091,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数30% ▲】",30,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,1,40121,10,4012101,弹匣扩容 HC,Magazine Up HC,"■战斗开始时，
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】</color>","■战斗开始时，
+【最大装弹数32.5% ▲】",32.5,data/skill_icons/icn_skill_statammo_01.png
+1000306,战术促进魔方,2,40122,1,4012012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,2,4012022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,3,4012032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,4,4012042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,5,4012052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,6,4012062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,7,4012072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,8,4012082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,9,4012092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000306,战术促进魔方,2,40122,10,4012102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,1,40131,1,4013011,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度2.33% ▲】",2.33,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,2,4013021,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度3.5% ▲】",3.5,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,3,4013031,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度4.66% ▲】",4.66,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,4,4013041,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度17.5% ▲】",17.5,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,5,4013051,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度20% ▲】",20,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,6,4013061,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度22.5% ▲】",22.5,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,7,4013071,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度25% ▲】",25,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,8,4013081,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度27.5% ▲】",27.5,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,9,4013091,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度30% ▲】",30,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,1,40131,10,4013101,爆裂蓄力提升 HC,Burst Charge Up HC,"■战斗开始时，
+<color=#00AEFF>【爆裂进度补充速度{description_value_01}% ▲】</color>","■战斗开始时，
+【爆裂进度补充速度32.5% ▲】",32.5,data/skill_icons/icn_skill_burstgaugespeedup_01.png
+1000307,遗迹量子魔方,2,40132,1,4013012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,2,4013022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,3,4013032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,4,4013042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,5,4013052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,6,4013062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,7,4013072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,8,4013082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,9,4013092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000307,遗迹量子魔方,2,40132,10,4013102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,1,40141,1,40140101,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力4.84% ▲】",4.84,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,2,40140201,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力7.27% ▲】",7.27,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,3,40140301,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力9.69% ▲】",9.69,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,4,40140401,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力12.12% ▲】",12.12,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,5,40140501,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力14.55% ▲】",14.55,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,6,40140601,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力16.97% ▲】",16.97,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,7,40140701,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力19.4% ▲】",19.4,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,8,40140801,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力21.82% ▲】",21.82,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,9,40140901,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力24.24% ▲】",24.24,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,1,40141,10,40141001,健康至上 HC,Priority: Health HC,"■战斗开始时，
+<color=#00AEFF>【最大体力{description_value_01}% ▲】</color>","■战斗开始时，
+【最大体力26.67% ▲】",26.67,data/skill_icons/icn_skill_stathp_01.png
+1000308,体力神器魔方,2,40142,1,40140102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,2,40140202,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,3,40140302,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,4,40140402,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,5,40140502,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,6,40140602,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,7,40140702,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,8,40140802,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,9,40140902,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000308,体力神器魔方,2,40142,10,40141002,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,1,40151,1,4015011,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力24.2%▲】",24.2,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,2,4015021,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力36.35%▲】",36.35,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,3,4015031,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力48.45%▲】",48.45,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,4,4015041,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力60.6%▲】",60.6,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,5,4015051,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力72.75%▲】",72.75,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,6,4015061,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力84.85%▲】",84.85,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,7,4015071,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力97%▲】",97,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,8,4015081,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力109.1%▲】",109.1,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,9,4015091,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力121.2%▲】",121.2,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,1,40151,10,4015101,防御提升 HC,Defense Up HC,"■战斗开始时，
+<color=#00AEFF>【防御力{description_value_01}%▲】</color>","■战斗开始时，
+【防御力133.35%▲】",133.35,data/skill_icons/icn_skill_defup_01.png
+1000309,遗迹强韧魔方,2,40152,1,4015012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,2,4015022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,3,4015032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,4,4015042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,5,4015052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,6,4015062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,7,4015072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,8,4015082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,9,4015092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000309,遗迹强韧魔方,2,40152,10,4015102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,1,40161,1,4016011,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量8.08%▲】",8.08,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,2,4016021,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量12.12%▲】",12.12,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,3,4016031,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量16.16%▲】",16.16,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,4,4016041,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量20.2%▲】",20.2,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,5,4016051,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量24.24%▲】",24.24,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,6,4016061,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量28.28%▲】",28.28,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,7,4016071,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量32.32%▲】",32.32,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,8,4016081,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量36.36%▲】",36.36,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,9,4016091,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量40.4%▲】",40.4,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,1,40161,10,4016101,治疗提升 HC,Heal Up HC,"■战斗开始时，
+<color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】</color>","■战斗开始时，
+【给予的体力恢复量44.44%▲】",44.44,data/skill_icons/icn_skill_heal_01.png
+1000310,遗迹治疗魔方,2,40162,1,4016012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,2,4016022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,3,4016032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,4,4016042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,5,4016052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,6,4016062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,7,4016072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,8,4016082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,9,4016092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000310,遗迹治疗魔方,2,40162,10,4016102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,1,40171,1,4017011,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害4.84% ▼】",4.84,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,2,4017021,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害7.27% ▼】",7.27,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,3,4017031,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害9.69% ▼】",9.69,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,4,4017041,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害12.11% ▼】",12.11,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,5,4017051,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害14.53% ▼】",14.53,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,6,4017061,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害16.95% ▼】",16.95,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,7,4017071,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害19.37% ▼】",19.37,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,8,4017081,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害21.79% ▼】",21.79,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,9,4017091,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害24.21% ▼】",24.21,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,1,40171,10,4017101,受损降低 HC,Damage Reduction HC,"■战斗开始时，
+<color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
+【所受伤害44.44% ▼】",44.44,data/skill_icons/icn_skill_defup_01.png
+1000311,遗迹回火魔方,2,40172,1,4017012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,2,4017022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,3,4017032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,4,4017042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,5,4017052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,6,4017062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,7,4017072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,8,4017082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,9,4017092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000311,遗迹回火魔方,2,40172,10,4017102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,1,40181,1,4018011,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力6.07%▲】【持续20秒】",20 | 6.07 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,2,4018021,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力9.1%▲】【持续20秒】",20 | 9.1 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,3,4018031,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力12.14%▲】【持续20秒】",20 | 12.14 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,4,4018041,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力19.48%▲】【持续20秒】",20 | 19.48 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,5,4018051,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力26.82%▲】【持续20秒】",20 | 26.82 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,6,4018061,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力34.16%▲】【持续20秒】",20 | 34.16 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,7,4018071,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力41.5%▲】【持续20秒】",20 | 41.5 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,8,4018081,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力48.84%▲】【持续20秒】",20 | 48.84 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,9,4018091,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力56.18%▲】【持续20秒】",20 | 56.18 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,1,40181,10,4018101,紧急情况生命值提升 HC,Emergency Health Up HC,"■当佩戴者的体力低于{description_value_01}%时，
+<color=#00AEFF>【最大体力{description_value_02}%▲】【持续{description_value_03}秒】</color>","■当佩戴者的体力低于20%时，
+【最大体力63.52%▲】【持续20秒】",20 | 63.52 | 20,data/skill_icons/icn_skill_stathp_01.png
+1000312,遗迹辅助魔方,2,40182,1,4018012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,2,4018022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,3,4018032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,4,4018042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,5,4018052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,6,4018062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,7,4018072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,8,4018082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,9,4018092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000312,遗迹辅助魔方,2,40182,10,4018102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,1,4019011,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害15.95% ▲】",15.95,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,2,4019021,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害23.92% ▲】",23.92,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,3,4019031,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害31.9% ▲】",31.9,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,4,4019041,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害39.88% ▲】",39.88,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,5,4019051,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害47.85% ▲】",47.85,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,6,4019061,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害55.83% ▲】",55.83,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,7,4019071,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害63.8% ▲】",63.8,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,8,4019081,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害71.78% ▲】",71.78,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,9,4019091,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害79.75% ▲】",79.75,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,1,40191,10,4019101,紧急零件启动 HC,Emergency Part Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10011>零件伤害</word_group>{description_value_01}% ▲】</color>","■战斗开始时，
+【零件伤害87.73% ▲】",87.73,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,1,4019012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,2,4019022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,3,4019032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,4,4019042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,5,4019052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,6,4019062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,7,4019072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,8,4019082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,9,4019092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000313,遗迹毁灭魔方,2,40192,10,4019102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,1,40201,1,4020011,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害7.07%▲】",7.07,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,2,4020021,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害10.6%▲】",10.6,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,3,4020031,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害14.14%▲】",14.14,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,4,4020041,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害17.68%▲】",17.68,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,5,4020051,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害21.22%▲】",21.22,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,6,4020061,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害24.76%▲】",24.76,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,7,4020071,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害28.3%▲】",28.3,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,8,4020081,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害31.84%▲】",31.84,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,9,4020091,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害35.38%▲】",35.38,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,1,40201,10,4020101,穿透强化 HC,Pierce Hit Up HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10042>穿透伤害</word_group>{description_value_01}%▲】</color>","■战斗开始时，
+【穿透伤害38.92%▲】",38.92,data/skill_icons/icn_skill_penetrationdamage_01.png
+1000314,遗迹穿透魔方,2,40202,1,4020012,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,2,4020022,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 10.6%▲】",10.6,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,3,4020032,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 12.72%▲】",12.72,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,4,4020042,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 14.84%▲】",14.84,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,5,4020052,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 16.96%▲】",16.96,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,6,4020062,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 19.09%▲】",19.09,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,7,4020072,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 21.21%▲】",21.21,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,8,4020082,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 23.33%▲】",23.33,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,9,4020092,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 25.45%▲】",25.45,data/skill_icons/icn_skill_atkup_01.png
+1000314,遗迹穿透魔方,2,40202,10,4020102,反制代码 HC,Anti Code HC,"■战斗开始时，
+<color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
+【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png

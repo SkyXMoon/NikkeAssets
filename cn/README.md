@@ -15,7 +15,7 @@
 - 部队图标数：50（data/squad_icons/，来自国服本地 icons-squad bundle 解包）
 - 珍藏品角色数：21（拥有珍藏品的角色；客户端珍藏品资源覆盖 21 个角色，表内 Favorite 13 条为较早版本）
 - 珍藏品图片数：63（每角色 3 张：icon 收藏品场景头像 128×128 + item 收藏品场景半身 256×512 + item_icon 收藏品道具图标 128×128（c112 为 256×256）；场景图取自客户端预渲染收藏品场景贴图，道具图标取自 icons-favoriteitem 整包图集）
-- 魔方数：14（ItemHarmonyCubeTable，国服版本较早；国际服 18）；图标 14 个（data/cube_icons/，ie_{ResourceId}.png，取自 icons-equip(hd)，256×256）；等级数值 210 行（data/harmony_cube_levels.csv）
+- 魔方数：14（ItemHarmonyCubeTable，国服版本较早；国际服 18）；图标 14 个（data/cube_icons/，ie_{ResourceId}.png，取自 icons-equip(hd)，256×256）；等级数值 210 行（data/harmony_cube_levels.csv）；技能属性值 280 行（data/harmony_cube_skills.csv，14 魔方 × 2 技能组 × 10 级）
 
 国服角色数量少于国际服属正常现象（两服数据自然不同），本分区仅保证国服自身数据自洽：角色清单（index/characters_index.csv）与实际图片目录（characters/）完全一致，0 缺失 0 多出。
 
@@ -41,6 +41,7 @@ cn/
 │   ├── favorite_items.csv      # 珍藏品清单（21 行，角色/收藏品名/场景头像·详情图·道具图标引用）
 │   ├── harmony_cubes.csv       # 谐调魔方清单（14 行，Id/ResourceId/中英名/稀有度/职业/等级组/技能组/图标）
 │   ├── harmony_cube_levels.csv # 谐调魔方等级数值（14 组 210 行，等级/槽位/技能等级/材料/金币/属性）
+│   ├── harmony_cube_skills.csv # 谐调魔方技能（14 魔方 × 2 技能组 × 10 级 = 280 行，名称/描述/描述代入/数值/图标）
 │   ├── cube_icons/            # 谐调魔方图标（14 个，ie_{ResourceId}.png，256×256）
 │   └── squad_icons/            # 部队图标（50 个）
 └── index/            # 索引
