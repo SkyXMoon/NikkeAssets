@@ -1,15 +1,43 @@
-﻿魔方ID,ResourceId,中文名,英文名,稀有度,职业,等级组ID,技能组,图标文件
-1000301,10001,遗迹突击魔方,Assault Cube,SSR,All,10001,"[{""skill_group_id"":40071},{""skill_group_id"":40072},{""skill_group_id"":0}]",data/cube_icons/ie_10001.png
-1000302,10002,战术突击魔方,Onslaught Cube,SSR,All,10002,"[{""skill_group_id"":40081},{""skill_group_id"":40082},{""skill_group_id"":0}]",data/cube_icons/ie_10002.png
-1000303,10003,遗迹巨熊魔方,Resilience Cube,SSR,All,10003,"[{""skill_group_id"":40091},{""skill_group_id"":40092},{""skill_group_id"":0}]",data/cube_icons/ie_10003.png
-1000304,10004,战术巨熊魔方,Bastion Cube,SSR,All,10004,"[{""skill_group_id"":40101},{""skill_group_id"":40102},{""skill_group_id"":0}]",data/cube_icons/ie_10004.png
-1000305,10005,遗迹促进魔方,Adjutant Cube,SSR,All,10005,"[{""skill_group_id"":40111},{""skill_group_id"":40112},{""skill_group_id"":0}]",data/cube_icons/ie_10005.png
-1000306,10006,战术促进魔方,Wingman Cube,SSR,All,10006,"[{""skill_group_id"":40121},{""skill_group_id"":40122},{""skill_group_id"":0}]",data/cube_icons/ie_10006.png
-1000307,11001,遗迹量子魔方,Quantum Cube,SSR,All,11001,"[{""skill_group_id"":40131},{""skill_group_id"":40132},{""skill_group_id"":0}]",data/cube_icons/ie_11001.png
-1000308,13001,体力神器魔方,Vigor Cube,SSR,All,10007,"[{""skill_group_id"":40141},{""skill_group_id"":40142},{""skill_group_id"":0}]",data/cube_icons/ie_13001.png
-1000309,12001,遗迹强韧魔方,Endurance Cube,SSR,All,10008,"[{""skill_group_id"":40151},{""skill_group_id"":40152},{""skill_group_id"":0}]",data/cube_icons/ie_12001.png
-1000310,13002,遗迹治疗魔方,Healing Cube,SSR,All,10009,"[{""skill_group_id"":40161},{""skill_group_id"":40162},{""skill_group_id"":0}]",data/cube_icons/ie_13002.png
-1000311,12002,遗迹回火魔方,Tempering Cube,SSR,All,10010,"[{""skill_group_id"":40171},{""skill_group_id"":40172},{""skill_group_id"":0}]",data/cube_icons/ie_12002.png
-1000312,10009,遗迹辅助魔方,Assist Cube,SSR,All,10011,"[{""skill_group_id"":40181},{""skill_group_id"":40182},{""skill_group_id"":0}]",data/cube_icons/ie_10009.png
-1000313,10007,遗迹毁灭魔方,Destruction Cube,SSR,All,10012,"[{""skill_group_id"":40191},{""skill_group_id"":40192},{""skill_group_id"":0}]",data/cube_icons/ie_10007.png
-1000314,10008,遗迹穿透魔方,Piercing Cube,SSR,All,10013,"[{""skill_group_id"":40201},{""skill_group_id"":40202},{""skill_group_id"":0}]",data/cube_icons/ie_10008.png
+﻿魔方ID,ResourceId,中文名,英文名,稀有度,职业,等级组ID,技能组,描述,获取位置,图标文件
+1000301,10001,遗迹突击魔方,Assault Cube,SSR,All,10001,"[{""skill_group_id"":40071},{""skill_group_id"":40072},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说受到这种波长影响的妮姬会产生攻击倾向。",可在迷失地区2获得,data/cube_icons/ie_10001.png
+1000302,10002,战术突击魔方,Onslaught Cube,SSR,All,10002,"[{""skill_group_id"":40081},{""skill_group_id"":40082},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长对特定妮姬的作用更加强烈。",可在迷失地区3获得,data/cube_icons/ie_10002.png
+1000303,10003,遗迹巨熊魔方,Resilience Cube,SSR,All,10003,"[{""skill_group_id"":40091},{""skill_group_id"":40092},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说受到这种波长影响的妮姬会产生防御倾向。",可在迷失地区4获得,data/cube_icons/ie_10003.png
+1000304,10004,战术巨熊魔方,Bastion Cube,SSR,All,10004,"[{""skill_group_id"":40101},{""skill_group_id"":40102},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长对特定妮姬的作用更加强烈。",可在迷失地区5获得,data/cube_icons/ie_10004.png
+1000305,10005,遗迹促进魔方,Adjutant Cube,SSR,All,10005,"[{""skill_group_id"":40111},{""skill_group_id"":40112},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长对妮姬的耐久性会产生直接或间接影响。",可在迷失地区7获得,data/cube_icons/ie_10005.png
+1000306,10006,战术促进魔方,Wingman Cube,SSR,All,10006,"[{""skill_group_id"":40121},{""skill_group_id"":40122},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长对特定妮姬的作用更加强烈。",可在迷失地区1获得,data/cube_icons/ie_10006.png
+1000307,11001,遗迹量子魔方,Quantum Cube,SSR,All,11001,"[{""skill_group_id"":40131},{""skill_group_id"":40132},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长可唤醒妮姬的战意。",可在迷失地区1获得,data/cube_icons/ie_11001.png
+1000308,13001,体力神器魔方,Vigor Cube,SSR,All,10007,"[{""skill_group_id"":40141},{""skill_group_id"":40142},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长对妮姬的耐久性会产生直接或间接影响。",可在迷失地区1获得,data/cube_icons/ie_13001.png
+1000309,12001,遗迹强韧魔方,Endurance Cube,SSR,All,10008,"[{""skill_group_id"":40151},{""skill_group_id"":40152},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长对妮姬的强韧度会产生直接或间接影响。",可在迷失地区1获得,data/cube_icons/ie_12001.png
+1000310,13002,遗迹治疗魔方,Healing Cube,SSR,All,10009,"[{""skill_group_id"":40161},{""skill_group_id"":40162},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长能直接或间接地影响妮姬的恢复能力。",可在迷失地区1获得,data/cube_icons/ie_13002.png
+1000311,12002,遗迹回火魔方,Tempering Cube,SSR,All,10010,"[{""skill_group_id"":40171},{""skill_group_id"":40172},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长对妮姬的硬度会产生直接或间接影响。",可在迷失地区1获得,data/cube_icons/ie_12002.png
+1000312,10009,遗迹辅助魔方,Assist Cube,SSR,All,10011,"[{""skill_group_id"":40181},{""skill_group_id"":40182},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长对妮姬的耐久性会产生直接或间接影响。",可在迷失地区1获得,data/cube_icons/ie_10009.png
+1000313,10007,遗迹毁灭魔方,Destruction Cube,SSR,All,10012,"[{""skill_group_id"":40191},{""skill_group_id"":40192},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长能直接或间接地影响妮姬的零件分辨能力。",可在迷失地区1获得,data/cube_icons/ie_10007.png
+1000314,10008,遗迹穿透魔方,Piercing Cube,SSR,All,10013,"[{""skill_group_id"":40201},{""skill_group_id"":40202},{""skill_group_id"":0}]","混杂着各种代码，来历不明的神秘魔方。
+它会释放一种特殊波长，可以提高妮姬的性能。
+据说这种波长能直接或间接地影响妮姬的穿透能力。",可在迷失地区1获得,data/cube_icons/ie_10008.png
