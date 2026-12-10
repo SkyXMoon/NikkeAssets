@@ -16,6 +16,7 @@
 - 珍藏品角色数：21（拥有珍藏品的角色；客户端珍藏品资源覆盖 21 个角色，表内 Favorite 13 条为较早版本）
 - 珍藏品图片数：63（每角色 3 张：icon 收藏品场景头像 128×128 + item 收藏品场景半身 256×512 + item_icon 收藏品道具图标 128×128（c112 为 256×256）；场景图取自客户端预渲染收藏品场景贴图，道具图标取自 icons-favoriteitem 整包图集）
 - 魔方数：14（ItemHarmonyCubeTable，国服版本较早；国际服 18）；图标 14 个（data/cube_icons/，ie_{ResourceId}.png，取自 icons-equip(hd)，256×256）；等级数值 210 行（data/harmony_cube_levels.csv）；技能属性值 280 行（data/harmony_cube_skills.csv，14 魔方 × 2 技能组 × 10 级）
+  > ⚠ harmony_cube_skills.csv 的『图标』是**技能图标**（SkillInfoTable.Icon，通用图，多技能共用，如防御提升 HC 与伤害减轻 HC 同为 icn_skill_defup_01）；魔方本体图标是 cube_icons/ie_{ResourceId}.png，两者不可混用。
 
 国服角色数量少于国际服属正常现象（两服数据自然不同），本分区仅保证国服自身数据自洽：角色清单（index/characters_index.csv）与实际图片目录（characters/）完全一致，0 缺失 0 多出。
 
