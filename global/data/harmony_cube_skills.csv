@@ -601,34 +601,34 @@
 【优越代码攻击伤害 27.57%▲】",27.57,data/skill_icons/icn_skill_atkup_01.png
 1000311,遗迹回火魔方,1,40171,1,4017011,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害4.84% ▼】",4.84,data/skill_icons/icn_skill_defup_01.png
+【所受伤害4.84% ▼】",4.84,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,2,4017021,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害7.27% ▼】",7.27,data/skill_icons/icn_skill_defup_01.png
+【所受伤害7.27% ▼】",7.27,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,3,4017031,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害9.69% ▼】",9.69,data/skill_icons/icn_skill_defup_01.png
+【所受伤害9.69% ▼】",9.69,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,4,4017041,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害12.11% ▼】",12.11,data/skill_icons/icn_skill_defup_01.png
+【所受伤害12.11% ▼】",12.11,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,5,4017051,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害14.53% ▼】",14.53,data/skill_icons/icn_skill_defup_01.png
+【所受伤害14.53% ▼】",14.53,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,6,4017061,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害16.95% ▼】",16.95,data/skill_icons/icn_skill_defup_01.png
+【所受伤害16.95% ▼】",16.95,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,7,4017071,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害19.37% ▼】",19.37,data/skill_icons/icn_skill_defup_01.png
+【所受伤害19.37% ▼】",19.37,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,8,4017081,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害21.79% ▼】",21.79,data/skill_icons/icn_skill_defup_01.png
+【所受伤害21.79% ▼】",21.79,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,9,4017091,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害24.21% ▼】",24.21,data/skill_icons/icn_skill_defup_01.png
+【所受伤害24.21% ▼】",24.21,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,1,40171,10,4017101,伤害减轻 HC,Damage Reduction HC,"■战斗开始时，
 <color=#00AEFF>【所受伤害{description_value_01}% ▼】</color>","■战斗开始时，
-【所受伤害44.44% ▼】",44.44,data/skill_icons/icn_skill_defup_01.png
+【所受伤害44.44% ▼】",44.44,data/skill_icons/icn_skill_damagereductionup_01.png
 1000311,遗迹回火魔方,2,40172,1,4017012,反向代码 HC,Anti Code HC,"■战斗开始时，
 <color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group> {description_value_01}%▲】</color>","■战斗开始时，
 【优越代码攻击伤害 8.48%▲】",8.48,data/skill_icons/icn_skill_atkup_01.png
