@@ -1,6 +1,6 @@
 {
  "schema": "NIKKE角色数据仓库版本记录",
- "updated_at": "2026-12-03T15:24:49+08:00",
+ "updated_at": "2026-12-30T11:56:42+08:00",
  "releases": {
   "global": {
    "server": "Global",
@@ -17,9 +17,9 @@
   "cn": {
    "server": "CN",
    "status": "delivered",
-   "client_version": "150933",
+   "client_version": "159079",
    "core_revision": null,
-   "data_updated_at": "2026-11-18T09:32:44+08:00",
+   "data_updated_at": "2026-12-30T11:56:42+08:00",
    "character_count": 169,
    "image_count": 1336,
    "skill_icon_count": 264,

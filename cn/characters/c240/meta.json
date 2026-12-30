@@ -6,7 +6,7 @@
   "英文名": "Rumani",
   "稀有度": "SSR",
   "企业": "泰特拉",
-  "职业": "辅助",
+  "职业": "防御",
   "属性": "燃烧",
   "爆裂": "爆裂I",
   "部队": "生命补药部队",
@@ -25,6 +25,6 @@
   "Skill1Id": "2240101",
   "Skill2Id": "2240201",
   "UltiSkillId": "1240301",
-  "combat": "{\"combatPowerLv200\": \"\", \"hp\": \"15000\", \"attack\": \"500\", \"defense\": \"98\"}",
+  "combat": "{\"combatPowerLv200\": \"\", \"hp\": \"16500\", \"attack\": \"400\", \"defense\": \"107\"}",
   "images_dir": "cn/characters/c240/images"
 }

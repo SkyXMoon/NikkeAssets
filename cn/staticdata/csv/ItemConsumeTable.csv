@@ -85,6 +85,7 @@
 9210004,None,0,Locale_Item:select_box_piece_spare_favorite_s01_02,Locale_Item:select_box_piece_spare_favorite_s01_02_desc,icn_consume_selectbox_piece,Consume,Box,SSR,SelectBox,10004,None,0,1,0,9999999,
 9210005,None,0,Locale_Item:select_box_piece_spare_favorite_s03,Locale_Item:select_box_piece_spare_favorite_s03_desc,icn_consume_selectbox_piece,Consume,Box,SSR,SelectBox,10005,None,0,1,0,9999999,
 9210006,None,0,Locale_Item:select_box_piece_spare_favorite_s04,Locale_Item:select_box_piece_spare_favorite_s04_desc,icn_consume_selectbox_piece,Consume,Box,SSR,SelectBox,10006,None,0,1,0,9999999,
+9210007,None,0,Locale_Item:select_box_piece_spare_favorite_s05,Locale_Item:select_box_piece_spare_favorite_s05_desc,icn_consume_selectbox_piece,Consume,Box,SSR,SelectBox,10007,None,0,1,0,9999999,
 89210006,None,0,Locale_Item:select_box_ssr_t9_corporation_use_plag_cost,Locale_Item:select_box_ssr_t9_corporation_use_plag_cost_desc,icn_consume_selectbox_equipment_t9_use_plag_cost,Consume,Box,SSR,SelectBox,810006,None,0,200,0,9999999,
 9299991,None,0,Locale_Item:consume_box_attacker,Locale_Item:consume_box_attacker,icn_consume_selectbox_attacker,Consume,Box,SSR,SelectBox,99991,None,0,1,0,9999999,
 9299992,None,0,Locale_Item:consume_box_defender,Locale_Item:consume_box_defender,icn_consume_selectbox_defender,Consume,Box,SSR,SelectBox,99992,None,0,1,0,9999999,
@@ -256,6 +257,7 @@
 9440108,None,0,Locale_Item:randombox_favoriteitem_material_05,Locale_Item:randombox_favoriteitem_material_05_desc,icn_consume_randombox_favoriteitem_material_03,Consume,ItemRandomBoxList,SSR,ItemRandomBox,9440108,None,1,1,0,9999999,
 9440109,None,0,Locale_Item:randombox_favoriteitem_material_06,Locale_Item:randombox_favoriteitem_material_06_desc,icn_consume_randombox_favoriteitem_material_03,Consume,ItemRandomBoxList,SSR,ItemRandomBox,9440109,None,1,1,0,9999999,
 9440110,None,0,Locale_Item:randombox_favoriteitem_material_07,Locale_Item:randombox_favoriteitem_material_07_desc,icn_consume_randombox_favoriteitem_material_03,Consume,ItemRandomBoxList,SSR,ItemRandomBox,9440110,None,1,1,0,9999999,
+9440111,None,0,Locale_Item:randombox_favoriteitem_material_08,Locale_Item:randombox_favoriteitem_material_08_desc,icn_consume_randombox_favoriteitem_material_03,Consume,ItemRandomBoxList,SSR,ItemRandomBox,9440111,None,1,1,0,9999999,
 9303003,None,0,Locale_Item:bundle_box_event_2nd_anniversary_present,Locale_Item:bundle_box_event_2nd_anniversary_present_desc,icn_consume_bundlebox_event_2nd_anniversary_present_cn,Consume,BundleBox,SSR,BundleBox,3003,None,1,1,0,9999999,
 9303005,None,0,Locale_Item:bundle_box_event_3rd_anniversary_present_cn,Locale_Item:bundle_box_event_3rd_anniversary_present_desc_cn,icn_consume_bundlebox_event_3rd_anniversary_present_cn,Consume,BundleBox,SSR,BundleBox,3005,None,1,1,0,9999999,
 9490001,None,0,Locale_Item:randombox_wipeout_item_01_name,Locale_Item:randombox_wipeout_item_desc,icn_consume_selectbox,Consume,ItemRandomBoxList,R,ItemRandomBox,110001,None,1,1,0,9999999,
@@ -300,6 +302,7 @@
 9511002,None,0,Locale_Item:random_box_sr_gold,Locale_Item:random_box_sr_gold_desc,icn_consume_randombox_gold_sr,Consume,ItemRandomBoxNormal,SR,ItemRandomBox,9420202,None,1,1,0,9999999,
 9511003,None,0,Locale_Item:random_box_ssr_gold,Locale_Item:random_box_ssr_gold_desc,icn_consume_randombox_gold_ssr,Consume,ItemRandomBoxNormal,SSR,ItemRandomBox,9420302,None,1,1,0,9999999,
 9601001,None,0,Locale_Item:select_box_piece_ssr_stepup_1,Locale_Item:select_box_piece_ssr_stepup_1_desc,icn_consume_selectbox_nikke,Consume,Box,SSR,SelectBoxRowCharacter,1,None,0,1,1,9999999,1
+9601003,None,0,Locale_Item:select_box_piece_ssr_stepup_2027_cn,Locale_Item:select_box_piece_ssr_stepup_2027_cn_desc,icn_consume_selectbox_nikke_2027_cn,Consume,Box,SSR,SelectBoxRowCharacter,1003,None,0,1,1,9999999,1
 9602001,None,0,Locale_Item:selectbox_ssr_free_nikke_1.5,Locale_Item:selectbox_ssr_free_nikke_1.5_desc,icn_consume_selectbox_ssr_free_nikke_1.5,Consume,Box,SSR,SelectBoxRowCharacter,2,None,0,1,1,9999999,1
 9602002,None,0,Locale_Item:selectbox_ssr_free_nikke_2,Locale_Item:selectbox_ssr_free_nikke_2_desc,icn_consume_selectbox_ssr_free_nikke_2_cn,Consume,Box,SSR,SelectBoxRowCharacter,3,None,0,1,1,9999999,1
 9602003,None,0,Locale_Item:selectbox_ssr_free_nikke_2.5,Locale_Item:selectbox_ssr_free_nikke_2.5_desc,icn_consume_selectbox_ssr_free_nikke_2.5_cn,Consume,Box,SSR,SelectBoxRowCharacter,4,None,0,1,1,9999999,1
@@ -309,6 +312,7 @@
 9603003,None,0,Locale_Item:select_box_piece_ssr_favorite_s01_02,Locale_Item:select_box_piece_ssr_favorite_s01_02_desc,icn_consume_selectbox_nikke,Consume,Box,SSR,SelectBoxRowCharacter,3003,None,0,1,1,9999999,1
 9603004,None,0,Locale_Item:select_box_piece_ssr_favorite_s03,Locale_Item:select_box_piece_ssr_favorite_s03_desc,icn_consume_selectbox_nikke,Consume,Box,SSR,SelectBoxRowCharacter,3004,None,0,1,1,9999999,1
 9603005,None,0,Locale_Item:select_box_piece_ssr_favorite_s04,Locale_Item:select_box_piece_ssr_favorite_s04_desc,icn_consume_selectbox_nikke,Consume,Box,SSR,SelectBoxRowCharacter,3005,None,0,1,1,9999999,1
+9603006,None,0,Locale_Item:select_box_piece_ssr_favorite_s05,Locale_Item:select_box_piece_ssr_favorite_s05_desc,icn_consume_selectbox_nikke,Consume,Box,SSR,SelectBoxRowCharacter,3006,None,0,1,1,9999999,1
 9604001,None,0,Locale_Item:select_box_piece_ssr_inappshoppurchasepoint_cn_3.5,Locale_Item:select_box_piece_ssr_inappshoppurchasepoint_cn_3.5_desc,icn_consume_selectbox_nikke_inappshoppurchasepoint_3.5,Consume,Box,SSR,SelectBoxRowCharacter,4001,None,0,1,1,9999999,1
 89604002,None,0,Locale_Item:select_box_piece_ssr_inappshoppurchasepoint_cn_4,Locale_Item:select_box_piece_ssr_inappshoppurchasepoint_cn_4_desc,icn_consume_selectbox_nikke_inappshoppurchasepoint_4_cn,Consume,Box,SSR,SelectBoxRowCharacter,84002,None,0,1,1,9999999,1
 9701001,None,0,Locale_Item:equipcombination_sr,Locale_Item:equipcombination_sr_desc,icn_consume_combination_sr,Consume,EquipCombination,SR,EquipCombination,9701001,None,0,100,1,9999999,1

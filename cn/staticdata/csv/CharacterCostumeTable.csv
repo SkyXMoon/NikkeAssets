@@ -47,7 +47,9 @@
 30031,3000,32,1,[],Special,Locale_CharacterCostume:32_01_costume_name,Locale_CharacterCostume:32_1_description,PassCostume,1,130019
 30032,3000,192,1,[],Special,Locale_CharacterCostume:192_01_costume_name,Locale_CharacterCostume:192_1_description,None,1,
 30033,3000,225,1,[],Unique,Locale_CharacterCostume:225_01_costume_name,Locale_CharacterCostume:225_1_description,None,1,
+30034,3000,390,1,[],Special,Locale_CharacterCostume:390_01_costume_name,Locale_CharacterCostume:390_1_description,None,1,
 30035,3000,391,1,[],Special,Locale_CharacterCostume:391_01_costume_name,Locale_CharacterCostume:391_1_description,None,1,
+30036,3000,450,2,"[""bg""]",Unique,Locale_CharacterCostume:450_02_costume_name,Locale_CharacterCostume:450_2_description,None,1,
 30037,3000,352,2,"[""bg""]",Unique,Locale_CharacterCostume:352_02_costume_name,Locale_CharacterCostume:352_2_description,None,1,
 30038,3000,381,1,[],Special,Locale_CharacterCostume:381_01_costume_name,Locale_CharacterCostume:381_1_description,None,1,
 30039,3000,451,2,[],Special,Locale_CharacterCostume:451_02_costume_name,Locale_CharacterCostume:451_2_description,None,1,
@@ -138,7 +140,8 @@
 130001,13000,170,3,[],Event,Locale_CharacterCostume:170_03_costume_name,Locale_CharacterCostume:170_03_description,None,1,
 130002,13000,82,80,[],Special,Locale_CharacterCostume:82_80_costume_name,Locale_CharacterCostume:82_80_description,PassCostume,1,130001
 130003,13000,233,80,[],Special,Locale_CharacterCostume:233_80_costume_name,Locale_CharacterCostume:233_80_description,PassCostume,1,130002
-10130002,13000,91,1,[],Special,Locale_CharacterCostume:91_01_costume_name,Locale_CharacterCostume:91_1_description,PassCostume,1,130024
-10130003,1013000,191,2,"[""bg""]",Unique,Locale_CharacterCostume:191_02_costume_name,Locale_CharacterCostume:191_02_description,None,1,
 130004,13000,260,80,[],Special,Locale_CharacterCostume:260_80_costume_name,Locale_CharacterCostume:260_80_description,PassCostume,1,130003
+10130001,1013000,431,1,[],Special,Locale_CharacterCostume:431_01_costume_name,Locale_CharacterCostume:431_1_description,PassCostume,1,130025
+10130002,1013000,91,1,[],Special,Locale_CharacterCostume:91_01_costume_name,Locale_CharacterCostume:91_1_description,PassCostume,1,130024
+10130003,1013000,191,2,"[""bg""]",Unique,Locale_CharacterCostume:191_02_costume_name,Locale_CharacterCostume:191_02_description,None,1,
 130006,1013000,580,1,"[""bg""]",Unique,Locale_CharacterCostume:580_01_costume_name,Locale_CharacterCostume:580_1_description,None,1,
