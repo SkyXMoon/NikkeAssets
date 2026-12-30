@@ -13,7 +13,7 @@
 - 技能等级数据行：8541（技能组 954 个，与国服 SkillInfoTable 完全一致）
 - 部队数：59（nikke_characters.csv 部队字段唯一值）
 - 部队图标数：50（data/squad_icons/，来自国服本地 icons-squad bundle 解包）
-- 珍藏品角色数：21（拥有珍藏品的角色；客户端珍藏品资源覆盖 21 个角色，表内 Favorite 13 条为较早版本）
+- 珍藏品角色数：21（拥有珍藏品的角色；客户端珍藏品资源覆盖 21 个角色，ob19 表内 Favorite 已补齐至 18 条，另 c140/c280/c411 以客户端资源/国际服表为准）
 - 珍藏品图片数：63（每角色 3 张：icon 收藏品场景头像 128×128 + item 收藏品场景半身 256×512 + item_icon 收藏品道具图标 128×128（c112 为 256×256）；场景图取自客户端预渲染收藏品场景贴图，道具图标取自 icons-favoriteitem 整包图集）
 - 魔方数：14（ItemHarmonyCubeTable，国服版本较早；国际服 18）；图标 14 个（data/cube_icons/，ie_{ResourceId}.png，取自 icons-equip(hd)，256×256）；等级数值 210 行（data/harmony_cube_levels.csv）；技能属性值 280 行（data/harmony_cube_skills.csv，14 魔方 × 2 技能组 × 10 级）
   > ⚠ harmony_cube_skills.csv 的『图标』是**技能图标**（SkillInfoTable.Icon，通用图，多技能共用，如防御提升 HC 与伤害减轻 HC 同为 icn_skill_defup_01）；魔方本体图标是 cube_icons/ie_{ResourceId}.png，两者不可混用。
@@ -39,7 +39,8 @@ cn/
 │   ├── nikke_skills.csv        # 技能表（519 行）
 │   ├── nikke_skill_levels.csv  # 技能等级表（8541 行 / 954 组）
 │   ├── squad_list.csv          # 部队清单（57 行，含图标引用）
-│   ├── favorite_items.csv      # 珍藏品清单（21 行，角色/收藏品名/场景头像·详情图·道具图标引用）
+│   ├── favorite_items.csv      # 珍藏品清单（21 行，角色/收藏品名/描述/上限等级/场景头像·详情图·道具图标引用）
+│   ├── favorite_item_levels.csv # 珍藏品等级数值（18 组 54 行：品级/等级/属性 Atk·Defence·Hp/收藏品技能等级）
 │   ├── harmony_cubes.csv       # 谐调魔方清单（14 行，Id/ResourceId/中英名/稀有度/职业/等级组/技能组/图标）
 │   ├── harmony_cube_levels.csv # 谐调魔方等级数值（14 组 210 行，等级/槽位/技能等级/材料ID·名称/数量/金币/属性）
 │   ├── harmony_cube_skills.csv # 谐调魔方技能（14 魔方 × 2 技能组 × 10 级 = 280 行，名称/描述/描述代入/数值/图标）

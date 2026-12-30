@@ -1,22 +1,54 @@
-﻿角色码,FavoriteItemId,NameCode,中文名,英文名,稀有度,武器类型,图标文件,详情图文件,道具图标,珍藏品目录
-c072,200101,5020,玩具火车套组,Toy Train Set,SSR,MG,characters/c072/favorite/icon.png,characters/c072/favorite/item.png,characters/c072/favorite/item_icon.png,characters/c072/favorite
-c210,200201,5003,Gamekid EVO,Gamekid Evolution,SSR,SR,characters/c210/favorite/icon.png,characters/c210/favorite/item.png,characters/c210/favorite/item_icon.png,characters/c210/favorite
-c142,200301,5010,心爱的枕头,Beloved Pillow,SSR,SR,characters/c142/favorite/icon.png,characters/c142/favorite/item.png,characters/c142/favorite/item_icon.png,characters/c142/favorite
-c100,200401,1010,《英雄三部曲》蓝光光碟,Hero Trilogy BD,SSR,RL,characters/c100/favorite/icon.png,characters/c100/favorite/item.png,characters/c100/favorite/item_icon.png,characters/c100/favorite
-c112,200501,1022,第一部手机和联络人记录簿,First Phone and Phone Book,SSR,SG,characters/c112/favorite/icon.png,characters/c112/favorite/item.png,characters/c112/favorite/item_icon.png,characters/c112/favorite
-c032,200601,5017,手写信,Sheet of Paper,SSR,SMG,characters/c032/favorite/icon.png,characters/c032/favorite/item.png,characters/c032/favorite/item_icon.png,characters/c032/favorite
-c352,200701,5066,老旧的罗盘,Antique Compass,SSR,SR,characters/c352/favorite/icon.png,characters/c352/favorite/item.png,characters/c352/favorite/item_icon.png,characters/c352/favorite
-c101,200801,5024,反派模型,Villain Figurine,SSR,SG,characters/c101/favorite/icon.png,characters/c101/favorite/item.png,characters/c101/favorite/item_icon.png,characters/c101/favorite
-c141,200901,5028,情侣马克杯,Lover Mug,SSR,SR,characters/c141/favorite/icon.png,characters/c141/favorite/item.png,characters/c141/favorite/item_icon.png,characters/c141/favorite
-c030,201001,5016,刑警手册,Police Notebook,SSR,SG,characters/c030/favorite/icon.png,characters/c030/favorite/item.png,characters/c030/favorite/item_icon.png,characters/c030/favorite
-c192,201101,5081,打火器,Fire Starter,SSR,AR,characters/c192/favorite/icon.png,characters/c192/favorite/item.png,characters/c192/favorite/item_icon.png,characters/c192/favorite
-c150,201201,5014,乐谱笔记,Music Notebook,SSR,AR,characters/c150/favorite/icon.png,characters/c150/favorite/item.png,characters/c150/favorite/item_icon.png,characters/c150/favorite
-c550,201301,5111,啦啦队鞋,Practice Shoes,SSR,RL,characters/c550/favorite/icon.png,characters/c550/favorite/item.png,characters/c550/favorite/item_icon.png,characters/c550/favorite
-c170,201401,5007,中央政府特别勋章,Central Government Special Medal,SSR,AR,characters/c170/favorite/icon.png,characters/c170/favorite/item.png,characters/c170/favorite/item_icon.png,characters/c170/favorite
-c390,201501,5088,四叶草书签,Four-Leaf Clover Bookmark,SSR,SG,characters/c390/favorite/icon.png,characters/c390/favorite/item.png,characters/c390/favorite/item_icon.png,characters/c390/favorite
-c080,201601,5021,金属项链,Metal Pendant,SSR,RL,characters/c080/favorite/icon.png,characters/c080/favorite/item.png,characters/c080/favorite/item_icon.png,characters/c080/favorite
-c281,201701,1021,牡丹花发簪,Peony Hairpin,SSR,AR,characters/c281/favorite/icon.png,characters/c281/favorite/item.png,characters/c281/favorite/item_icon.png,characters/c281/favorite
-c580,201801,5122,珍贵的面具们,Precious Masks,SSR,AR,characters/c580/favorite/icon.png,characters/c580/favorite/item.png,characters/c580/favorite/item_icon.png,characters/c580/favorite
-c411,201901,5126,共同制作的花盆,Planter We Made Together,SSR,MG,characters/c411/favorite/icon.png,characters/c411/favorite/item.png,characters/c411/favorite/item_icon.png,characters/c411/favorite
-c280,202001,5045,印章戒指,Signet Ring,SSR,MG,characters/c280/favorite/icon.png,characters/c280/favorite/item.png,characters/c280/favorite/item_icon.png,characters/c280/favorite
-c140,202101,5002,纪念钥匙圈,Commemorative Keychain,SSR,SG,characters/c140/favorite/icon.png,characters/c140/favorite/item.png,characters/c140/favorite/item_icon.png,characters/c140/favorite
+﻿角色码,FavoriteItemId,NameCode,中文名,英文名,稀有度,武器类型,图标文件,详情图文件,道具图标,珍藏品目录,描述,英文描述,上限等级
+c072,200101,5020,玩具火车套组,Toy Train Set,SSR,MG,characters/c072/favorite/icon.png,characters/c072/favorite/item.png,characters/c072/favorite/item_icon.png,characters/c072/favorite,"深埋在回忆里的玩具火车响起了鸣笛，
+准备驶向新的目的地。
+请乘客们尽快上车。","The toy train that was sealed away in the memories has sounded its whistle and is ready to head toward a new destination. Passengers, please get on the train soon.",2
+c210,200201,5003,Gamekid EVO,Gamekid Evolution,SSR,SR,characters/c210/favorite/icon.png,characters/c210/favorite/item.png,characters/c210/favorite/item_icon.png,characters/c210/favorite,"那个年代，这小小的游戏机里有着整个世界。
+成为勇者打败魔物，接着再次展开新的冒险。
+就这样，我们在不知不觉中成了伙伴。","Back in those days, everything revolved around this little console. We'd gear up as warriors, slay monsters, and start off on new adventures. Next thing you know, we're inseparable companions.",2
+c142,200301,5010,心爱的枕头,Beloved Pillow,SSR,SR,characters/c142/favorite/icon.png,characters/c142/favorite/item.png,characters/c142/favorite/item_icon.png,characters/c142/favorite,"想飞上天，想瞬间移动，想遨游太空。
+一个又小又软的枕头，能实现你的这些梦想。
+抱抱它吧。","You wish to soar in the sky. Teleport. Travel the universe. This small and soft pillow can make your dreams come true. Come, embrace it tightly.",2
+c100,200401,1010,《英雄三部曲》蓝光光碟,Hero Trilogy BD,SSR,RL,characters/c100/favorite/icon.png,characters/c100/favorite/item.png,characters/c100/favorite/item_icon.png,characters/c100/favorite,"只要有坚定的信任和勇气，就能成为守护这个世界的英雄。
+就像这个超级大英雄一样！
+那我们一起高喊吧，大英雄～请登场！","As long as you have faith and courage, you can become a hero who defends the world, just like this Ultra Hero. Shout it out - ""The hero is here!""",2
+c112,200501,1022,第一部手机和联络人记录簿,First Phone and Phone Book,SSR,SG,characters/c112/favorite/icon.png,characters/c112/favorite/item.png,characters/c112/favorite/item_icon.png,characters/c112/favorite,"我也曾期待过会有什么人来联系自己。
+但因为储存的人数太多，想分清楚谁是谁
+就必须随身带着记录簿。那时候的我很可爱吧？","There was a time when we looked forward to getting calls. Because we had so many contacts saved, we had to bring our phone book around to remember everyone's number. It was a lovely time, wasn't it?",2
+c032,200601,5017,手写信,Sheet of Paper,SSR,SMG,characters/c032/favorite/icon.png,characters/c032/favorite/item.png,characters/c032/favorite/item_icon.png,characters/c032/favorite,充满了感谢少女总是为市民们忙碌奔波的心意。对那名少女而言，这大概比世界上的任何东西都还要更有意义吧。,A token of gratitude for the young girl who tirelessly serves the citizens. It likely holds greater significance for her than anything else in the world.,2
+c352,200701,5066,老旧的罗盘,Antique Compass,SSR,SR,characters/c352/favorite/icon.png,characters/c352/favorite/item.png,characters/c352/favorite/item_icon.png,characters/c352/favorite,通往目标的路途上总是充满了不确定性。当下走的有可能是正确的方向，也有可能偏离了正轨；或许绕了点远路，抑或是成功走上了捷径。但可以确定的是，只要和能信赖的人一起同行，就不必感到畏惧。,"The road to achieving a goal is anything but clear. It could be the right path, the wrong path, a detour, or even a shortcut. Yet, one thing remains true: with a trusted companion by your side, you can weather any storm.",2
+c101,200801,5024,反派模型,Villain Figurine,SSR,SG,characters/c101/favorite/icon.png,characters/c101/favorite/item.png,characters/c101/favorite/item_icon.png,characters/c101/favorite,反派也有成为故事主角的时候。也正因如此，反派有时才会比英雄更受粉丝喜爱。可以肯定的是，少了反派的故事往往会变得平淡无味。,"There are times when the villain becomes the true star of the story, which is why some people find them more appealing than heroes. One thing is certain: without a villain, a story can easily lose its excitement.",2
+c141,200901,5028,情侣马克杯,Lover Mug,SSR,SR,characters/c141/favorite/icon.png,characters/c141/favorite/item.png,characters/c141/favorite/item_icon.png,characters/c141/favorite,想要每晚与你共饮一杯咖啡，结束忙碌的一天；也想每天早晨与你共饮一杯咖啡，迎接全新的一天。这个马克杯的设计虽然很简单，但其中却饱含了无法言喻的心意与温暖。,"I wish to share a cup of coffee with you every evening, reflecting on the day gone by, and every morning, welcoming a brand new day together. The mug may be simple in design, but its sentiment is far from ordinary.",2
+c030,201001,5016,刑警手册,Police Notebook,SSR,SG,characters/c030/favorite/icon.png,characters/c030/favorite/item.png,characters/c030/favorite/item_icon.png,characters/c030/favorite,"记载着与案件相关的线索、证据等所有资料的珍贵手册。
+现在就带着这本手册去审讯嫌疑人吧。","This important notebook contains clues and evidence related to the cases. Now, take this notebook and interrogate the suspect.",2
+c192,201101,5081,打火器,Fire Starter,SSR,AR,characters/c192/favorite/icon.png,characters/c192/favorite/item.png,characters/c192/favorite/item_icon.png,characters/c192/favorite,"布满使用痕迹的打火器。
+曾经辗转于无数人手中，也为许多人带来了温暖。
+那份想向某人传递温暖的心意，将永不凋零。","An old fire starter, stained with countless fingerprints. Just as it has passed through many hands, it has warmed many hearts. The desire to share warmth with others never fades.",2
+c150,201201,5014,乐谱笔记,Music Notebook,SSR,AR,characters/c150/favorite/icon.png,characters/c150/favorite/item.png,characters/c150/favorite/item_icon.png,characters/c150/favorite,"乐谱并非仅是音符的聚集，
+也是谱写之人倾注想法及感情的作品。
+将您的心情谱成乐曲，为珍惜之人演奏吧。","A music score is not just a collection of notes; it conveys the heart and thoughts of the one who created it. Here, compose a score infused with your emotions and perform it for someone dear to you.",2
+c550,201301,5111,啦啦队鞋,Practice Shoes,SSR,RL,characters/c550/favorite/icon.png,characters/c550/favorite/item.png,characters/c550/favorite/item_icon.png,characters/c550/favorite,"充满练习痕迹的鞋子。
+虽然对某些人来说换上一双新鞋会更好，
+但那段一起摔倒又重新站起来的时光
+是无法被取代的。
+为了替您加油，今天也会穿上这双鞋全力以赴的。","Shoes marked by countless hours of practice. While some may suggest replacing them, the moments spent falling and getting back up are irreplaceable. Today, I'll dance once more in these shoes to cheer for you.",2
+c170,201401,5007,中央政府特别勋章,Central Government Special Medal,SSR,AR,characters/c170/favorite/icon.png,characters/c170/favorite/item.png,characters/c170/favorite/item_icon.png,characters/c170/favorite,"授予取得卓越成就者的勋章。
+这枚钢铁铸就的勋章，象征着永不屈服的意志。
+纵使微微锈蚀，亦不曾改变。","A medal awarded to those who have achieved something truly outstanding. Forged from steel, it symbolizes an unbreakable spirit, even if it's a little rusty.",2
+c390,201501,5088,四叶草书签,Four-Leaf Clover Bookmark,SSR,SG,characters/c390/favorite/icon.png,characters/c390/favorite/item.png,characters/c390/favorite/item_icon.png,characters/c390/favorite,内藏象征幸运之物的书签。当某人对人生感到不安与恐惧时，它能带来坚持下去的勇气。,"A bookmark adorned with a symbol of good fortune. For someone whose life felt uncertain or frightening, it must have given them the courage to keep going.",2
+c080,201601,5021,金属项链,Metal Pendant,SSR,RL,characters/c080/favorite/icon.png,characters/c080/favorite/item.png,characters/c080/favorite/item_icon.png,characters/c080/favorite,"即使是长年待在工作坊里的工作狂少女，爱情也总会在不经意间悄然降临。
+为了某个人准备的第一份礼物，虽然带着些许生涩与笨拙，但正因如此，更显得格外纯真且珍贵。","Even a workaholic who lives in her workshop can't escape love when it comes knocking.
+A first gift for someone may be rough around the edges, but that's what makes it pure and precious.",2
+c281,201701,1021,牡丹花发簪,Peony Hairpin,SSR,AR,characters/c281/favorite/icon.png,characters/c281/favorite/item.png,characters/c281/favorite/item_icon.png,characters/c281/favorite,曾经出现的裂痕，被温暖的双手所弥合，化作一道更加美丽的线条。其中蕴藏的希望，在某人眼中显得更加动人、更加独特。,"A hairpin that, although once broken, has now been mended by warm hands, becoming even more beautiful in the process. Within it lies the longing to appear beautiful and special to someone.",2
+c580,201801,5122,珍贵的面具们,Precious Masks,SSR,AR,characters/c580/favorite/icon.png,characters/c580/favorite/item.png,characters/c580/favorite/item_icon.png,characters/c580/favorite,"无论戴上什么面具，变成什么模样，你依然还是你。
+真正重要的是，愿意看见面具下那个真实的你的人，又多了一位。","No matter what mask you wear or what form you take, you remain the same. 
+What matters is that there are now more people who see you for who you truly are beneath the mask.",2
+c411,201901,5126,共同制作的花盆,Planter We Made Together,SSR,MG,characters/c411/favorite/icon.png,characters/c411/favorite/item.png,characters/c411/favorite/item_icon.png,characters/c411/favorite,"这是亲手捏制，再一笔一画彩绘完成的花盆。
+花盆里承载着与某人共度的珍贵时光与真挚心意，其中的花朵也必定会美丽绽放，茁壮成长。","A handcrafted planter, carefully shaped and lovingly painted.
+It carries the precious memories and heartfelt feelings shared with someone special, so the flowers are sure to bloom beautifully for a long time to come.",2
+c280,202001,5045,印章戒指,Signet Ring,SSR,MG,characters/c280/favorite/icon.png,characters/c280/favorite/item.png,characters/c280/favorite/item_icon.png,characters/c280/favorite,"继承这枚戒指，坐上赫多尼亚首领之位，
+意味着踏上一条染满鲜血的修罗之路。
+但若有一个能够托付性命的人陪伴左右，这条路或许也没那么糟。","Inheriting this ring means taking over as Hedonia's boss.
+It's a bloodstained path marked by endless violence, but if you have someone you can trust with your life, perhaps it isn't such a terrible fate after all.",2
+c140,202101,5002,纪念钥匙圈,Commemorative Keychain,SSR,SG,characters/c140/favorite/icon.png,characters/c140/favorite/item.png,characters/c140/favorite/item_icon.png,characters/c140/favorite,"每当钥匙圈上多挂上一个饰品，就代表又多了一段值得纪念的回忆。
+即使在旁人眼中显得有些奇怪，对共同拥有这些回忆的两人来说，它们依然是最珍贵的宝物。","Each new charm added to this keychain marks another moment worth remembering.
+They may look strange to everyone else, but to the two who share those memories, they're beyond precious.",2
