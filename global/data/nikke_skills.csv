@@ -237,7 +237,7 @@ DEF ▲ {description_value_05}% for {description_value_02} sec.</color>
 <color=#00AEFF>【无敌】【持续{description_value_03}秒】【战斗中触发{description_value_04}次】
 【<word_group=10039>减益效果免疫</word_group>∞个】【持续{description_value_05}秒】【战斗中触发{description_value_06}次】
 【健康的身体：获得体力恢复量{description_value_01}%▲】【持续{description_value_02}秒】</color>
-■全蓄力攻击命中时，若命中对象为指定目标，则对目标造成
+■全蓄力攻击命中时，若命中对象为<word_group=10105>指定目标</word_group>，则对目标造成
 <color=#00AEFF>【火力爆发】：
 效果：【相当于<word_group=10025>最终</word_group>攻击力{description_value_07}%的额外伤害】
 火力全开状态额外效果：【相当于<word_group=10025>最终</word_group>攻击力{description_value_08}%的额外伤害】</color> (■ Activates when attacked while not in the Healthy Body state. Affects self.
@@ -478,7 +478,7 @@ Critical Damage ▲ {description_value_04}% for {description_value_05} sec.</col
 ■<word_group=10105>目标</word_group>出现时，自身
 <color=#00AEFF>【<word_group=10101>解除</word_group>视野模糊】
 【视野明亮：暴击率固定为{description_value_02}%】【持续】【无法解除】</color>
-■全爆裂时间结束时及复活时，
+■全爆裂时间结束时及自身复活时，
 若战场上有<word_group=10105>目标</word_group>，自身
 <color=#00AEFF>【<word_group=10101>解除</word_group>视野模糊】
 【<word_group=10101>解除</word_group>视野更加明亮】
@@ -510,8 +510,8 @@ Clear Vision: Fixes critical rate at {description_value_02}%. This effect is con
 <color=#00AEFF>【攻击伤害{description_value_01}%▲】【持续{description_value_02}秒】</color>
 ■若自身处于视野明亮状态，自身
 <color=#00AEFF>【<word_group=10101>解除</word_group>视野明亮】
-【视野更加明亮：暴击率固定为{description_value_03}%】【持续】
-【无法解除】</color>
+【视野更加明亮：暴击率固定为{description_value_03}%】
+【持续】【无法解除】</color>
 ■对全体敌人造成
 <color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_05}%的爆裂技能伤害】</color>
 ■若自身处于视野更加明亮状态，
@@ -537,11 +537,11 @@ Clearer Vision: Fixes critical rate at {description_value_03}%. This effect is c
 Restores HP equal to {description_value_03}% of attack damage. Lasts for {description_value_04} sec.</color>
 ■ Activates an additional effect when first used. Affects self.
 <color=#00AEFF>Restores HP equal to {description_value_05}% of attack damage. Lasts for {description_value_06} sec.</color>)",技能1 (Skill 1),icn_skill_atkup_01
-40,204011,D,技能2,2040201,20402,突袭 (Surprise Attack),"■当目标出现时，全体队友
+40,204011,D,技能2,2040201,20402,突袭 (Surprise Attack),"■当<word_group=10105>目标</word_group>出现时，全体队友
 <color=#00AEFF>【<word_group=10015>爆裂进度补充</word_group>{description_value_01}%】
 【战斗中发动{description_value_02}次】
 【<word_group=10010>免疫昏迷</word_group>】【持续{description_value_03}秒】</color>
-■当目标出现时，自身
+■当<word_group=10105>目标</word_group>出现时，自身
 <color=#00AEFF>【<word_group=10009>优越代码攻击伤害</word_group>{description_value_04}%▲】
 【持续{description_value_05}秒】</color> (■ Activates when the <word_group=10105>stage target</word_group> appears. Affects all allies.
 <color=#00AEFF><word_group=10015>Fills Burst Gauge</word_group> by {description_value_01}%. Activates {description_value_02} time(s) per battle.
@@ -816,7 +816,7 @@ Function: The effect of I'll Help You Board the Train! will not use any tickets.
 <color=#00AEFF>【持续伤害{description_value_04}%▲】【持续{description_value_05}秒】</color>
 ■全蓄力攻击时，自身
 <color=#00AEFF>【持续伤害{description_value_02}%▲】【叠加{description_value_06}次】【持续{description_value_03}秒】</color>
-■全爆裂时间开始时，对目标造成
+■全爆裂时间开始时，对<word_group=10105>目标</word_group>造成
 <color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_07}%的持续伤害】【间隔1秒】【持续{description_value_08}秒】</color> (■ Activates when an ally or self <word_group=10052>destroys an enemy's part</word_group>. Affects all allies (except self).
 <color=#00AEFF>Mute: Grants immunity to Noise Pollution continuously. Stacks up to {description_value_01} times.</color>
 ■ Activates when an ally or self <word_group=10052>destroys an enemy's part</word_group>. Affects self.
@@ -827,7 +827,7 @@ Function: The effect of I'll Help You Board the Train! will not use any tickets.
 <color=#00AEFF>Deals {description_value_07}% of <word_group=10025>final</word_group> ATK as sustained damage every second for {description_value_08} sec.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 75,207511,迪塞尔：冬日甜心 (Diesel: Winter Sweets),爆裂,1075301,10753,啦啦啦♬ (La La La ♬),"■对全体敌人造成
 <color=#00AEFF>【所受伤害{description_value_08}%▲】【持续{description_value_09}秒】【<word_group=10025>最终</word_group>攻击力{description_value_01}%的持续伤害】【间隔1秒】【持续{description_value_02}秒】</color>
-■若命中对象为指定目标，则对同一敌人造成
+■若命中对象为<word_group=10105>指定目标</word_group>，则对同一敌人造成
 <color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_06}%的持续伤害】【间隔1秒】【持续{description_value_07}秒】</color>
 ■若自身处于歌声最高潮状态，除自身之外的全体队友
 <color=#00AEFF>【噪音污染：命中率{description_value_03}%▼】【持续{description_value_04}秒】</color>
@@ -1338,7 +1338,7 @@ DEF ▲ {description_value_03}% for {description_value_04} sec.</color>)",技能
 【防御力{description_value_03}%▲】【持续{description_value_04}秒】</color> (■ Affects all allies.
 <color=#00AEFF><word_group=10069>Burst Skill damage of skills with ""Affects 1 enemy unit(s)"" in the description</word_group> ▲ {description_value_01}% for {description_value_02} sec.
 DEF ▲ {description_value_03}% for {description_value_04} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c111_ult
-112,311211,毒蛇 (Viper),技能1,2112101,21121,蛇形判断 (Snake Sense),"■若目标出现，则全体队友
+112,311211,毒蛇 (Viper),技能1,2112101,21121,蛇形判断 (Snake Sense),"■若<word_group=10105>目标</word_group>出现，则全体队友
 <color=#00AEFF>【攻击力{description_value_01}% ▲】【持续{description_value_02}秒】
 【命中率{description_value_03}% ▲】【持续{description_value_04}秒】</color> (■ Activates when the <word_group=10105>stage target</word_group> appears. Affects all allies.
 <color=#00AEFF>ATK ▲ {description_value_01}% for {description_value_02} sec.
@@ -1354,7 +1354,7 @@ Hit Rate ▲ {description_value_03}% for {description_value_04} sec.</color>)",�
 Invulnerable for {description_value_03} sec.</color>)",技能2 (Skill 2),icn_skill_stataccuracycircle_01
 112,311211,毒蛇 (Viper),爆裂,1112301,11123,蛇伤 (Snake Bite),"■对指定的{description_value_01}名敌人造成
 <color=#00AEFF>【相当于<word_group=10025>最终</word_group>攻击力 {description_value_02}%的伤害】</color> 
-■若命中对象为指定目标，则使同一敌人
+■若命中对象为<word_group=10105>指定目标</word_group>，则使同一敌人
 <color=#00AEFF>【防御力{description_value_03}% ▼】【持续{description_value_04}秒】</color> (■ Affects {description_value_01} designated enemy unit(s).
 <color=#00AEFF>Deals {description_value_02}% of <word_group=10025>final</word_group> ATK as damage.</color>
 ■ Affects the enemy if the enemy is the <word_group=10105>stage target</word_group>.
@@ -1828,12 +1828,11 @@ ATK ▲ {description_value_05}% of the skill user's ATK x Hero Level continuousl
 【攻击力{description_value_03}%▼】【持续{description_value_04}秒】</color> (■ Activates when the last bullet hits the target. Affects the target.
 <color=#00AEFF>DEF ▼ {description_value_01}% for {description_value_02} sec.
 ATK ▼ {description_value_03}% for {description_value_04} sec.</color>)",技能1 (Skill 1),icn_skill_atkdown_01
-190,319011,鲁德米拉 (Ludmilla),技能2,2190201,21902,女王的品格 (Queenly Disposition),"■全爆裂时间开始时，对全体敌人<color=#00AEFF>【注目：挑衅全体敌人】【持续{description_value_01}秒】</color>
-■全爆裂时间开始时，自身
-<color=#00AEFF>【所受伤害{description_value_02}% ▼】【持续{description_value_03}秒】</color> (■ Activates when entering Full Burst. Affects all enemies. 
-<color=#00AEFF>Attract: Taunt all enemies for {description_value_01} sec.</color> 
-■ Activates when entering Full Burst. Affects self. 
-<color=#00AEFF>Damage Taken ▼ {description_value_02}% for {description_value_03} sec.</color>)",技能2 (Skill 2),icn_skill_attention_01
+190,319011,鲁德米拉 (Ludmilla),技能2,2190201,21902,女王的品格 (Queenly Disposition),"■全爆裂时间开始时，自身
+<color=#00AEFF>【注目：挑衅全体敌人】【持续{description_value_01}秒】
+【所受伤害{description_value_02}%▼】【持续{description_value_03}秒】</color> (■ Activates when entering Full Burst. Affects self.
+<color=#00AEFF>Attract: Taunt all enemies for {description_value_01} sec.
+Damage Taken ▼ {description_value_02}% for {description_value_03} sec.</color>)",技能2 (Skill 2),icn_skill_attention_01
 190,319011,鲁德米拉 (Ludmilla),爆裂,1190301,11903,冰雪女王 (Snow Queen),"■对<word_group=10025>最终</word_group>攻击力最高的{description_value_01}名敌人造成
 <color=#00AEFF>【相当于<word_group=10025>最终</word_group>攻击力{description_value_02}%的伤害】</color>
 ■自身体力为{description_value_03}%以上时，全体队友
@@ -2236,7 +2235,7 @@ Six times: Affects <word_group=10020>enemies within attack range</word_group>.
 Nine times: Affects all enemies.
 <color=#00AEFF>Deals {description_value_04}% of <word_group=10025>final</word_group> ATK as <word_group=10019>distributed damage</word_group>.</color>)",技能1 (Skill 1),icn_skill_damage_01
 225,422511,红莲：暗影 (Scarlet: Black Shadow),技能2,2225201,22252,花无十日红·修罗 (Fleetly Fading: Asura),"■全爆裂时间开始时，自身
-<color=#00AEFF>【最大装弹数 {description_value_01}% ▲】【持续{description_value_02}秒】</color>
+<color=#00AEFF>【最大装弹数{description_value_01}% ▲】【持续{description_value_02}秒】</color>
 <color=#00AEFF>【子弹补充 {description_value_03}%】</color> (■ Activates when entering Full Burst. Affects self. 
 <color=#00AEFF>Max Ammunition Capacity ▲ {description_value_01}% for {description_value_02} sec.</color>
 <color=#00AEFF>Reloads {description_value_03}% of ammo.</color>)",技能2 (Skill 2),icn_skill_statammo_01
@@ -2533,10 +2532,10 @@ Burn: Deals {description_value_02}% of <word_group=10025>final</word_group> ATK 
 <color=#00AEFF>Deals {description_value_05}% of <word_group=10025>final</word_group> ATK as additional damage. Activates 5 times.</color>
 ■ Activates when entering Full Burst. Affects the {description_value_08} <word_group=10082>Burst 3</word_group> ally unit(s) with the lowest <word_group=10025>final</word_group> ATK.
 <color=#00AEFF>Charge Speed ▲ {description_value_06}% of the skill user's Charge Speed for {description_value_07} sec.</color>)",技能1 (Skill 1),icn_skill_atkup_01
-262,426211,莉贝雷利奥 (Liberalio),技能2,2262201,22622,诡异的海流 (Strange Currents),"■全蓄力攻击命中时，若命中对象为指定目标，则自身
+262,426211,莉贝雷利奥 (Liberalio),技能2,2262201,22622,诡异的海流 (Strange Currents),"■全蓄力攻击命中时，若命中对象为<word_group=10105>指定目标</word_group>，则自身
 <color=#00AEFF>【激流：攻击伤害{description_value_01}%▲】【持续】
 【解除缓流】</color>
-■全蓄力攻击命中时，若命中对象不是指定目标的莱彻，则自身
+■全蓄力攻击命中时，若命中对象不是<word_group=10105>指定目标</word_group>的莱彻，则自身
 <color=#00AEFF>【缓流：蓄力时间固定为{description_value_02}秒】【持续】
 【解除激流】</color>
 ■战斗开始时，自身
@@ -3111,8 +3110,8 @@ ATK ▲ {description_value_03}% continuously.</color>)",技能2 (Skill 2),icn_sk
 <word_group=10042>Pierce Damage</word_group> ▲ {description_value_05}% for {description_value_06} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c315_ult
 316,331611,薇尔维特 (Velvet),技能1,2316101,23161,恶作剧之手 (Sticky Fingers),"■战斗开始时与进入爆裂阶段2时
 <color=#00AEFF>【取得子弹】：
-功能：窃取敌人的子弹，来填满自身的<word_group=10098>弹药袋</word_group>。
-效果1：对全体敌人造成【减少{description_value_01}%子弹】
+功能：窃取敌人的子弹，填满自身的<word_group=10098>弹药袋</word_group>。
+效果1：对全体敌人造成【子弹减少{description_value_01}%】
 效果2：自身【<word_group=10098>弹药袋</word_group>补充{description_value_02}发】【最多储存{description_value_03}发】【持续】【无法解除】</color>
 ■全蓄力攻击时，若未处于全爆裂时间，自身
 <color=#00AEFF>功能：消耗<word_group=10098>弹药袋</word_group>的子弹强化自身。
@@ -3170,9 +3169,9 @@ Attack Damage ▲ {description_value_03}% for {description_value_04} sec.</color
 <color=#00AEFF>【恢复相当于施展者<word_group=10025>最终</word_group>最大体力的{description_value_01}%】</color> (■ Activates when using Burst Skill. Affects all allies. 
 <color=#00AEFF>Restores HP equal to {description_value_01}% of the skill user's <word_group=10025>final</word_group> max HP. </color>)",技能2 (Skill 2),icn_skill_heal_01
 321,232111,玛律恰那 (Marciana),爆裂,1321301,13213,师恩 (A Teacher's Grace),"■全体队友
-<color=#00AEFF>【储存：以施展者为基准的最大体力{description_value_01}%为上限，储存溢出的体力恢复量】【持续{description_value_02}秒】
-【相当于施展者防御力{description_value_03}%的防御力 ▲】【持续{description_value_04}秒】</color> (■ Affects all allies.
-<color=#00AEFF>Storage: Stores excess incoming healing, up to {description_value_01}% of the skill user's max HP. Lasts for {description_value_02} sec.
+<color=#00AEFF>【以施展者为基准的最大体力{description_value_01}%为上限，<word_group=10113>储存溢出的体力恢复量</word_group>】【持续{description_value_02}秒】
+【相当于施展者防御力{description_value_03}%的防御力▲】【持续{description_value_04}秒】</color> (■ Affects all allies.
+<color=#00AEFF><word_group=10113>Stores excess healing</word_group>, up to {description_value_01}% of the skill user's max HP. Lasts for {description_value_02} sec.
 DEF ▲ {description_value_03}% of the skill user's DEF for {description_value_04} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c321_ult
 322,232211,玛律恰那：海洋进修 (Marciana: Marine Study),技能1,2322101,23221,紧急哨子 (Emergency Whistle),"■全爆裂时间开始时，若此前自身使用过爆裂技能，对<word_group=10025>最终</word_group>最大体力最高的{description_value_01}名敌人
 <color=#00AEFF>【指定警戒对象】：
@@ -3202,7 +3201,7 @@ Flagged Target: ATK ▼ {description_value_03}% for {description_value_04} sec.<
 <color=#00AEFF>【哨子：攻击力{description_value_01}%▲】【叠加{description_value_02}次】【持续】</color>
 ■每当莱彻为{description_value_06}架以上的情况持续{description_value_07}秒时，
 <color=#00AEFF>【企鹅紧急出动】：
-功能：莱彻数量在{description_value_06}架以上时，消耗哨子并对莱彻发动紧急攻击。
+功能：莱彻数量在{description_value_06}架以上时，消耗哨子并对莱彻发动紧急攻击
 效果1：对全体敌人造成相当于【<word_group=10025>最终</word_group>攻击力{description_value_08}%的额外伤害】
 效果2：自身【哨子叠加量{description_value_09}个▼】</color>
 ■莱彻出现及死亡时，仅限莱彻数量在{description_value_10}架以下的状态，自身
@@ -3387,13 +3386,13 @@ Attack Damage ▲ {description_value_03}% for {description_value_04} sec.</color
 2次：【<word_group=10019>分摊伤害</word_group>{description_value_03}%▲】【持续{description_value_04}秒】
 3次：【<word_group=10068>可叠加的减益效果叠加量</word_group>{description_value_05}个▼】</color>
 ■全爆裂时间开始时，若有同一部队的队友，全体队友
-<color=#00AEFF>【恢复相当于施展者最大体力的{description_value_06}%】【间隔1秒】【持续{description_value_07}秒】</color> (■ Activates when entering Full Burst. Affects all allies.
+<color=#00AEFF>【恢复相当于施展者<word_group=10025>最终</word_group>最大体力的{description_value_06}%】【间隔1秒】【持续{description_value_07}秒】</color> (■ Activates when entering Full Burst. Affects all allies.
 <color=#00AEFF>Effects vary according to the number of times used. <word_group=10028>Each subsequent effect triggers all effects before it</word_group>:
 Once: Healing ▲ {description_value_01}% for {description_value_02} sec.
 Twice: <word_group=10019>Distributed Damage</word_group> ▲ {description_value_03}% for {description_value_04} sec.
 Three times: Decreases the <word_group=10068>stack count of stackable debuffs</word_group> by {description_value_05}.</color>
 ■ Activates when entering Full Burst if an ally from the same squad is present. Affects all allies.
-<color=#00AEFF>Restores HP equal to {description_value_06}% of the skill user's max HP every second for {description_value_07} sec.</color>)",技能1 (Skill 1),icn_skill_heal_01
+<color=#00AEFF>Restores HP equal to {description_value_06}% of the skill user's <word_group=10025>final</word_group> max HP every second for {description_value_07} sec.</color>)",技能1 (Skill 1),icn_skill_heal_01
 355,235511,安克：天真的女仆 (Anchor: Innocent Maid),技能2,2355201,23552,海葵（形状）意大利面 (Sea Anemone (Shaped) Pasta),"■全爆裂时间结束时，全体队友
 <color=#00AEFF>【不同使用次数不同效果】【<word_group=10028>低阶效果重复生效</word_group>】
 1次：【命中率{description_value_01}% ▲】【持续{description_value_02}秒】
@@ -3404,11 +3403,11 @@ Once: Hit Rate ▲ {description_value_01}% for {description_value_02} sec.
 Twice: ATK ▲ {description_value_03}% of the skill user's ATK for {description_value_04} sec.
 Three times: Reload Speed ▲ {description_value_05}% for {description_value_06} sec.</color>)",技能2 (Skill 2),icn_skill_atkup_01
 355,235511,安克：天真的女仆 (Anchor: Innocent Maid),爆裂,1355301,13553,海边散步 (Seaside Stroll),"■全体队友
-<color=#00AEFF>【储存：以施展者为基准的最大体力{description_value_01}%为上限，储存溢出的体力恢复量】【持续{description_value_02}秒】
-【恢复相当于施展者最大体力的{description_value_03}%】
+<color=#00AEFF>【以施展者为基准的最大体力{description_value_01}%为上限，<word_group=10113>储存溢出的体力恢复量</word_group>】【持续{description_value_02}秒】
+【恢复相当于施展者<word_group=10025>最终</word_group>最大体力的{description_value_03}%】
 【以施展者为基准的攻击力{description_value_04}%▲】【持续{description_value_05}秒】</color> (■ Affects all allies.
-<color=#00AEFF>Storage: Stores excess incoming healing, up to {description_value_01}% of the skill user's max HP. Lasts for {description_value_02} sec.
-Restores HP equal to {description_value_03}% of the skill user's max HP.
+<color=#00AEFF><word_group=10113>Stores excess healing</word_group>, up to {description_value_01}% of the skill user's max HP. Lasts for {description_value_02} sec.
+Restores HP equal to {description_value_03}% of the skill user's <word_group=10025>final</word_group> max HP.
 ATK ▲ {description_value_04}% of the skill user's ATK for {description_value_05} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c355_ult
 361,136111,吉洛 (Kilo),技能1,2361101,23611,纳米涂层 (Nano Coating),"■战斗开始时，自身
 <color=#00AEFF>【纳米涂层：产生相当于施展者<word_group=10025>最终</word_group>最大体力{description_value_01}%的<word_group=10023>护盾</word_group>】【持续】</color>
@@ -3950,6 +3949,16 @@ Three times: Critical Damage ▲ {description_value_08}% for {description_value_
 <color=#00AEFF>Creates a <word_group=10023>shield</word_group> with HP equal to {description_value_02}% of the skill user's <word_group=10025>final</word_group> max HP that lasts for {description_value_03} sec.</color> 
 ■ Affects self.
 <color=#00AEFF>Hit Rate ▲ {description_value_04}% for {description_value_05} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c432_ult
+440,244011,爱莉 (Eyeri),技能1,2301101,23011,鹰翼 (Falcon Wings),"■被攻击时，以{description_value_01}%的概率自身
+<color=#00AEFF>【防御力{description_value_02}%▲】【持续{description_value_03}秒】</color> (■ There is a {description_value_01}% chance of activating when attacked. Affects self.
+<color=#00AEFF>DEF ▲ {description_value_02}% for {description_value_03} sec.</color>)",技能1 (Skill 1),icn_skill_defup_01
+440,244011,爱莉 (Eyeri),技能2,1301201,13012,鹰巢 (Falcon Nest),"■自身
+<color=#00AEFF>【恢复相当于攻击伤害{description_value_01}%的体力】
+【持续{description_value_02}秒】</color> (■ Affects self.
+<color=#00AEFF>Restores HP equal to {description_value_01}% of attack damage. Lasts for {description_value_02} sec.</color>)",技能2 (Skill 2),icn_skill_heal_01
+440,244011,爱莉 (Eyeri),爆裂,1301301,13013,猎鹰推进器 (Falcon Boost),"■自身
+<color=#00AEFF>【最大体力{description_value_01}% ▲】【持续{description_value_02}秒】</color> (■ Affects self.
+<color=#00AEFF>Max HP ▲ {description_value_01}% for {description_value_02} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c301_ult
 441,244111,阿维斯塔 (Avistar),技能1,2441101,24411,安可表演 (Aftershow),"■全爆裂时间结束时，赋予<word_group=10103>我的偶像</word_group>
 <color=#00AEFF>【安可表演：以施展者为基准的攻击力{description_value_02}%▲】【进入全爆裂状态时解除】</color>
 ■全爆裂时间结束时，自身
@@ -4102,7 +4111,7 @@ Duration: 10 sec
 Additional Effects:
 Expands Pierce range by {description_value_08}% for {description_value_09} sec.
 Charge Speed ▲ {description_value_10}% for {description_value_11} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c470_ult
-471,447111,白雪公主：重型武装 (Snow White: Heavy Arms),技能1,2471101,24711,七个小矮人V+VI (Seven Dwarves V+VI),"■若处于蓄力状态，每{description_value_01}秒从未被锁定的敌人中，选择最接近瞄准线的目标发动
+471,447111,白雪公主：重型武装 (Snow White: Heavy Arms),技能1,2471101,24711,七个小矮人V+VI (Seven Dwarves V+VI),"■若处于蓄力状态，每{description_value_01}秒从未被锁定的敌人中，对距离瞄准线最近的目标赋予
 <color=#00AEFF>【锁定】
 功能：指定为七个小矮人的攻击目标。
 最大【锁定】目标数：{description_value_03}个
@@ -4296,6 +4305,41 @@ ATK ▲ {description_value_06}% of the skill user's ATK for {description_value_0
 
 ■ Activates when this unit is in the Nanoparticle Consumption state. Affects all allies.
 <color=#00AEFF>ATK ▲ {description_value_06}% of the skill user's ATK for {description_value_07} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c473_ult
+474,447411,桃乐丝：女神 (Dorothy: Goddess),技能1,2474101,24741,降临 (Goddess's Advent),"■战斗开始时，自身
+<color=#00AEFF>【命中率{description_value_01}%▲】【持续】
+【攻击力{description_value_02}%▲】【持续】
+【最大体力{description_value_04}%▲】【持续】
+【对风压代码敌人<word_group=10063>套用优越代码伤害</word_group>】【持续】【无法解除】</color>
+■仅限自身处于扩充武装展开状态时，全体队友
+<color=#00AEFF>【以施展者为基准的攻击力{description_value_03}%▲】【持续】</color> (■ Activates at the start of battle. Affects self.
+<color=#00AEFF>Hit Rate ▲ {description_value_01}% continuously.
+ATK ▲ {description_value_02}% continuously.
+Max HP ▲ {description_value_04}% continuously.
+<word_group=10063>Converts damage to Elemental Advantage damage</word_group> against Wind Code enemies. This effect is continuous and cannot be removed.</color>
+■ Activates only when Dorothy is in the Expansive Armament Activated state. Affects all allies.
+<color=#00AEFF>ATK ▲ {description_value_03}% of the skill user's ATK continuously.</color>)",技能1 (Skill 1),icn_skill_atkup_01
+474,447411,桃乐丝：女神 (Dorothy: Goddess),技能2,2474201,24742,凯旋 (Triumph),"■每{description_value_02}秒，全体队友
+<color=#00AEFF>【以施展者为基准的最大体力{description_value_03}%为上限，<word_group=10113>储存溢出的体力恢复量</word_group>】【叠加{description_value_04}次】【持续】
+【持续恢复相当于施展者<word_group=10025>最终</word_group>最大体力的{description_value_01}%】【间隔1秒】【持续{description_value_07}秒】</color>
+■每{description_value_05}秒，掩体遭到破坏的全体队友
+<color=#00AEFF>【以掩体体力{description_value_06}%<word_group=10016>复活掩体</word_group>】</color> (■ Activates every {description_value_02} sec. Affects all allies.
+<color=#00AEFF><word_group=10113>Stores excess healing</word_group>, up to {description_value_03}% of the skill user's max HP. Stacks up to {description_value_04} times. This effect is continuous.
+Restores HP equal to {description_value_01}% of the skill user's <word_group=10025>final</word_group> max HP every second for {description_value_07} sec.</color>
+■ Activates every {description_value_05} sec. Affects all allies whose cover has been destroyed.
+<color=#00AEFF><word_group=10016>Rebuilds cover</word_group> with {description_value_06}% HP.</color>)",技能2 (Skill 2),icn_skill_heal_01
+474,447411,桃乐丝：女神 (Dorothy: Goddess),爆裂,1474301,14743,复乐园 (Paradise Regained),"■自身
+<color=#00AEFF>【扩充武装展开】
+功能：桃乐丝觉醒，强化自身，每{description_value_03}秒对随机敌人造成伤害。
+效果1：自身【攻击伤害{description_value_01}%▲】【持续{description_value_02}秒】【无法解除】
+效果2：每{description_value_03}秒对{description_value_04}名随机敌人造成【相当于<word_group=10025>最终</word_group>攻击力{description_value_05}%的伤害】【攻击5次】</color>
+■全体队友
+<color=#00AEFF>【攻击伤害{description_value_06}%▲】【持续{description_value_07}秒】</color> (■ Affects self.
+<color=#00AEFF>Expansive Armament Activated
+Function: Dorothy awakens the power within her, buffing herself and dealing damage to a random enemy every {description_value_03} sec.
+Effect 1: Affects self. Attack Damage ▲ {description_value_01}% for {description_value_02} sec. This effect cannot be removed.
+Effect 2: Activates every {description_value_03} sec. Affects {description_value_04} random enemy unit(s). Deals {description_value_05}% of <word_group=10025>final</word_group> ATK as damage. Attacks 5 times.</color>
+■ Affects all allies.
+<color=#00AEFF>Attack Damage ▲ {description_value_06}% for {description_value_07} sec.</color>)",爆裂技能 (Burst Skill),icn_skill_c474_ult
 500,150011,伊莱格 (Elegg),技能1,2500101,25001,短路 (Short Circuit),"■战斗开始时，全体队友
 <color=#00AEFF>【<word_group=10007>攻击敌人发射体时，对该发射体造成的伤害</word_group> {description_value_01}%▲】【持续】</color>
 ■普通攻击命中{description_value_02}次时，若目标处于BOOM安装状态，则对目标和周围的{description_value_03}名敌人造成
@@ -4307,7 +4351,7 @@ ATK ▲ {description_value_06}% of the skill user's ATK for {description_value_0
 若目标处于BOOM安装状态，则全体队友
 <color=#00AEFF>【以施展者为基准的攻击力{description_value_02}%▲】
 【持续{description_value_03}秒】</color>
-■目标出现时，全体队友
+■<word_group=10105>目标</word_group>出现时，全体队友
 <color=#00AEFF>【<word_group=10015>爆裂进度补充</word_group> {description_value_04}%】【战斗中触发1次】</color> (■ Activates after landing {description_value_01} normal attacks on a target in the BOOM Install state. Affects all allies.
 <color=#00AEFF>ATK ▲ {description_value_02}% of the skill user's ATK for {description_value_03} sec.</color>
 ■ Activates when the <word_group=10105>stage target</word_group> appears. Affects all allies.
@@ -4316,7 +4360,8 @@ ATK ▲ {description_value_06}% of the skill user's ATK for {description_value_0
 <color=#00AEFF>【<word_group=10019>分摊伤害</word_group>{description_value_01}%▲】【持续{description_value_02}秒】</color>
 ■对距离瞄准线最近的1名敌人造成
 <color=#00AEFF>【<word_group=10025>最终</word_group>攻击力{description_value_03}%的爆裂技能伤害】</color>
-<color=#00AEFF>【Boom安装：防御力{description_value_04}%▼】【持续{description_value_05}秒】</color> (■ Affects all allies.
+<color=#00AEFF>【BOOM安装：防御力{description_value_04}%▼】
+【持续{description_value_05}秒】</color> (■ Affects all allies.
 <color=#00AEFF><word_group=10019>Distributed Damage</word_group> ▲ {description_value_01}% for {description_value_02} sec.</color>
 ■ Affects the enemy nearest to the crosshair.
 <color=#00AEFF>Deals {description_value_03}% of <word_group=10025>final</word_group> ATK as Burst Skill damage.</color>
@@ -4568,11 +4613,13 @@ Removal Condition: Reloading to max ammunition while in the Preparation for Chan
 <color=#00AEFF>【精准：核心伤害{description_value_04}%▲】【持续】
 【解除毁灭】</color>
 ■全爆裂时间开始时，若此前自身使用过爆裂技能，
-<color=#00AEFF>【不同模式套用不同效果】【只发动对应效果】</color>
+<color=#00AEFF>【不同模式套用不同效果】
+【只发动对应效果】</color>
 若自身处于狙击模式，对全体敌人（包括零件）造成
 <color=#00AEFF>效果1：【<word_group=10025>最终</word_group>攻击力{description_value_05}%的伤害】</color>
 若自身不处于狙击模式，则对核心启动的所有敌人造成
-<color=#00AEFF>效果1：【<word_group=10025>最终</word_group>攻击力{description_value_06}%的<word_group=10104>核心命中伤害</word_group>】</color> (■ Activates at the start of battle and when using Burst Skill. Affects self.
+<color=#00AEFF>效果1：【<word_group=10025>最终</word_group>攻击力{description_value_06}%的
+<word_group=10104>核心命中伤害</word_group>】</color> (■ Activates at the start of battle and when using Burst Skill. Affects self.
 <color=#00AEFF><word_group=10024>Decoy</word_group>: Creates an avatar with {description_value_01}% of the skill user's <word_group=10025>final</word_group> max HP. This effect is continuous.</color>
 ■ Activates at the start of battle. Affects self.
 <color=#00AEFF>ATK ▲ {description_value_02}% continuously.</color>
@@ -4686,10 +4733,11 @@ Removes Maillard.</color>)",技能1 (Skill 1),icn_skill_atkup_01
 功能：品尝队友后，根据体力状态制作<word_group=10112>礼物</word_group>。
 效果1：依体力达{description_value_01}%以上的队友妮姬数量，自身
 【<word_group=10112>礼物</word_group>（可爱心意）：<word_group=10009>优越代码攻击伤害</word_group>{description_value_02}%▲】【最多{description_value_03}份】【持续】【无法解除】
-效果2：依体力低于{description_value_01}%的队友妮姬数量，自身
+效果2：依体力未达{description_value_01}%的队友妮姬数量，自身
 【<word_group=10112>礼物</word_group>（疗愈心意）：依攻击伤害比例恢复{description_value_04}%】【最多{description_value_05}份】【持续】【无法解除】</color>
 ■全爆裂时间开始时，若自身处于<word_group=10112>礼物</word_group>状态，全体队友
-<color=#00AEFF>【红色口味：以施展者为基准的攻击力{description_value_06}%X<word_group=10112>礼物</word_group>（可爱心意）数量▲】【持续{description_value_07}秒】
+<color=#00AEFF>【红色口味：以施展者为基准的攻击力{description_value_06}%X<word_group=10112>礼物</word_group>（可爱心意）数量▲】
+【持续{description_value_07}秒】
 【绿色口味：恢复相当于施展者<word_group=10025>最终</word_group>最大体力的{description_value_08}%X<word_group=10112>礼物</word_group>（疗愈心意）数量】
 【<word_group=10101>解除</word_group><word_group=10112>礼物</word_group>（可爱心意）】
 【<word_group=10101>解除</word_group><word_group=10112>礼物</word_group>（疗愈心意）】</color> (■ Activates at the start of battle and when Full Burst ends.
@@ -4760,11 +4808,9 @@ Green Flavor: Restores HP equal to {description_value_08}% of the skill user's <
 <color=#00AEFF>【给予的体力恢复量{description_value_01}%▲】【持续】</color> (■ Activates at the start of battle. Affects self.
 <color=#00AEFF>Outgoing Healing ▲ {description_value_01}% continuously.</color>)",技能1 (Skill 1),icn_skill_heal_01
 532,253211,索拉 (Sora),技能2,2532201,25322,秘密行李箱 (Secret Carry-On),"■当包含自身在内的某位队友<word_group=10052>破坏零件时</word_group>，全体队友
-<color=#00AEFF>【储存：以施展者为基准的最大体力{description_value_01}%为上限，储存溢出的体力恢复量】
-【叠加{description_value_05}次】【持续{description_value_02}秒】
-【以施展者为基准的攻击力{description_value_03}%▲】
-【持续{description_value_04}秒】</color> (■ Activates when an ally or self <word_group=10052>destroys an enemy's part</word_group>. Affects all allies.
-<color=#00AEFF>Storage: Stores excess incoming healing, up to {description_value_01}% of the skill user's max HP. Stacks up to {description_value_05} times and lasts for {description_value_02} sec.
+<color=#00AEFF>【以施展者为基准的最大体力{description_value_01}%为上限，<word_group=10113>储存溢出的体力恢复量</word_group>】【叠加{description_value_05}次】【持续{description_value_02}秒】
+【以施展者为基准的攻击力{description_value_03}%▲】【持续{description_value_04}秒】</color> (■ Activates when an ally or this unit <word_group=10052>destroys an enemy's part</word_group>. Affects all allies.
+<color=#00AEFF><word_group=10113>Stores excess healing</word_group>, up to {description_value_01}% of the skill user's max HP. Stacks up to {description_value_05} times and lasts for {description_value_02} sec.
 ATK ▲ {description_value_03}% of the skill user's ATK for {description_value_04} sec.</color>)",技能2 (Skill 2),icn_skill_overhealsave_01
 532,253211,索拉 (Sora),爆裂,1532301,15323,怀中的秘密 (Closely Carried Secret),"■全体队友
 <color=#00AEFF>【恢复相当于施展者<word_group=10025>最终</word_group>最大体力的{description_value_01}%】

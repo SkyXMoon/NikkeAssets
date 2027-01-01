@@ -41,7 +41,7 @@ c100,100,1010,拉普拉斯,Laplace,00,1,icn_skill_statexplosion_01|icn_skill_atk
 c101,101,5024,德雷克,Drake,00|01|02,3,icn_skill_stataccuracycircle_01|icn_skill_atkup_01|icn_skill_c101_ult,global/characters/c101,global/characters/c101/meta.json,2101101,2101201,1101301
 c102,102,5001,麦斯威尔,Maxwell,00|01,2,icn_skill_statreloadtime_01|icn_skill_criticaldamage_01|icn_skill_c102_ult,global/characters/c102,global/characters/c102/meta.json,2102101,2102201,1102301
 c103,103,5177,拉普拉斯：究极英雄,Laplace: Ultimate Hero,00|01,2,icn_skill_atkup_01|icn_skill_stathp_01|icn_skill_c103_ult,global/characters/c103,global/characters/c103/meta.json,2103101,2103201,1103301
-c104,104,5181,德雷克：终极反派,Drake: Great Villain,00,1,icn_skill_damage_01|icn_skill_stathp_01|icn_skill_c104_ult,global/characters/c104,global/characters/c104/meta.json,2104101,2104201,1104301
+c104,104,5181,德雷克：终极反派,Drake: Great Villain,00|01,2,icn_skill_damage_01|icn_skill_stathp_01|icn_skill_c104_ult,global/characters/c104,global/characters/c104/meta.json,2104101,2104201,1104301
 c105,105,5178,麦斯威尔：平凡技师,Maxwell: Ordinary Mechanic,00|01,2,icn_skill_stathp_01|icn_skill_atkup_01|icn_skill_c105_ult,global/characters/c105,global/characters/c105/meta.json,2105101,2105201,1105301
 c110,110,5025,克拉乌,Crow,00,1,icn_skill_atkdown_01|icn_skill_atkup_01|icn_skill_c110_ult,global/characters/c110,global/characters/c110/meta.json,2110101,2110201,1110301
 c111,111,1020,豺狼,Jackal,00|01,2,icn_skill_atkdown_01|icn_skill_defup_01|icn_skill_c111_ult,global/characters/c111,global/characters/c111/meta.json,2111101,2111201,1111301
@@ -151,6 +151,7 @@ c412,412,5134,特蕾娜,Trina,00|01,2,icn_skill_heal_01|icn_skill_atkup_01|icn_s
 c430,430,5074,诺伊斯,Noise,00|01|02,3,icn_skill_defup_01|icn_skill_attention_01|icn_skill_c430_ult,global/characters/c430,global/characters/c430/meta.json,2430101,2430201,1430301
 c431,431,5075,沃纶姆,Volume,00|01,2,icn_skill_atkup_01|icn_skill_statreloadtime_01|icn_skill_c431_ult,global/characters/c431,global/characters/c431/meta.json,2431101,2431201,1431301
 c432,432,5070,阿莉亚,Aria,00,1,icn_skill_criticaldamage_01|icn_skill_statcritical_01|icn_skill_c432_ult,global/characters/c432,global/characters/c432/meta.json,2432101,2432201,1432301
+c440,440,5192,爱莉,Eyeri,00,1,icn_skill_defup_01|icn_skill_heal_01|icn_skill_c301_ult,global/characters/c440,global/characters/c440/meta.json,2301101,1301201,1301301
 c441,441,5171,阿维斯塔,Avistar,00,1,icn_skill_heal_01|icn_skill_atkup_01|icn_skill_c441_ult,global/characters/c441,global/characters/c441/meta.json,2441101,2441201,1441301
 c450,450,5099,娜嘉,Naga,00|01|02|03,4,icn_skill_healcover_01|icn_skill_heal_01|icn_skill_c450_ult,global/characters/c450,global/characters/c450/meta.json,2450101,2450201,1450301
 c451,451,5100,蒂亚,Tia,00|01|02|03,4,icn_skill_atkup_01|icn_skill_attention_01|icn_skill_c451_ult,global/characters/c451,global/characters/c451/meta.json,2451101,2451201,1451301
@@ -158,6 +159,7 @@ c470,470,5101,小红帽,Red Hood,00|01|02,3,icn_skill_chargedamage_01|icn_skill_
 c471,471,5161,白雪公主：重型武装,Snow White: Heavy Arms,00|01,2,icn_skill_damagereductionup_01|icn_skill_statpenetration_01|icn_skill_c471_ult,global/characters/c471,global/characters/c471/meta.json,2471101,2471201,1471301
 c472,472,5186,红莲：弑神,Scarlet: Goddeath,00,1,icn_skill_statpenetration_01|icn_skill_statcritical_01|icn_skill_c472_ult,global/characters/c472,global/characters/c472/meta.json,2472101,2472201,1472301
 c473,473,5187,长发公主：圣域,Rapunzel: Sanctuary,00,1,icn_skill_heal_01|icn_skill_barrier_01|icn_skill_c473_ult,global/characters/c473,global/characters/c473/meta.json,2473101,2473201,1473301
+c474,474,5191,桃乐丝：女神,Dorothy: Goddess,00|01,2,icn_skill_atkup_01|icn_skill_heal_01|icn_skill_c474_ult,global/characters/c474,global/characters/c474/meta.json,2474101,2474201,1474301
 c500,500,5107,伊莱格,Elegg,00,1,icn_skill_atkup_01|icn_skill_burstgaugespeedup_01|icn_skill_c500_ult,global/characters/c500,global/characters/c500/meta.json,2500101,2500201,1500301
 c501,501,5112,特罗尼,Trony,00|01,2,icn_skill_damageshareinstant|icn_skill_sharedamageincrease|icn_skill_c501_ult,global/characters/c501,global/characters/c501/meta.json,2501101,2501201,1501301
 c502,502,5146,伊莱格：BOOM与惊吓,Elegg: Boom and Shock,00,1,icn_skill_atkup_01|icn_skill_damage_01|icn_skill_c502_ult,global/characters/c502,global/characters/c502/meta.json,2502101,2502201,1502301
@@ -181,7 +183,7 @@ c590,590,5139,莫莉,Mori,00,1,icn_skill_barrier_01|icn_skill_atkup_01|icn_skill
 c600,600,5172,敏特,Mint,00|01,2,icn_skill_atkup_01|icn_skill_statcritical_01|icn_skill_c600_ult,global/characters/c600,global/characters/c600/meta.json,2600101,2600201,1600301
 c601,601,5173,普莉卡,Prika,00|01,2,icn_skill_heal_01|icn_skill_stathp_01|icn_skill_c601_ult,global/characters/c601,global/characters/c601/meta.json,2601101,2601201,1601301
 c610,610,1031,机甲神谢芙蒂,Mekami Shifty,00,1,icn_skill_c610_01|icn_skill_c610_02|icn_skill_c610_ult,global/characters/c610,global/characters/c610/meta.json,2610101,2610201,1610301
-c620,620,5168,白鹤,Snow Crane,00,1,icn_skill_stathp_01|icn_skill_barrier_01|icn_skill_c620_ult,global/characters/c620,global/characters/c620/meta.json,2620101,2620201,1620301
+c620,620,5168,白鹤,Snow Crane,00|01,2,icn_skill_stathp_01|icn_skill_barrier_01|icn_skill_c620_ult,global/characters/c620,global/characters/c620/meta.json,2620101,2620201,1620301
 c800,800,5089,玛奇玛,Makima,00|01,2,icn_skill_statreloadtime_01|icn_skill_attention_01|icn_skill_c800_ult,global/characters/c800,global/characters/c800/meta.json,2800101,2800201,1800301
 c801,801,5090,帕瓦,Power,00,1,icn_skill_atkup_01|icn_skill_statexplosion_01|icn_skill_c801_ult,global/characters/c801,global/characters/c801/meta.json,2801101,2801201,1801301
 c802,802,3012,姬野,Himeno,00,1,icn_skill_defdown_01|icn_skill_statammo_01|icn_skill_c802_ult,global/characters/c802,global/characters/c802/meta.json,2802101,1802201,1802301

@@ -89,8 +89,9 @@
 9210009,0,0,[5],109210009,Locale_Item:select_box_piece_spare_favorite_s05,Locale_Item:select_box_piece_spare_favorite_s05_desc,icn_consume_selectbox_piece,2,5,3,3,10009,0,0,0,1,0,0,9999999
 9210010,0,0,[2],409210010,Locale_Item:select_box_favoriteitem_material_02,Locale_Item:select_box_favoriteitem_material_02_desc,icn_consume_selectbox_favoriteitem_material_01,2,5,3,3,10010,0,0,0,1,0,0,9999999
 9210011,0,0,[5],109210011,Locale_Item:select_box_piece_spare_favorite_s06,Locale_Item:select_box_piece_spare_favorite_s06_desc,icn_consume_selectbox_piece,2,5,3,3,10011,0,0,0,1,0,0,9999999
-9210012,0,0,[2],409210011,Locale_Item:select_box_favoriteitem_material_03,Locale_Item:select_box_favoriteitem_material_03_desc,icn_consume_selectbox_favoriteitem_material_01,2,5,3,3,10012,0,0,0,1,0,0,9999999
+9210012,0,0,[2],409210012,Locale_Item:select_box_favoriteitem_material_03,Locale_Item:select_box_favoriteitem_material_03_desc,icn_consume_selectbox_favoriteitem_material_01,2,5,3,3,10012,0,0,0,1,0,0,9999999
 9210013,2,6006004,[2],409210013,Locale_Item:select_box_favoriteitem_collection_02,Locale_Item:select_box_favoriteitem_collection_02_desc,icn_consume_selectbox_favoriteitem_collection_02,2,5,1,3,10013,0,0,0,1,0,0,9999999
+9210014,0,0,[2],499210014,Locale_Item:select_box_favoriteitem_raidrush_01,Locale_Item:select_box_favoriteitem_raidrush_01_desc,icn_consume_selectbox_favoriteitem_material_raidrush_01,2,5,3,3,10014,0,0,0,1,0,0,9999999
 9299991,0,0,[1],509299991,Locale_Item:consume_box_attacker,Locale_Item:consume_box_attacker,icn_consume_selectbox_attacker,2,5,3,3,99991,0,0,0,1,0,0,9999999
 9299992,0,0,[1],509299992,Locale_Item:consume_box_defender,Locale_Item:consume_box_defender,icn_consume_selectbox_defender,2,5,3,3,99992,0,0,0,1,0,0,9999999
 9299993,0,0,[1],509299993,Locale_Item:consume_box_suppoter,Locale_Item:consume_box_suppoter,icn_consume_selectbox_supporter,2,5,3,3,99993,0,0,0,1,0,0,9999999
@@ -113,6 +114,7 @@
 9303005,0,0,"[1, 3, 4, 5]",199303005,Locale_Item:bundle_box_event_3rd_anniversary_present,Locale_Item:bundle_box_event_3rd_anniversary_present_desc,icn_consume_bundlebox_event_3rd_anniversary_present,2,20,3,8,3005,2,0,1,1,0,0,9999999
 9303006,0,0,"[1, 3, 5]",189303006,Locale_Item:bundle_box_2026_new_year,Locale_Item:bundle_box_2026_new_year_desc,icn_consume_bundlebox_2026_new_year,2,20,3,8,3006,2,0,1,1,0,0,9999999
 9303007,0,0,"[1, 3, 4, 5]",199303007,Locale_Item:bundle_box_event_4th_anniversary_present,Locale_Item:bundle_box_event_4th_anniversary_present_desc,icn_consume_bundlebox_event_4th_anniversary_present,2,20,3,8,3007,2,0,1,1,0,0,9999999
+9303008,0,0,"[1, 3, 5]",189303008,Locale_Item:bundle_box_2027_new_year,Locale_Item:bundle_box_2027_new_year_desc,icn_consume_bundlebox_2027_new_year,2,20,3,8,3008,2,0,1,1,0,0,9999999
 9304001,0,0,"[1, 3]",509304001,Locale_Item:bundle_box_coop_ranking_equipment_exp,Locale_Item:bundle_box_coop_ranking_equipment_exp_desc,icn_consume_bundlebox_coop_ranking_equipment_exp,2,20,3,8,4001,1,0,1,1,0,0,9999999
 9390001,0,0,"[0, 1, 2, 5]",909390002,Locale_Item:bundle_box_total_content_reward_1,Locale_Item:bundle_box_total_content_reward_1_desc,icn_consume_bundlebox,2,20,3,8,90001,2,0,1,1,0,0,9999999
 9390002,0,0,"[1, 3, 4]",909390001,Locale_Item:bundle_box_total_content_reward_2,Locale_Item:bundle_box_total_content_reward_2_desc,icn_consume_bundlebox,2,20,3,8,90002,2,0,1,1,0,0,9999999
@@ -263,7 +265,11 @@
 9420027,0,0,[5],199420027,Locale_Item:randombox_3rd_half_anniversary_present,Locale_Item:randombox_3rd_half_anniversary_present_desc,icn_consume_randombox_3rd_half_anniversary_present,2,22,3,9,9420027,2,0,1,1,0,0,9999999
 9420028,0,0,[5],189420028,Locale_Item:randombox_3rd_half_anniversary_lightstick,Locale_Item:randombox_3rd_half_anniversary_lightstick_desc,icn_consume_randombox_3rd_half_anniversary_lightstick,2,22,3,9,9420028,2,0,1,1,0,0,9999999
 9420029,0,0,[5],199420029,Locale_Item:randombox_4th_anniversary_present,Locale_Item:randombox_4th_anniversary_present_desc,icn_consume_randombox_4th_anniversary_present,2,22,3,9,9420029,2,0,1,1,0,0,9999999
-9420030,0,0,[5],199420030,Locale_Item:randombox_stage_reward_50,Locale_Item:randombox_stage_reward_50_desc,icn_consume_randombox_stage_reward_50,2,22,3,9,9420030,2,0,1,1,0,0,9999999
+9420030,0,0,[5],189420030,Locale_Item:randombox_stage_reward_50,Locale_Item:randombox_stage_reward_50_desc,icn_consume_randombox_stage_reward_50,2,22,3,9,9420030,2,0,1,1,0,0,9999999
+9420031,0,0,[5],189420031,Locale_Item:randombox_birthday_item_counters_normal,Locale_Item:randombox_birthday_item_counters_normal_desc,icn_consume_birthday_item_counters_normal,2,22,3,9,9420031,2,0,1,1,0,0,9999999
+9420032,0,0,[5],189420032,Locale_Item:randombox_birthday_item_pioneer,Locale_Item:randombox_birthday_item_pioneer_desc,icn_consume_birthday_item_pioneer,2,22,3,9,9420032,2,0,1,1,0,0,9999999
+9420033,0,0,[5],189420033,Locale_Item:randombox_birthday_item_ceo,Locale_Item:randombox_birthday_item_ceo_desc,icn_consume_birthday_item_ceo,2,22,3,9,9420033,2,0,1,1,0,0,9999999
+9420034,0,0,[5],189420034,Locale_Item:randombox_birthday_item_shifty_series,Locale_Item:randombox_birthday_item_shifty_series_desc,icn_consume_birthday_item_shifty_series,2,22,3,9,9420034,2,0,1,1,0,0,9999999
 9430001,0,0,[5],109430001,Locale_Item:randombox_profile_card_common,Locale_Item:randombox_profile_card_common_desc,icn_consume_randombox_profile_card_common,2,33,3,9,9430001,0,0,1,50,1,10,9999999
 9430002,0,0,[5],109430002,Locale_Item:randombox_console_piece,Locale_Item:randombox_console_piece_desc,icn_consume_randombox_console_piece,2,21,2,9,9430002,1,0,1,1,0,0,9999999
 9430003,0,0,[0],609430003,Locale_Item:randombox_highquality_summon,Locale_Item:randombox_highquality_summon_desc,icn_consume_randombox_highquality_summon,2,22,3,9,9430003,0,0,1,50,1,10,9999999
@@ -323,6 +329,7 @@
 9601001,0,0,[0],609601001,Locale_Item:select_box_piece_ssr_stepup_1,Locale_Item:select_box_piece_ssr_stepup_1_desc,icn_consume_selectbox_nikke,2,5,3,11,1,0,0,0,1,1,1,9999999
 9601002,0,0,[0],609601002,Locale_Item:select_box_piece_ssr_stepup_02,Locale_Item:select_box_piece_ssr_stepup_02_desc,icn_consume_selectbox_nikke_stepup_2025,2,5,3,11,1002,0,0,0,1,1,1,9999999
 9601003,0,0,[0],609601003,Locale_Item:select_box_piece_ssr_stepup_03,Locale_Item:select_box_piece_ssr_stepup_03_desc,icn_consume_selectbox_nikke_stepup_2026,2,5,3,11,1003,0,0,0,1,1,1,9999999
+9601004,0,0,[0],609601004,Locale_Item:select_box_piece_ssr_stepup_04,Locale_Item:select_box_piece_ssr_stepup_04_desc,icn_consume_selectbox_nikke_stepup_2027,2,5,3,11,1004,0,0,0,1,1,1,9999999
 9602001,0,0,[0],609602001,Locale_Item:selectbox_ssr_free_nikke_1.5,Locale_Item:selectbox_ssr_free_nikke_1.5_desc,icn_consume_selectbox_ssr_free_nikke_1.5,2,5,3,11,2,0,0,0,1,1,1,9999999
 9602002,0,0,[0],609602002,Locale_Item:selectbox_ssr_free_nikke_2,Locale_Item:selectbox_ssr_free_nikke_2_desc,icn_consume_selectbox_ssr_free_nikke_2,2,5,3,11,3,0,0,0,1,1,1,9999999
 9602003,0,0,[0],609602003,Locale_Item:selectbox_ssr_free_nikke_2.5,Locale_Item:selectbox_ssr_free_nikke_2.5_desc,icn_consume_selectbox_ssr_free_nikke_2.5,2,5,3,11,4,0,0,0,1,1,1,9999999

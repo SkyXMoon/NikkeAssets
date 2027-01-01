@@ -50,8 +50,8 @@
 30031,3000,32,1,[],1,Locale_CharacterCostume:32_01_costume_name,Locale_CharacterCostume:32_1_description,2,130019,0
 30032,3000,192,1,[],1,Locale_CharacterCostume:192_01_costume_name,Locale_CharacterCostume:192_1_description,0,0,0
 30033,3000,225,1,[],4,Locale_CharacterCostume:225_01_costume_name,Locale_CharacterCostume:225_1_description,0,0,0
-30034,3000,390,1,[],1,Locale_CharacterCostume:390_01_costume_name,Locale_CharacterCostume:390_1_description,0,0,0
-30035,3000,391,1,[],1,Locale_CharacterCostume:391_01_costume_name,Locale_CharacterCostume:391_1_description,0,0,0
+30034,3000,390,1,[],1,Locale_CharacterCostume:390_01_costume_name,Locale_CharacterCostume:390_1_description,2,130059,0
+30035,3000,391,1,[],1,Locale_CharacterCostume:391_01_costume_name,Locale_CharacterCostume:391_1_description,2,130058,0
 30036,3000,450,2,"[""bg""]",4,Locale_CharacterCostume:450_02_costume_name,Locale_CharacterCostume:450_2_description,0,0,0
 30037,3000,352,2,"[""bg""]",4,Locale_CharacterCostume:352_02_costume_name,Locale_CharacterCostume:352_2_description,0,0,0
 30038,3000,381,1,[],1,Locale_CharacterCostume:381_01_costume_name,Locale_CharacterCostume:381_1_description,2,130033,0
@@ -92,6 +92,9 @@
 30073,3000,30,3,[],1,Locale_CharacterCostume:30_03_costume_name,Locale_CharacterCostume:30_3_description,0,0,0
 30074,3000,280,2,[],1,Locale_CharacterCostume:280_02_costume_name,Locale_CharacterCostume:280_2_description,0,0,0
 30075,3000,355,1,[],1,Locale_CharacterCostume:355_01_costume_name,Locale_CharacterCostume:355_1_description,0,0,0
+30076,3000,474,1,[],4,Locale_CharacterCostume:474_01_costume_name,Locale_CharacterCostume:474_1_description,0,0,0
+30077,3000,104,1,[],1,Locale_CharacterCostume:104_01_costume_name,Locale_CharacterCostume:104_1_description,0,0,0
+30078,3000,620,1,[],1,Locale_CharacterCostume:620_01_costume_name,Locale_CharacterCostume:620_1_description,0,0,0
 40001,4000,90,1,"[""bg""]",1,Locale_CharacterCostume:90_01_costume_name,Locale_CharacterCostume:90_1_description,2,130023,0
 40002,4000,210,1,[],1,Locale_CharacterCostume:210_01_costume_name,Locale_CharacterCostume:210_1_description,1,120004,0
 40003,4000,23,1,[],1,Locale_CharacterCostume:23_01_costume_name,Locale_CharacterCostume:23_1_description,0,0,0
@@ -111,8 +114,8 @@
 50014,5000,231,1,[],1,Locale_CharacterCostume:231_01_costume_name,Locale_CharacterCostume:231_1_description,2,130020,0
 50015,5000,511,1,[],4,Locale_CharacterCostume:511_01_costume_name,Locale_CharacterCostume:511_1_description,0,0,0
 50016,5000,513,1,[],4,Locale_CharacterCostume:513_01_costume_name,Locale_CharacterCostume:513_1_description,0,0,0
-50017,5000,403,1,"[""bg""]",1,Locale_CharacterCostume:403_01_costume_name,Locale_CharacterCostume:403_1_description,0,0,0
-50018,5000,93,1,[],1,Locale_CharacterCostume:93_01_costume_name,Locale_CharacterCostume:93_1_description,0,0,0
+50017,5000,403,1,"[""bg""]",1,Locale_CharacterCostume:403_01_costume_name,Locale_CharacterCostume:403_1_description,2,130060,0
+50018,5000,93,1,[],1,Locale_CharacterCostume:93_01_costume_name,Locale_CharacterCostume:93_1_description,2,130061,0
 50019,5000,262,1,[],4,Locale_CharacterCostume:262_01_costume_name,Locale_CharacterCostume:262_1_description,0,0,0
 50020,5000,281,2,"[""acc""]",4,Locale_CharacterCostume:281_02_costume_name,Locale_CharacterCostume:281_02_description,0,0,0
 60001,6000,22,1,[],0,Locale_CharacterCostume:22_01_costume_name,Locale_CharacterCostume:22_01_description,2,130031,0

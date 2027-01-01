@@ -1,0 +1,30 @@
+{
+  "code": "c440",
+  "ResourceId": 440,
+  "nameCode": "5192",
+  "中文名": "爱莉",
+  "英文名": "Eyeri",
+  "稀有度": "SSR",
+  "企业": "极乐净土",
+  "职业": "火力",
+  "属性": "燃烧",
+  "爆裂": "爆裂II",
+  "部队": "监督者部队",
+  "立绘": "是",
+  "skins": [
+    "00"
+  ],
+  "si_files": [
+    "si_c440_00_s.png"
+  ],
+  "skill_icons": [
+    "icn_skill_defup_01",
+    "icn_skill_heal_01",
+    "icn_skill_c301_ult"
+  ],
+  "Skill1Id": "2301101",
+  "Skill2Id": "1301201",
+  "UltiSkillId": "1301301",
+  "combat": "{\"combatPowerLv200\": \"\", \"hp\": \"13500\", \"attack\": \"600\", \"defense\": \"86\"}",
+  "images_dir": "global/characters/c440/images"
+}
